@@ -62,5 +62,5 @@ print(json.dumps(convert_record(d), ensure_ascii=False))
 ## 已知限制(待办)
 
 - **4,129 首回绕歌被跳过**,未进入 melodies_62k.jsonl。回绕歌的单独处理
-  见仓库根目录 `../wrap-around/`(README + convert_wrap_62k.py),
+  见仓库根目录 `../B-wrap-around/`(README + convert_wrap_62k.py),
   以后单独处理时直接使用

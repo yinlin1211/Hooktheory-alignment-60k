@@ -49,7 +49,7 @@ scripts (rmvpe/):
   (约 7.5 首/s,各 ~11 分钟)
 
 **待办(Demucs 全量批次)**:Demucs 62,049 首 vocals(8/9 完成,
-`vocal-separation/` 见仓库)之后的 RMVPE 提取尚未跑。跑法:
+`C-vocal-separation/` 见仓库)之后的 RMVPE 提取尚未跑。跑法:
 
 ```bash
 # 输入换成 Demucs vocals,输出到新目录

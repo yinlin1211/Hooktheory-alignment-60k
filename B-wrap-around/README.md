@@ -59,6 +59,6 @@ is_wrap = any(beats[k] < beats[k-1] for k in range(1, len(beats)))
 
 ## 相关参考
 
-- 核心实现:`../convert_raw_to_sheetsage.py`(`convert_melody` 函数)
-- 全量跳过逻辑:`../convert_melody_62k.py`(is_wrap → continue)
-- 验证报告:`../docs/转换验证报告.md`(98 首验证集的对比方法)
+- 核心实现:`../B-raw2json/convert_raw_to_sheetsage.py`(`convert_melody` 函数)
+- 全量跳过逻辑:`../B-raw2json/convert_melody_62k.py`(is_wrap → continue)
+- 验证报告:`../B-raw2json/docs/转换验证报告.md`(98 首验证集的对比方法)

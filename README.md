@@ -7,11 +7,11 @@
 ```
 Hooktheory-alignment-60k/
 ├── README.md                  ← 本文件:流水线总览 + 复现步骤
-├── audio-crop-and-beat/       ← 音频裁剪和节拍检测:音频读取 → 裁剪 → 检测 → 输出
-├── raw2json/                  ← 旋律转换:raw JSONL → 旋律标注
-├── vocal-separation/          ← Demucs 人声分离(62,049 首,已完成)
-├── melody-extraction/         ← 旋律提取:chroma 起拍 + RMVPE 音高
-└── wrap-around/               ← 回绕歌特别处理(4,129 首,待单独处理)
+├── A-audio-crop-and-beat/     ← ① 音频裁剪和节拍检测
+├── B-raw2json/                ← ② 旋律转换:raw JSONL → 旋律标注
+├── B-wrap-around/             ← ②' 回绕歌特别处理(旋律转换阶段的分支,4,129 首待处理)
+├── C-vocal-separation/        ← ③ Demucs 人声分离(62,049 首,已完成)
+└── D-melody-extraction/       ← ④ 旋律提取:chroma 起拍 + RMVPE 音高
     ├── scripts/               ← 核心代码 (prepare_tasks.py / process_tasks.py / run_full.sh)
     ├── config/                ← 运行配置 (run_config.json / input_audit.json,含 sha256)
     ├── logs/                  ← 全量运行日志 (full.log)
@@ -58,7 +58,7 @@ METADATA=/path/to/unprocessed_hooktheory.jsonl   # raw 元数据(330k 行)
 AUDIO_DIR=/path/to/audio_full                    # 源音频(62,161 个 wav)
 
 # 2. 跑全量流水线(等价于 run_full.sh)
-cd audio-crop-and-beat/scripts
+cd A-audio-crop-and-beat/scripts
 ./run_full.sh    # 会自动:prepare_tasks.py 生成 tasks.jsonl → 检查 Docker 镜像 → 80 进程并行处理
 
 # 3. 校验可复现性
