@@ -1,90 +1,107 @@
 # Hooktheory-alignment-60k
 
 62k Hooktheory 对齐数据集流水线的可复现备份(2026-08 构建)。
+目标:raw 数据 + 音频 → 乐谱拍与音频秒的完整对齐(alignment),供旋律提取/训练使用。
+
+---
+
+## 完整流程与状态总览
+
+```
+raw JSONL (62,161 首) + 源音频 (audio_full/)
+        │
+        ▼
+① 音频裁剪 + 节拍检测 ── A-audio-crop-and-beat/  ✅ 已完成
+   → 62,049 首裁剪 wav + final_beats (results.jsonl,1.7GB)
+   → 实测可复现:备份脚本重跑 3 首逐位一致(仅 tmp 路径/时间戳不同)
+        │
+        ▼
+② 旋律转换 ── B-raw2json/  ✅ 已完成(部分)
+   → melodies_62k.jsonl:57,920 首转换成功(pitch_class/octave/onset/offset)
+   → 与官方 12,783 首重合歌逐音符验证一致
+   ╰→ ②' 回绕歌 4,129 首被跳过 ── B1-wrap-around/  ❌ 待处理
+        (段边界 beat 重置,转换脚本已备,95.03% 验证方案已写)
+        │
+        ▼
+③ Demucs 人声分离 ── C-vocal-separation/  ⏳ 进行中(2026-08-09 夜启动)
+   → v2 双输出:vocals + 伴奏 mp3(htdemucs_ft,批量推理,2 卡)
+   → 首次(8/8,v1)已跑通 vocals 62,049 首,为配合新实验已删除重跑
+        │
+        ▼
+④ 旋律提取 ── D-melody-extraction/  ⏳ 待跑(依赖③)
+   → chroma 起拍提取(8/8 已跑):55,111 首起拍 → aligned_62k.jsonl 54,873 首
+   → RMVPE 音高 f0:7/7 批 19,451 首已存在;62k 全量(vocals+伴奏)待③完成后跑
+        │
+        ▼
+⑤ 旋律粗对齐 ── E旋律粗对齐/  ✅ 已完成(第一阶段)
+   → chroma 起拍选取 + 禁止越界规则(used_notes≥0.8)
+   → 6924 验证:94.57% → 96.22%(mix),≈ vocal 96.50%
+        │
+        ▼
+⑥ 两段式混合对齐 ── [计划,待办]  ❌ 未做
+   → ① vocal vs 伴奏 chroma 打分比较(判旋律在哪条轨)
+   → ② 人声旋律歌 → RMVPE 精对齐(±1 错误 97/102 RMVPE 胜)
+   → ③④ voiced 比例判据 + 6924 真值标定阈值
+   → 详细计划见 E旋律粗对齐/README.md「两段式对齐计划」
+```
+
+### 状态速查表
+
+| 环节 | 模块 | 状态 | 产物(本地路径见下文) |
+|---|---|---|---|
+| ① 裁剪+节拍 | `A-audio-crop-and-beat/` | ✅ 已完成 | 62,049 wav + results.jsonl |
+| ② 旋律转换 | `B-raw2json/` | ✅ 已完成(部分) | melodies_62k.jsonl(57,920 首) |
+| ②' 回绕歌 | `B1-wrap-around/` | ❌ 待处理 | 4,129 首未转换 |
+| ③ Demucs 分离 | `C-vocal-separation/` | ⏳ 进行中 | vocals+伴奏双输出(生成中) |
+| ④ RMVPE | `D-melody-extraction/` | ⏳ 待跑 | 7/7 批 19,451;62k 全量未跑 |
+| ⑤ chroma 粗对齐 | `E旋律粗对齐/` | ✅ 已完成 | start_beats(55,111)→ aligned(54,873),96.22% |
+| ⑥ 两段式混合 | `E旋律粗对齐/` 待办 | ❌ 未做 | 计划已落盘,待③④完成后执行 |
+
+---
 
 ## 目录结构
 
 ```
 Hooktheory-alignment-60k/
-├── README.md                  ← 本文件:流水线总览 + 复现步骤
-├── A-audio-crop-and-beat/     ← ① 音频裁剪和节拍检测
+├── README.md                  ← 本文件:流程总览 + 状态 + 复现
+├── A-audio-crop-and-beat/     ← ① 音频裁剪和节拍检测(完成,实测可复现)
 ├── B-raw2json/                ← ② 旋律转换:raw JSONL → 旋律标注
-├── B1-wrap-around/            ← ②' 回绕歌特别处理(旋律转换阶段的分支,4,129 首待处理)
-├── C-vocal-separation/        ← ③ Demucs 人声分离(62,049 首,已完成)
+├── B1-wrap-around/            ← ②' 回绕歌特别处理(4,129 首,待处理)
+├── C-vocal-separation/        ← ③ Demucs 分离(v2 双输出,进行中)
+│   ├── scripts/               ← 分离脚本(v1 逐首 / v2 批量+双输出)
+│   ├── logs/                  ← 运行日志(断点续跑记录)
+│   └── out/                   ← 输出:vocals/ + novocals/(mp3,gitignore)
 ├── D-melody-extraction/       ← ④ 旋律提取:chroma 起拍 + RMVPE 音高
-└── E旋律粗对齐/               ← ⑤ 旋律粗对齐(chroma 起拍选取,禁止越界规则)
-    ├── scripts/               ← 核心代码 (prepare_tasks.py / process_tasks.py / run_full.sh)
-    ├── config/                ← 运行配置 (run_config.json / input_audit.json,含 sha256)
-    ├── logs/                  ← 全量运行日志 (full.log)
-    ├── docs/                  ← 报告 (README / report.md / 实验报告)
-    ├── visualization/         ← 裁剪一致性可视化 (build_viz.py + 前端 + data/svl)
-    └── detector-src/          ← SheetSage (Donahue 2022) 检测器源码 + Docker 配置
-                                (tasks.jsonl 任务清单运行时会自动生成,未备份)
+│   ├── chroma/                ← chroma 起拍提取代码
+│   └── rmvpe/                 ← RMVPE 提取脚本(f0 输出版 + 批量版)
+├── E旋律粗对齐/               ← ⑤ 旋律粗对齐 + ⑥ 两段式计划(待办)
+│   ├── 62k全量/               ← chroma 起拍核心代码 + 报告
+│   ├── 6924验证/              ← 评估脚本(原始 + mix)
+│   └── README.md              ← 含两段式对齐计划待办清单
+└── 存档_rmvpe_octave_detection/ ← 4/28 RMVPE 代码存档(17k 首那套)
 ```
-```
-
-## 节拍检测流水线(从音频到 final_beats)
-
-```
-raw 元数据 (unprocessed_hooktheory.jsonl, 330,116 行 / 62,161 唯一任务)
-        │
-        ▼
-[1] prepare_tasks.py          读取元数据 + 音频目录,生成任务清单 tasks.jsonl
-        │                     (去重、sync 区间校验,产出 input_audit.json 审计)
-        ▼
-[2] ffmpeg 读取音频           从源 wav (audio_full/) 按 sync 区间解码
-        │                     (44100 Hz 单声道 float32,atrim 到 crop 区间 + 2s padding)
-        ▼
-[3] SheetSage Docker 检测节拍 容器内 DBNDownBeatTracker (madmom)
-        │                     BPM 范围 = raw BPM ±20%,4/4 拍提示
-        ▼
-[4] 裁剪 final_beats          把 context 检测节拍筛选进 [crop_start, crop_end) 区间
-        │                     减去 crop_start → cropped_seconds
-        ▼
-[5] results.jsonl            每任务一行 JSON,含 final_beats / context_beats / 全部审计字段
-                             62,049 首 ok(62,161 任务)
-```
-
-关键配置(见 `config/run_config.json`):
-- 采样率 44100 Hz 单声道,输出 pcm_s16le,padding 2 秒
-- 检测器 `DBNDownBeatTracker`,meter 提示 4 拍/小节,BPM 范围 = 提示值 ±20%
-- 80 workers 并行,逐任务追加写 results.jsonl
-- `code_bundle_sha256` 锁定代码版本(process_tasks.py + beat_track.py + utils.py)
 
 ## 复现步骤
 
 ```bash
-# 1. 准备输入(路径需按当前机器调整)
-METADATA=/path/to/unprocessed_hooktheory.jsonl   # raw 元数据(330k 行)
-AUDIO_DIR=/path/to/audio_full                    # 源音频(62,161 个 wav)
-
-# 2. 跑全量流水线(等价于 run_full.sh)
+# ① 节拍检测(详见 A-audio-crop-and-beat/README.md)
 cd A-audio-crop-and-beat/scripts
-./run_full.sh    # 会自动:prepare_tasks.py 生成 tasks.jsonl → 检查 Docker 镜像 → 80 进程并行处理
+./run_full.sh    # 路径按机器调整:METADATA / AUDIO_DIR / SHEETSAGE
 
-# 3. 校验可复现性
-# run_config.json 里的 metadata_sha256 / code_bundle_sha256 应与实际输入一致
-sha256sum $METADATA
-sha256sum sheetsage/beat_track.py sheetsage/utils.py scripts/*.py
-```
+# ② 旋律转换(详见 B-raw2json/README.md)
+python3 B-raw2json/convert_melody_62k.py
 
-依赖:Docker 镜像 `chrisdonahue/sheetsage:latest`(id 见 run_config.json)、
-ffmpeg、Python 3(concurrent.futures, 80 workers)。检测器源码在 `detector-src/`。
+# ②' 回绕歌(待办,详见 B1-wrap-around/README.md)
+cd B1-wrap-around && python3 convert_wrap_62k.py
 
-## 输出格式(results.jsonl 每行)
+# ③ 分离(详见 C-vocal-separation/scripts/separate_stems_v2.py)
+CUDA_VISIBLE_DEVICES=1 python separate_stems_v2.py --shard 0 --num-shards 2 ...
 
-```json
-{
-  "task_id": "歌曲名_id", "status": "ok",
-  "bpm_hint": 118, "meter_hint": 4,
-  "final_beat_count": 56,
-  "final_beats": [{"cropped_seconds": 0.11, "is_downbeat": true, "position_in_bar": 1, ...}],
-  "context_beats": [68 个检测器原始节拍],
-  "source_duration_seconds": 166.3,        // 源音频时长
-  "crop_start_sample_44100": ..., "crop_end_sample_44100": ...,
-  "sync_mode": "youtube-sync-mode-test",   // 用户标注 sync 区间
-  "detector_command": [...], "canonical_decode_command": [...]
-}
+# ④ RMVPE(详见 D-melody-extraction/rmvpe/run_rmvpe_demucs.py)
+CUDA_VISIBLE_DEVICES=1 python run_rmvpe_demucs.py --shard 0 --num-shards 3 ...
+
+# ⑤ chroma 粗对齐(详见 E旋律粗对齐/62k全量/)
+python3 extract_start_beat_62k.py ... && python3 build_alignment_62k.py ...
 ```
 
 ## 大文件本地路径(不备份本体,运行时按需读取)
@@ -96,12 +113,54 @@ ffmpeg、Python 3(concurrent.futures, 80 workers)。检测器源码在 `detector
 | 任务清单 | `/mnt/ssd/lian/Hooktheory-all/裁剪输出/runs/canonical_full_20260806/tasks.jsonl` | 87MB |
 | 检测结果 | `/mnt/ssd/lian/Hooktheory-all/裁剪输出/runs/canonical_full_20260806/results.jsonl` | 1.7GB |
 | 裁剪音频 | `/mnt/ssd/lian/Hooktheory-all/裁剪输出/runs/canonical_full_20260806/audio/` | 62,049 个 wav |
-| vocal stems | `/mnt/ssd/lian/Hooktheory-all/裁剪输出/runs/canonical_full_20260806/stems/vocals/` | 62,049 个 mp3 (32GB) |
+| 分离输出(v2) | `C-vocal-separation/out/vocals/` + `novocals/`(本仓库,gitignore) | 2×32GB mp3 |
+| 旋律标注 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/melodies_62k.jsonl` | 57,920 首 |
+| 起拍结果 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/start_beats_62k.jsonl` | 55,111 首 |
+| 对齐结果 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/aligned_62k.jsonl` | 54,873 首 |
+| RMVPE f0(7/7 批) | `/mnt/ssd/lian/ds/rmvpe_hooktheory_f0/` | 19,451 个 npy |
+| RMVPE f0(62k 批) | `D-melody-extraction/rmvpe/out/`(待跑) | — |
 | 可视化频谱图 | `/mnt/ssd/lian/Hooktheory-all/裁剪输出/visualization_10/spectrogram/` | 21MB |
-| 可视化产物 | `/mnt/ssd/lian/Hooktheory-all/裁剪输出/visualization_10/viz.html` 等 | 38MB / 54MB zip |
 
-## 已知限制
+## 节拍检测流水线(从音频到 final_beats,细节)
 
-- 4,129 首回绕歌(beat 在段边界重置)在全量运行前被 `convert_melody_62k.py` 跳过,
-  节拍检测本身对它们仍正常(有音频的都检测了)
-- 上游流程(旋律转换、chroma 起拍、Demucs 分离)不在本目录,见 Hooktheory-all 项目根
+```
+raw 元数据 (330,116 行 / 62,161 唯一任务)
+        ▼
+[1] prepare_tasks.py        读取元数据 + 音频目录 → tasks.jsonl + 审计
+        ▼
+[2] ffmpeg 读取音频         sync 区间解码(44100Hz mono float32,2s padding)
+        ▼
+[3] SheetSage Docker        DBNDownBeatTracker (madmom),BPM = raw ±20%
+        ▼
+[4] 裁剪 final_beats        [crop_start, crop_end) → cropped_seconds
+        ▼
+[5] results.jsonl           62,049 首 ok,含全部审计字段
+```
+
+关键配置:44100Hz 单声道 pcm_s16le、padding 2s、80 workers、sha256 锁定代码。
+
+## 输出格式(results.jsonl 每行)
+
+```json
+{
+  "task_id": "歌曲名_id", "status": "ok",
+  "bpm_hint": 118, "meter_hint": 4,
+  "final_beat_count": 56,
+  "final_beats": [{"cropped_seconds": 0.11, "is_downbeat": true, "position_in_bar": 1, ...}],
+  "context_beats": [68 个检测器原始节拍],
+  "source_duration_seconds": 166.3,
+  "crop_start_sample_44100": ..., "crop_end_sample_44100": ...,
+  "sync_mode": "youtube-sync-mode-test",
+  "detector_command": [...], "canonical_decode_command": [...]
+}
+```
+
+## 待办总览(按依赖顺序)
+
+1. ⏳ **③ Demucs 双输出完成**(8/9 夜后台跑,预计次日晨)
+2. ⏳ **④ RMVPE 62k 全量**(vocals + 伴奏 f0,分离完成后 ~20 分钟)
+3. ⏳ **⑥ 两段式混合对齐验证**:
+   - vocal vs 伴奏 chroma 打分比较(6924 子集 5,251 首可先行)
+   - 人声旋律歌 RMVPE 精对齐
+   - voiced 判据 + 6924 标定阈值(计划见 E旋律粗对齐/README.md)
+4. ❌ **B1 回绕歌转换**(4,129 首,脚本已备)
