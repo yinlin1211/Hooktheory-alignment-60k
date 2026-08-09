@@ -38,7 +38,12 @@ raw JSONL (62,161 首) + 源音频 (audio_full/)
    → 6924 验证:94.57% → 96.22%(mix),≈ vocal 96.50%
         │
         ▼
-⑥ 两段式混合对齐 ── [计划,待办]  ❌ 未做
+⑥ 八度修正 ── F八度修正/  ⏳ 部分(SOLEA 批已跑,62k 待做)
+   → 谐波独有位置阶梯下推法 + RMVPE f0 辅助选全局八度偏移(12 的倍数)
+   → 产物:octave_rmvpe.jsonl(rmvpe_shift/conf,SOLEA 批 19k 已出)
+        │
+        ▼
+⑦ 两段式混合对齐 ── [计划,待办]  ❌ 未做
    → ① vocal vs 伴奏 chroma 打分比较(判旋律在哪条轨)
    → ② 人声旋律歌 → RMVPE 精对齐(±1 错误 97/102 RMVPE 胜)
    → ③④ voiced 比例判据 + 6924 真值标定阈值
@@ -55,7 +60,8 @@ raw JSONL (62,161 首) + 源音频 (audio_full/)
 | ③ Demucs 分离 | `C-vocal-separation/` | ⏳ 进行中 | vocals+伴奏双输出(生成中) |
 | ④ RMVPE | `D-melody-extraction/` | ⏳ 待跑 | 7/7 批 19,451;62k 全量未跑 |
 | ⑤ chroma 粗对齐 | `E旋律粗对齐/` | ✅ 已完成 | start_beats(55,111)→ aligned(54,873),96.22% |
-| ⑥ 两段式混合 | `E旋律粗对齐/` 待办 | ❌ 未做 | 计划已落盘,待③④完成后执行 |
+| ⑥ 八度修正 | `F八度修正/` | ⏳ 部分 | SOLEA 批 octave_rmvpe.jsonl 已出;62k 待做 |
+| ⑦ 两段式混合 | `E旋律粗对齐/` 待办 | ❌ 未做 | 计划已落盘,待③④完成后执行 |
 
 ---
 

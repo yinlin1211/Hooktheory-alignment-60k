@@ -9,6 +9,10 @@
 用法: CUDA_VISIBLE_DEVICES=1 python separate_stems_v2.py --shard 0 --num-shards 3
 """
 import argparse, os, sys, time, glob
+os.environ.setdefault("OMP_NUM_THREADS", "2")
+os.environ.setdefault("MKL_NUM_THREADS", "2")
+os.environ.setdefault("NUMBA_NUM_THREADS", "2")
+os.environ.setdefault("OPENBLAS_NUM_THREADS", "2")
 import numpy as np
 import torch
 
@@ -34,6 +38,7 @@ def main():
     os.makedirs(voc_dir, exist_ok=True); os.makedirs(nov_dir, exist_ok=True)
 
     files = sorted(glob.glob(os.path.join(args.input_dir, '*.wav')))
+    files.sort(key=os.path.getsize)  # 按时长(文件大小)排序,减少 batch 内 padding 浪费
     files = files[args.shard::args.num_shards]
     print(f"[shard {args.shard}/{args.num_shards}] files: {len(files)}", flush=True)
 
@@ -58,38 +63,24 @@ def main():
     done = skip = err = 0
     t0 = time.time()
     errlog = os.path.join(args.out_dir, f'errors_shard{args.shard}.jsonl')
-    pend_files, pend_wavs, pend_refs = [], [], []
+
     B = args.batch_size
 
-    def flush():
+    def process_one(f, wav_obj):
+        # v1 验证过的逐首推理模式(batch=1 无 padding 浪费)
         nonlocal done
-        if not pend_files:
-            return
-        # 批量: pad 到 batch 内最长
-        max_len = max(w.shape[1] for w in pend_wavs)
-        batch = torch.zeros(len(pend_wavs), pend_wavs[0].shape[0], max_len)
-        for i, w in enumerate(pend_wavs):
-            batch[i, :, :w.shape[1]] = w
-        batch = batch.cuda()
+        stem = os.path.splitext(os.path.basename(f))[0]
+        out_v = os.path.join(voc_dir, stem + '.mp3')
+        out_n = os.path.join(nov_dir, stem + '.mp3')
         with torch.no_grad():
-            sources = apply_model(model, batch, device='cuda', shifts=0,
-                                  split=True, overlap=0.25, segment=args.segment)
+            sources = apply_model(model, wav_obj[None].cuda(), device='cuda', shifts=0,
+                                  split=True, overlap=0.25, segment=args.segment)[0]
         sources = sources.float()
-        for i, f in enumerate(pend_files):
-            stem = os.path.splitext(os.path.basename(f))[0]
-            out_v = os.path.join(voc_dir, stem + '.mp3')
-            out_n = os.path.join(nov_dir, stem + '.mp3')
-            try:
-                vocals = sources[i, 3]
-                novocals = sources[i, :3].sum(0)
-                write_mp3(vocals, out_v)
-                write_mp3(novocals, out_n)
-                done += 1
-            except Exception as e:
-                err += 1
-                with open(errlog, 'a') as ef:
-                    ef.write(f'{{"file": "{f}", "error": "{repr(e)}"}}\n')
-        pend_files.clear(); pend_wavs.clear()
+        vocals = sources[3]
+        novocals = sources[:3].sum(0)
+        write_mp3(vocals, out_v)
+        write_mp3(novocals, out_n)
+        done += 1
 
     for i, f in enumerate(files):
         if not need(f):
@@ -97,9 +88,7 @@ def main():
             continue
         try:
             wav_obj, _ = load_one(f)
-            pend_files.append(f); pend_wavs.append(wav_obj)
-            if len(pend_files) >= B:
-                flush()
+            process_one(f, wav_obj)
         except Exception as e:
             err += 1
             with open(errlog, 'a') as ef:
@@ -108,7 +97,7 @@ def main():
             el = time.time() - t0
             print(f"[shard {args.shard}] {i+1}/{len(files)} done={done} skip={skip} err={err} "
                   f"({done/max(1e-9,el):.2f} 首/s)", flush=True)
-    flush()
+
     el = time.time() - t0
     print(f"[shard {args.shard}] FINISHED done={done} skip={skip} err={err} in {el:.0f}s "
           f"({done/max(1e-9,el):.2f} 首/s)", flush=True)
