@@ -1,0 +1,5 @@
+最终裁剪 WAV：
+/mnt/ssd/lian/Hooktheory-all/裁剪输出/runs/canonical_full_20260806/audio/
+
+节拍检测结果：
+/mnt/ssd/lian/Hooktheory-all/裁剪输出/runs/canonical_full_20260806/results.jsonl

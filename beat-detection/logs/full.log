@@ -1,0 +1,624 @@
+tasks=62161 done=0 pending=62161 workers=80
+completed=100/62161 total_done=100 status_counts={'ok': 100}
+completed=200/62161 total_done=200 status_counts={'ok': 199, 'skipped_source_too_short': 1}
+completed=300/62161 total_done=300 status_counts={'ok': 299, 'skipped_source_too_short': 1}
+completed=400/62161 total_done=400 status_counts={'ok': 399, 'skipped_source_too_short': 1}
+completed=500/62161 total_done=500 status_counts={'ok': 499, 'skipped_source_too_short': 1}
+completed=600/62161 total_done=600 status_counts={'ok': 599, 'skipped_source_too_short': 1}
+completed=700/62161 total_done=700 status_counts={'ok': 699, 'skipped_source_too_short': 1}
+completed=800/62161 total_done=800 status_counts={'ok': 799, 'skipped_source_too_short': 1}
+completed=900/62161 total_done=900 status_counts={'ok': 898, 'skipped_source_too_short': 2}
+completed=1000/62161 total_done=1000 status_counts={'ok': 998, 'skipped_source_too_short': 2}
+completed=1100/62161 total_done=1100 status_counts={'ok': 1098, 'skipped_source_too_short': 2}
+completed=1200/62161 total_done=1200 status_counts={'ok': 1198, 'skipped_source_too_short': 2}
+completed=1300/62161 total_done=1300 status_counts={'ok': 1298, 'skipped_source_too_short': 2}
+completed=1400/62161 total_done=1400 status_counts={'ok': 1398, 'skipped_source_too_short': 2}
+completed=1500/62161 total_done=1500 status_counts={'ok': 1498, 'skipped_source_too_short': 2}
+completed=1600/62161 total_done=1600 status_counts={'ok': 1598, 'skipped_source_too_short': 2}
+completed=1700/62161 total_done=1700 status_counts={'ok': 1698, 'skipped_source_too_short': 2}
+completed=1800/62161 total_done=1800 status_counts={'ok': 1797, 'skipped_source_too_short': 3}
+completed=1900/62161 total_done=1900 status_counts={'ok': 1897, 'skipped_source_too_short': 3}
+completed=2000/62161 total_done=2000 status_counts={'ok': 1997, 'skipped_source_too_short': 3}
+completed=2100/62161 total_done=2100 status_counts={'ok': 2097, 'skipped_source_too_short': 3}
+completed=2200/62161 total_done=2200 status_counts={'ok': 2197, 'skipped_source_too_short': 3}
+completed=2300/62161 total_done=2300 status_counts={'ok': 2297, 'skipped_source_too_short': 3}
+completed=2400/62161 total_done=2400 status_counts={'ok': 2397, 'skipped_source_too_short': 3}
+completed=2500/62161 total_done=2500 status_counts={'ok': 2497, 'skipped_source_too_short': 3}
+completed=2600/62161 total_done=2600 status_counts={'ok': 2597, 'skipped_source_too_short': 3}
+completed=2700/62161 total_done=2700 status_counts={'ok': 2697, 'skipped_source_too_short': 3}
+completed=2800/62161 total_done=2800 status_counts={'ok': 2797, 'skipped_source_too_short': 3}
+completed=2900/62161 total_done=2900 status_counts={'ok': 2897, 'skipped_source_too_short': 3}
+completed=3000/62161 total_done=3000 status_counts={'ok': 2997, 'skipped_source_too_short': 3}
+completed=3100/62161 total_done=3100 status_counts={'ok': 3097, 'skipped_source_too_short': 3}
+completed=3200/62161 total_done=3200 status_counts={'ok': 3197, 'skipped_source_too_short': 3}
+completed=3300/62161 total_done=3300 status_counts={'ok': 3297, 'skipped_source_too_short': 3}
+completed=3400/62161 total_done=3400 status_counts={'ok': 3397, 'skipped_source_too_short': 3}
+completed=3500/62161 total_done=3500 status_counts={'ok': 3497, 'skipped_source_too_short': 3}
+completed=3600/62161 total_done=3600 status_counts={'ok': 3597, 'skipped_source_too_short': 3}
+completed=3700/62161 total_done=3700 status_counts={'ok': 3697, 'skipped_source_too_short': 3}
+completed=3800/62161 total_done=3800 status_counts={'ok': 3796, 'skipped_source_too_short': 4}
+completed=3900/62161 total_done=3900 status_counts={'ok': 3896, 'skipped_source_too_short': 4}
+completed=4000/62161 total_done=4000 status_counts={'ok': 3994, 'skipped_source_too_short': 6}
+completed=4100/62161 total_done=4100 status_counts={'ok': 4094, 'skipped_source_too_short': 6}
+completed=4200/62161 total_done=4200 status_counts={'ok': 4194, 'skipped_source_too_short': 6}
+completed=4300/62161 total_done=4300 status_counts={'ok': 4294, 'skipped_source_too_short': 6}
+completed=4400/62161 total_done=4400 status_counts={'ok': 4394, 'skipped_source_too_short': 6}
+completed=4500/62161 total_done=4500 status_counts={'ok': 4494, 'skipped_source_too_short': 6}
+completed=4600/62161 total_done=4600 status_counts={'ok': 4594, 'skipped_source_too_short': 6}
+completed=4700/62161 total_done=4700 status_counts={'ok': 4694, 'skipped_source_too_short': 6}
+completed=4800/62161 total_done=4800 status_counts={'ok': 4794, 'skipped_source_too_short': 6}
+completed=4900/62161 total_done=4900 status_counts={'ok': 4894, 'skipped_source_too_short': 6}
+completed=5000/62161 total_done=5000 status_counts={'ok': 4994, 'skipped_source_too_short': 6}
+completed=5100/62161 total_done=5100 status_counts={'ok': 5093, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=5200/62161 total_done=5200 status_counts={'ok': 5193, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=5300/62161 total_done=5300 status_counts={'ok': 5293, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=5400/62161 total_done=5400 status_counts={'ok': 5393, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=5500/62161 total_done=5500 status_counts={'ok': 5493, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=5600/62161 total_done=5600 status_counts={'ok': 5593, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=5700/62161 total_done=5700 status_counts={'ok': 5693, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=5800/62161 total_done=5800 status_counts={'ok': 5793, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=5900/62161 total_done=5900 status_counts={'ok': 5893, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=6000/62161 total_done=6000 status_counts={'ok': 5993, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=6100/62161 total_done=6100 status_counts={'ok': 6093, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=6200/62161 total_done=6200 status_counts={'ok': 6193, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=6300/62161 total_done=6300 status_counts={'ok': 6293, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=6400/62161 total_done=6400 status_counts={'ok': 6393, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=6500/62161 total_done=6500 status_counts={'ok': 6493, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=6600/62161 total_done=6600 status_counts={'ok': 6593, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=6700/62161 total_done=6700 status_counts={'ok': 6693, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=6800/62161 total_done=6800 status_counts={'ok': 6793, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=6900/62161 total_done=6900 status_counts={'ok': 6893, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=7000/62161 total_done=7000 status_counts={'ok': 6993, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=7100/62161 total_done=7100 status_counts={'ok': 7093, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=7200/62161 total_done=7200 status_counts={'ok': 7193, 'skipped_source_too_short': 6, 'invalid_raw_sync': 1}
+completed=7300/62161 total_done=7300 status_counts={'ok': 7292, 'skipped_source_too_short': 6, 'invalid_raw_sync': 2}
+completed=7400/62161 total_done=7400 status_counts={'ok': 7392, 'skipped_source_too_short': 6, 'invalid_raw_sync': 2}
+completed=7500/62161 total_done=7500 status_counts={'ok': 7492, 'skipped_source_too_short': 6, 'invalid_raw_sync': 2}
+completed=7600/62161 total_done=7600 status_counts={'ok': 7592, 'skipped_source_too_short': 6, 'invalid_raw_sync': 2}
+completed=7700/62161 total_done=7700 status_counts={'ok': 7692, 'skipped_source_too_short': 6, 'invalid_raw_sync': 2}
+completed=7800/62161 total_done=7800 status_counts={'ok': 7792, 'skipped_source_too_short': 6, 'invalid_raw_sync': 2}
+completed=7900/62161 total_done=7900 status_counts={'ok': 7892, 'skipped_source_too_short': 6, 'invalid_raw_sync': 2}
+completed=8000/62161 total_done=8000 status_counts={'ok': 7992, 'skipped_source_too_short': 6, 'invalid_raw_sync': 2}
+completed=8100/62161 total_done=8100 status_counts={'ok': 8092, 'skipped_source_too_short': 6, 'invalid_raw_sync': 2}
+completed=8200/62161 total_done=8200 status_counts={'ok': 8192, 'skipped_source_too_short': 6, 'invalid_raw_sync': 2}
+completed=8300/62161 total_done=8300 status_counts={'ok': 8292, 'skipped_source_too_short': 6, 'invalid_raw_sync': 2}
+completed=8400/62161 total_done=8400 status_counts={'ok': 8392, 'skipped_source_too_short': 6, 'invalid_raw_sync': 2}
+completed=8500/62161 total_done=8500 status_counts={'ok': 8492, 'skipped_source_too_short': 6, 'invalid_raw_sync': 2}
+completed=8600/62161 total_done=8600 status_counts={'ok': 8592, 'skipped_source_too_short': 6, 'invalid_raw_sync': 2}
+completed=8700/62161 total_done=8700 status_counts={'ok': 8692, 'skipped_source_too_short': 6, 'invalid_raw_sync': 2}
+completed=8800/62161 total_done=8800 status_counts={'ok': 8792, 'skipped_source_too_short': 6, 'invalid_raw_sync': 2}
+completed=8900/62161 total_done=8900 status_counts={'ok': 8892, 'skipped_source_too_short': 6, 'invalid_raw_sync': 2}
+completed=9000/62161 total_done=9000 status_counts={'ok': 8992, 'skipped_source_too_short': 6, 'invalid_raw_sync': 2}
+completed=9100/62161 total_done=9100 status_counts={'ok': 9092, 'skipped_source_too_short': 6, 'invalid_raw_sync': 2}
+completed=9200/62161 total_done=9200 status_counts={'ok': 9192, 'skipped_source_too_short': 6, 'invalid_raw_sync': 2}
+completed=9300/62161 total_done=9300 status_counts={'ok': 9292, 'skipped_source_too_short': 6, 'invalid_raw_sync': 2}
+completed=9400/62161 total_done=9400 status_counts={'ok': 9391, 'skipped_source_too_short': 6, 'invalid_raw_sync': 3}
+completed=9500/62161 total_done=9500 status_counts={'ok': 9490, 'skipped_source_too_short': 7, 'invalid_raw_sync': 3}
+completed=9600/62161 total_done=9600 status_counts={'ok': 9589, 'skipped_source_too_short': 8, 'invalid_raw_sync': 3}
+completed=9700/62161 total_done=9700 status_counts={'ok': 9689, 'skipped_source_too_short': 8, 'invalid_raw_sync': 3}
+completed=9800/62161 total_done=9800 status_counts={'ok': 9788, 'skipped_source_too_short': 9, 'invalid_raw_sync': 3}
+completed=9900/62161 total_done=9900 status_counts={'ok': 9888, 'skipped_source_too_short': 9, 'invalid_raw_sync': 3}
+completed=10000/62161 total_done=10000 status_counts={'ok': 9988, 'skipped_source_too_short': 9, 'invalid_raw_sync': 3}
+completed=10100/62161 total_done=10100 status_counts={'ok': 10088, 'skipped_source_too_short': 9, 'invalid_raw_sync': 3}
+completed=10200/62161 total_done=10200 status_counts={'ok': 10188, 'skipped_source_too_short': 9, 'invalid_raw_sync': 3}
+completed=10300/62161 total_done=10300 status_counts={'ok': 10288, 'skipped_source_too_short': 9, 'invalid_raw_sync': 3}
+completed=10400/62161 total_done=10400 status_counts={'ok': 10387, 'skipped_source_too_short': 10, 'invalid_raw_sync': 3}
+completed=10500/62161 total_done=10500 status_counts={'ok': 10487, 'skipped_source_too_short': 10, 'invalid_raw_sync': 3}
+completed=10600/62161 total_done=10600 status_counts={'ok': 10586, 'skipped_source_too_short': 11, 'invalid_raw_sync': 3}
+completed=10700/62161 total_done=10700 status_counts={'ok': 10686, 'skipped_source_too_short': 11, 'invalid_raw_sync': 3}
+completed=10800/62161 total_done=10800 status_counts={'ok': 10786, 'skipped_source_too_short': 11, 'invalid_raw_sync': 3}
+completed=10900/62161 total_done=10900 status_counts={'ok': 10885, 'skipped_source_too_short': 11, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 1}
+completed=11000/62161 total_done=11000 status_counts={'ok': 10985, 'skipped_source_too_short': 11, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 1}
+completed=11100/62161 total_done=11100 status_counts={'ok': 11084, 'skipped_source_too_short': 12, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 1}
+completed=11200/62161 total_done=11200 status_counts={'ok': 11184, 'skipped_source_too_short': 12, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 1}
+completed=11300/62161 total_done=11300 status_counts={'ok': 11284, 'skipped_source_too_short': 12, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 1}
+completed=11400/62161 total_done=11400 status_counts={'ok': 11384, 'skipped_source_too_short': 12, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 1}
+completed=11500/62161 total_done=11500 status_counts={'ok': 11484, 'skipped_source_too_short': 12, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 1}
+completed=11600/62161 total_done=11600 status_counts={'ok': 11584, 'skipped_source_too_short': 12, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 1}
+completed=11700/62161 total_done=11700 status_counts={'ok': 11684, 'skipped_source_too_short': 12, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 1}
+completed=11800/62161 total_done=11800 status_counts={'ok': 11784, 'skipped_source_too_short': 12, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 1}
+completed=11900/62161 total_done=11900 status_counts={'ok': 11882, 'skipped_source_too_short': 13, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=12000/62161 total_done=12000 status_counts={'ok': 11982, 'skipped_source_too_short': 13, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=12100/62161 total_done=12100 status_counts={'ok': 12082, 'skipped_source_too_short': 13, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=12200/62161 total_done=12200 status_counts={'ok': 12182, 'skipped_source_too_short': 13, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=12300/62161 total_done=12300 status_counts={'ok': 12282, 'skipped_source_too_short': 13, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=12400/62161 total_done=12400 status_counts={'ok': 12381, 'skipped_source_too_short': 14, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=12500/62161 total_done=12500 status_counts={'ok': 12481, 'skipped_source_too_short': 14, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=12600/62161 total_done=12600 status_counts={'ok': 12580, 'skipped_source_too_short': 15, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=12700/62161 total_done=12700 status_counts={'ok': 12680, 'skipped_source_too_short': 15, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=12800/62161 total_done=12800 status_counts={'ok': 12779, 'skipped_source_too_short': 16, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=12900/62161 total_done=12900 status_counts={'ok': 12879, 'skipped_source_too_short': 16, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=13000/62161 total_done=13000 status_counts={'ok': 12979, 'skipped_source_too_short': 16, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=13100/62161 total_done=13100 status_counts={'ok': 13079, 'skipped_source_too_short': 16, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=13200/62161 total_done=13200 status_counts={'ok': 13179, 'skipped_source_too_short': 16, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=13300/62161 total_done=13300 status_counts={'ok': 13279, 'skipped_source_too_short': 16, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=13400/62161 total_done=13400 status_counts={'ok': 13379, 'skipped_source_too_short': 16, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=13500/62161 total_done=13500 status_counts={'ok': 13479, 'skipped_source_too_short': 16, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=13600/62161 total_done=13600 status_counts={'ok': 13579, 'skipped_source_too_short': 16, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=13700/62161 total_done=13700 status_counts={'ok': 13678, 'skipped_source_too_short': 17, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=13800/62161 total_done=13800 status_counts={'ok': 13777, 'skipped_source_too_short': 18, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=13900/62161 total_done=13900 status_counts={'ok': 13877, 'skipped_source_too_short': 18, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=14000/62161 total_done=14000 status_counts={'ok': 13977, 'skipped_source_too_short': 18, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=14100/62161 total_done=14100 status_counts={'ok': 14077, 'skipped_source_too_short': 18, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=14200/62161 total_done=14200 status_counts={'ok': 14177, 'skipped_source_too_short': 18, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=14300/62161 total_done=14300 status_counts={'ok': 14277, 'skipped_source_too_short': 18, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=14400/62161 total_done=14400 status_counts={'ok': 14377, 'skipped_source_too_short': 18, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=14500/62161 total_done=14500 status_counts={'ok': 14477, 'skipped_source_too_short': 18, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=14600/62161 total_done=14600 status_counts={'ok': 14577, 'skipped_source_too_short': 18, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=14700/62161 total_done=14700 status_counts={'ok': 14677, 'skipped_source_too_short': 18, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=14800/62161 total_done=14800 status_counts={'ok': 14777, 'skipped_source_too_short': 18, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 2}
+completed=14900/62161 total_done=14900 status_counts={'ok': 14876, 'skipped_source_too_short': 18, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 3}
+completed=15000/62161 total_done=15000 status_counts={'ok': 14976, 'skipped_source_too_short': 18, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 3}
+completed=15100/62161 total_done=15100 status_counts={'ok': 15076, 'skipped_source_too_short': 18, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 3}
+completed=15200/62161 total_done=15200 status_counts={'ok': 15176, 'skipped_source_too_short': 18, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 3}
+completed=15300/62161 total_done=15300 status_counts={'ok': 15276, 'skipped_source_too_short': 18, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 3}
+completed=15400/62161 total_done=15400 status_counts={'ok': 15375, 'skipped_source_too_short': 19, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 3}
+completed=15500/62161 total_done=15500 status_counts={'ok': 15475, 'skipped_source_too_short': 19, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 3}
+completed=15600/62161 total_done=15600 status_counts={'ok': 15575, 'skipped_source_too_short': 19, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 3}
+completed=15700/62161 total_done=15700 status_counts={'ok': 15675, 'skipped_source_too_short': 19, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 3}
+completed=15800/62161 total_done=15800 status_counts={'ok': 15775, 'skipped_source_too_short': 19, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 3}
+completed=15900/62161 total_done=15900 status_counts={'ok': 15875, 'skipped_source_too_short': 19, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 3}
+completed=16000/62161 total_done=16000 status_counts={'ok': 15975, 'skipped_source_too_short': 19, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 3}
+completed=16100/62161 total_done=16100 status_counts={'ok': 16075, 'skipped_source_too_short': 19, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 3}
+completed=16200/62161 total_done=16200 status_counts={'ok': 16175, 'skipped_source_too_short': 19, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 3}
+completed=16300/62161 total_done=16300 status_counts={'ok': 16275, 'skipped_source_too_short': 19, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 3}
+completed=16400/62161 total_done=16400 status_counts={'ok': 16375, 'skipped_source_too_short': 19, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 3}
+completed=16500/62161 total_done=16500 status_counts={'ok': 16475, 'skipped_source_too_short': 19, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 3}
+completed=16600/62161 total_done=16600 status_counts={'ok': 16575, 'skipped_source_too_short': 19, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 3}
+completed=16700/62161 total_done=16700 status_counts={'ok': 16675, 'skipped_source_too_short': 19, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 3}
+completed=16800/62161 total_done=16800 status_counts={'ok': 16775, 'skipped_source_too_short': 19, 'invalid_raw_sync': 3, 'sync_out_of_source_range': 3}
+completed=16900/62161 total_done=16900 status_counts={'ok': 16874, 'skipped_source_too_short': 19, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=17000/62161 total_done=17000 status_counts={'ok': 16974, 'skipped_source_too_short': 19, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=17100/62161 total_done=17100 status_counts={'ok': 17073, 'skipped_source_too_short': 20, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=17200/62161 total_done=17200 status_counts={'ok': 17173, 'skipped_source_too_short': 20, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=17300/62161 total_done=17300 status_counts={'ok': 17273, 'skipped_source_too_short': 20, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=17400/62161 total_done=17400 status_counts={'ok': 17373, 'skipped_source_too_short': 20, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=17500/62161 total_done=17500 status_counts={'ok': 17473, 'skipped_source_too_short': 20, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=17600/62161 total_done=17600 status_counts={'ok': 17573, 'skipped_source_too_short': 20, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=17700/62161 total_done=17700 status_counts={'ok': 17673, 'skipped_source_too_short': 20, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=17800/62161 total_done=17800 status_counts={'ok': 17773, 'skipped_source_too_short': 20, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=17900/62161 total_done=17900 status_counts={'ok': 17873, 'skipped_source_too_short': 20, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=18000/62161 total_done=18000 status_counts={'ok': 17973, 'skipped_source_too_short': 20, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=18100/62161 total_done=18100 status_counts={'ok': 18073, 'skipped_source_too_short': 20, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=18200/62161 total_done=18200 status_counts={'ok': 18173, 'skipped_source_too_short': 20, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=18300/62161 total_done=18300 status_counts={'ok': 18273, 'skipped_source_too_short': 20, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=18400/62161 total_done=18400 status_counts={'ok': 18372, 'skipped_source_too_short': 21, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=18500/62161 total_done=18500 status_counts={'ok': 18472, 'skipped_source_too_short': 21, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=18600/62161 total_done=18600 status_counts={'ok': 18572, 'skipped_source_too_short': 21, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=18700/62161 total_done=18700 status_counts={'ok': 18672, 'skipped_source_too_short': 21, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=18800/62161 total_done=18800 status_counts={'ok': 18772, 'skipped_source_too_short': 21, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=18900/62161 total_done=18900 status_counts={'ok': 18871, 'skipped_source_too_short': 22, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=19000/62161 total_done=19000 status_counts={'ok': 18971, 'skipped_source_too_short': 22, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=19100/62161 total_done=19100 status_counts={'ok': 19071, 'skipped_source_too_short': 22, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=19200/62161 total_done=19200 status_counts={'ok': 19170, 'skipped_source_too_short': 23, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=19300/62161 total_done=19300 status_counts={'ok': 19270, 'skipped_source_too_short': 23, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=19400/62161 total_done=19400 status_counts={'ok': 19370, 'skipped_source_too_short': 23, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=19500/62161 total_done=19500 status_counts={'ok': 19470, 'skipped_source_too_short': 23, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=19600/62161 total_done=19600 status_counts={'ok': 19570, 'skipped_source_too_short': 23, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=19700/62161 total_done=19700 status_counts={'ok': 19670, 'skipped_source_too_short': 23, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=19800/62161 total_done=19800 status_counts={'ok': 19770, 'skipped_source_too_short': 23, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=19900/62161 total_done=19900 status_counts={'ok': 19870, 'skipped_source_too_short': 23, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=20000/62161 total_done=20000 status_counts={'ok': 19970, 'skipped_source_too_short': 23, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=20100/62161 total_done=20100 status_counts={'ok': 20070, 'skipped_source_too_short': 23, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=20200/62161 total_done=20200 status_counts={'ok': 20170, 'skipped_source_too_short': 23, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 3}
+completed=20300/62161 total_done=20300 status_counts={'ok': 20269, 'skipped_source_too_short': 23, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=20400/62161 total_done=20400 status_counts={'ok': 20369, 'skipped_source_too_short': 23, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=20500/62161 total_done=20500 status_counts={'ok': 20469, 'skipped_source_too_short': 23, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=20600/62161 total_done=20600 status_counts={'ok': 20569, 'skipped_source_too_short': 23, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=20700/62161 total_done=20700 status_counts={'ok': 20669, 'skipped_source_too_short': 23, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=20800/62161 total_done=20800 status_counts={'ok': 20769, 'skipped_source_too_short': 23, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=20900/62161 total_done=20900 status_counts={'ok': 20868, 'skipped_source_too_short': 24, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=21000/62161 total_done=21000 status_counts={'ok': 20968, 'skipped_source_too_short': 24, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=21100/62161 total_done=21100 status_counts={'ok': 21068, 'skipped_source_too_short': 24, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=21200/62161 total_done=21200 status_counts={'ok': 21168, 'skipped_source_too_short': 24, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=21300/62161 total_done=21300 status_counts={'ok': 21268, 'skipped_source_too_short': 24, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=21400/62161 total_done=21400 status_counts={'ok': 21368, 'skipped_source_too_short': 24, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=21500/62161 total_done=21500 status_counts={'ok': 21468, 'skipped_source_too_short': 24, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=21600/62161 total_done=21600 status_counts={'ok': 21568, 'skipped_source_too_short': 24, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=21700/62161 total_done=21700 status_counts={'ok': 21668, 'skipped_source_too_short': 24, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=21800/62161 total_done=21800 status_counts={'ok': 21768, 'skipped_source_too_short': 24, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=21900/62161 total_done=21900 status_counts={'ok': 21868, 'skipped_source_too_short': 24, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=22000/62161 total_done=22000 status_counts={'ok': 21968, 'skipped_source_too_short': 24, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=22100/62161 total_done=22100 status_counts={'ok': 22068, 'skipped_source_too_short': 24, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=22200/62161 total_done=22200 status_counts={'ok': 22168, 'skipped_source_too_short': 24, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=22300/62161 total_done=22300 status_counts={'ok': 22268, 'skipped_source_too_short': 24, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=22400/62161 total_done=22400 status_counts={'ok': 22368, 'skipped_source_too_short': 24, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=22500/62161 total_done=22500 status_counts={'ok': 22468, 'skipped_source_too_short': 24, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=22600/62161 total_done=22600 status_counts={'ok': 22568, 'skipped_source_too_short': 24, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=22700/62161 total_done=22700 status_counts={'ok': 22668, 'skipped_source_too_short': 24, 'invalid_raw_sync': 4, 'sync_out_of_source_range': 4}
+completed=22800/62161 total_done=22800 status_counts={'ok': 22767, 'skipped_source_too_short': 24, 'invalid_raw_sync': 5, 'sync_out_of_source_range': 4}
+completed=22900/62161 total_done=22900 status_counts={'ok': 22867, 'skipped_source_too_short': 24, 'invalid_raw_sync': 5, 'sync_out_of_source_range': 4}
+completed=23000/62161 total_done=23000 status_counts={'ok': 22967, 'skipped_source_too_short': 24, 'invalid_raw_sync': 5, 'sync_out_of_source_range': 4}
+completed=23100/62161 total_done=23100 status_counts={'ok': 23067, 'skipped_source_too_short': 24, 'invalid_raw_sync': 5, 'sync_out_of_source_range': 4}
+completed=23200/62161 total_done=23200 status_counts={'ok': 23167, 'skipped_source_too_short': 24, 'invalid_raw_sync': 5, 'sync_out_of_source_range': 4}
+completed=23300/62161 total_done=23300 status_counts={'ok': 23267, 'skipped_source_too_short': 24, 'invalid_raw_sync': 5, 'sync_out_of_source_range': 4}
+completed=23400/62161 total_done=23400 status_counts={'ok': 23367, 'skipped_source_too_short': 24, 'invalid_raw_sync': 5, 'sync_out_of_source_range': 4}
+completed=23500/62161 total_done=23500 status_counts={'ok': 23467, 'skipped_source_too_short': 24, 'invalid_raw_sync': 5, 'sync_out_of_source_range': 4}
+completed=23600/62161 total_done=23600 status_counts={'ok': 23567, 'skipped_source_too_short': 24, 'invalid_raw_sync': 5, 'sync_out_of_source_range': 4}
+completed=23700/62161 total_done=23700 status_counts={'ok': 23667, 'skipped_source_too_short': 24, 'invalid_raw_sync': 5, 'sync_out_of_source_range': 4}
+completed=23800/62161 total_done=23800 status_counts={'ok': 23767, 'skipped_source_too_short': 24, 'invalid_raw_sync': 5, 'sync_out_of_source_range': 4}
+completed=23900/62161 total_done=23900 status_counts={'ok': 23867, 'skipped_source_too_short': 24, 'invalid_raw_sync': 5, 'sync_out_of_source_range': 4}
+completed=24000/62161 total_done=24000 status_counts={'ok': 23967, 'skipped_source_too_short': 24, 'invalid_raw_sync': 5, 'sync_out_of_source_range': 4}
+completed=24100/62161 total_done=24100 status_counts={'ok': 24067, 'skipped_source_too_short': 24, 'invalid_raw_sync': 5, 'sync_out_of_source_range': 4}
+completed=24200/62161 total_done=24200 status_counts={'ok': 24166, 'skipped_source_too_short': 24, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 4}
+completed=24300/62161 total_done=24300 status_counts={'ok': 24266, 'skipped_source_too_short': 24, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 4}
+completed=24400/62161 total_done=24400 status_counts={'ok': 24366, 'skipped_source_too_short': 24, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 4}
+completed=24500/62161 total_done=24500 status_counts={'ok': 24465, 'skipped_source_too_short': 25, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 4}
+completed=24600/62161 total_done=24600 status_counts={'ok': 24565, 'skipped_source_too_short': 25, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 4}
+completed=24700/62161 total_done=24700 status_counts={'ok': 24665, 'skipped_source_too_short': 25, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 4}
+completed=24800/62161 total_done=24800 status_counts={'ok': 24765, 'skipped_source_too_short': 25, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 4}
+completed=24900/62161 total_done=24900 status_counts={'ok': 24865, 'skipped_source_too_short': 25, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 4}
+completed=25000/62161 total_done=25000 status_counts={'ok': 24965, 'skipped_source_too_short': 25, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 4}
+completed=25100/62161 total_done=25100 status_counts={'ok': 25065, 'skipped_source_too_short': 25, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 4}
+completed=25200/62161 total_done=25200 status_counts={'ok': 25164, 'skipped_source_too_short': 26, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 4}
+completed=25300/62161 total_done=25300 status_counts={'ok': 25264, 'skipped_source_too_short': 26, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 4}
+completed=25400/62161 total_done=25400 status_counts={'ok': 25364, 'skipped_source_too_short': 26, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 4}
+completed=25500/62161 total_done=25500 status_counts={'ok': 25463, 'skipped_source_too_short': 26, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=25600/62161 total_done=25600 status_counts={'ok': 25563, 'skipped_source_too_short': 26, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=25700/62161 total_done=25700 status_counts={'ok': 25663, 'skipped_source_too_short': 26, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=25800/62161 total_done=25800 status_counts={'ok': 25763, 'skipped_source_too_short': 26, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=25900/62161 total_done=25900 status_counts={'ok': 25863, 'skipped_source_too_short': 26, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=26000/62161 total_done=26000 status_counts={'ok': 25963, 'skipped_source_too_short': 26, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=26100/62161 total_done=26100 status_counts={'ok': 26063, 'skipped_source_too_short': 26, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=26200/62161 total_done=26200 status_counts={'ok': 26162, 'skipped_source_too_short': 27, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=26300/62161 total_done=26300 status_counts={'ok': 26262, 'skipped_source_too_short': 27, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=26400/62161 total_done=26400 status_counts={'ok': 26362, 'skipped_source_too_short': 27, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=26500/62161 total_done=26500 status_counts={'ok': 26462, 'skipped_source_too_short': 27, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=26600/62161 total_done=26600 status_counts={'ok': 26562, 'skipped_source_too_short': 27, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=26700/62161 total_done=26700 status_counts={'ok': 26662, 'skipped_source_too_short': 27, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=26800/62161 total_done=26800 status_counts={'ok': 26762, 'skipped_source_too_short': 27, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=26900/62161 total_done=26900 status_counts={'ok': 26862, 'skipped_source_too_short': 27, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=27000/62161 total_done=27000 status_counts={'ok': 26962, 'skipped_source_too_short': 27, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=27100/62161 total_done=27100 status_counts={'ok': 27062, 'skipped_source_too_short': 27, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=27200/62161 total_done=27200 status_counts={'ok': 27162, 'skipped_source_too_short': 27, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=27300/62161 total_done=27300 status_counts={'ok': 27262, 'skipped_source_too_short': 27, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=27400/62161 total_done=27400 status_counts={'ok': 27362, 'skipped_source_too_short': 27, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=27500/62161 total_done=27500 status_counts={'ok': 27461, 'skipped_source_too_short': 28, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=27600/62161 total_done=27600 status_counts={'ok': 27561, 'skipped_source_too_short': 28, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=27700/62161 total_done=27700 status_counts={'ok': 27660, 'skipped_source_too_short': 29, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=27800/62161 total_done=27800 status_counts={'ok': 27760, 'skipped_source_too_short': 29, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=27900/62161 total_done=27900 status_counts={'ok': 27860, 'skipped_source_too_short': 29, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=28000/62161 total_done=28000 status_counts={'ok': 27960, 'skipped_source_too_short': 29, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=28100/62161 total_done=28100 status_counts={'ok': 28060, 'skipped_source_too_short': 29, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=28200/62161 total_done=28200 status_counts={'ok': 28160, 'skipped_source_too_short': 29, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=28300/62161 total_done=28300 status_counts={'ok': 28260, 'skipped_source_too_short': 29, 'invalid_raw_sync': 6, 'sync_out_of_source_range': 5}
+completed=28400/62161 total_done=28400 status_counts={'ok': 28358, 'skipped_source_too_short': 30, 'invalid_raw_sync': 7, 'sync_out_of_source_range': 5}
+completed=28500/62161 total_done=28500 status_counts={'ok': 28458, 'skipped_source_too_short': 30, 'invalid_raw_sync': 7, 'sync_out_of_source_range': 5}
+completed=28600/62161 total_done=28600 status_counts={'ok': 28558, 'skipped_source_too_short': 30, 'invalid_raw_sync': 7, 'sync_out_of_source_range': 5}
+completed=28700/62161 total_done=28700 status_counts={'ok': 28658, 'skipped_source_too_short': 30, 'invalid_raw_sync': 7, 'sync_out_of_source_range': 5}
+completed=28800/62161 total_done=28800 status_counts={'ok': 28758, 'skipped_source_too_short': 30, 'invalid_raw_sync': 7, 'sync_out_of_source_range': 5}
+completed=28900/62161 total_done=28900 status_counts={'ok': 28856, 'skipped_source_too_short': 32, 'invalid_raw_sync': 7, 'sync_out_of_source_range': 5}
+completed=29000/62161 total_done=29000 status_counts={'ok': 28955, 'skipped_source_too_short': 32, 'invalid_raw_sync': 8, 'sync_out_of_source_range': 5}
+completed=29100/62161 total_done=29100 status_counts={'ok': 29055, 'skipped_source_too_short': 32, 'invalid_raw_sync': 8, 'sync_out_of_source_range': 5}
+completed=29200/62161 total_done=29200 status_counts={'ok': 29155, 'skipped_source_too_short': 32, 'invalid_raw_sync': 8, 'sync_out_of_source_range': 5}
+completed=29300/62161 total_done=29300 status_counts={'ok': 29255, 'skipped_source_too_short': 32, 'invalid_raw_sync': 8, 'sync_out_of_source_range': 5}
+completed=29400/62161 total_done=29400 status_counts={'ok': 29355, 'skipped_source_too_short': 32, 'invalid_raw_sync': 8, 'sync_out_of_source_range': 5}
+completed=29500/62161 total_done=29500 status_counts={'ok': 29455, 'skipped_source_too_short': 32, 'invalid_raw_sync': 8, 'sync_out_of_source_range': 5}
+completed=29600/62161 total_done=29600 status_counts={'ok': 29555, 'skipped_source_too_short': 32, 'invalid_raw_sync': 8, 'sync_out_of_source_range': 5}
+completed=29700/62161 total_done=29700 status_counts={'ok': 29655, 'skipped_source_too_short': 32, 'invalid_raw_sync': 8, 'sync_out_of_source_range': 5}
+completed=29800/62161 total_done=29800 status_counts={'ok': 29755, 'skipped_source_too_short': 32, 'invalid_raw_sync': 8, 'sync_out_of_source_range': 5}
+completed=29900/62161 total_done=29900 status_counts={'ok': 29855, 'skipped_source_too_short': 32, 'invalid_raw_sync': 8, 'sync_out_of_source_range': 5}
+completed=30000/62161 total_done=30000 status_counts={'ok': 29955, 'skipped_source_too_short': 32, 'invalid_raw_sync': 8, 'sync_out_of_source_range': 5}
+completed=30100/62161 total_done=30100 status_counts={'ok': 30055, 'skipped_source_too_short': 32, 'invalid_raw_sync': 8, 'sync_out_of_source_range': 5}
+completed=30200/62161 total_done=30200 status_counts={'ok': 30154, 'skipped_source_too_short': 32, 'invalid_raw_sync': 9, 'sync_out_of_source_range': 5}
+completed=30300/62161 total_done=30300 status_counts={'ok': 30254, 'skipped_source_too_short': 32, 'invalid_raw_sync': 9, 'sync_out_of_source_range': 5}
+completed=30400/62161 total_done=30400 status_counts={'ok': 30354, 'skipped_source_too_short': 32, 'invalid_raw_sync': 9, 'sync_out_of_source_range': 5}
+completed=30500/62161 total_done=30500 status_counts={'ok': 30454, 'skipped_source_too_short': 32, 'invalid_raw_sync': 9, 'sync_out_of_source_range': 5}
+completed=30600/62161 total_done=30600 status_counts={'ok': 30554, 'skipped_source_too_short': 32, 'invalid_raw_sync': 9, 'sync_out_of_source_range': 5}
+completed=30700/62161 total_done=30700 status_counts={'ok': 30654, 'skipped_source_too_short': 32, 'invalid_raw_sync': 9, 'sync_out_of_source_range': 5}
+completed=30800/62161 total_done=30800 status_counts={'ok': 30754, 'skipped_source_too_short': 32, 'invalid_raw_sync': 9, 'sync_out_of_source_range': 5}
+completed=30900/62161 total_done=30900 status_counts={'ok': 30854, 'skipped_source_too_short': 32, 'invalid_raw_sync': 9, 'sync_out_of_source_range': 5}
+completed=31000/62161 total_done=31000 status_counts={'ok': 30954, 'skipped_source_too_short': 32, 'invalid_raw_sync': 9, 'sync_out_of_source_range': 5}
+completed=31100/62161 total_done=31100 status_counts={'ok': 31054, 'skipped_source_too_short': 32, 'invalid_raw_sync': 9, 'sync_out_of_source_range': 5}
+completed=31200/62161 total_done=31200 status_counts={'ok': 31154, 'skipped_source_too_short': 32, 'invalid_raw_sync': 9, 'sync_out_of_source_range': 5}
+completed=31300/62161 total_done=31300 status_counts={'ok': 31254, 'skipped_source_too_short': 32, 'invalid_raw_sync': 9, 'sync_out_of_source_range': 5}
+completed=31400/62161 total_done=31400 status_counts={'ok': 31354, 'skipped_source_too_short': 32, 'invalid_raw_sync': 9, 'sync_out_of_source_range': 5}
+completed=31500/62161 total_done=31500 status_counts={'ok': 31454, 'skipped_source_too_short': 32, 'invalid_raw_sync': 9, 'sync_out_of_source_range': 5}
+completed=31600/62161 total_done=31600 status_counts={'ok': 31554, 'skipped_source_too_short': 32, 'invalid_raw_sync': 9, 'sync_out_of_source_range': 5}
+completed=31700/62161 total_done=31700 status_counts={'ok': 31654, 'skipped_source_too_short': 32, 'invalid_raw_sync': 9, 'sync_out_of_source_range': 5}
+completed=31800/62161 total_done=31800 status_counts={'ok': 31752, 'skipped_source_too_short': 33, 'invalid_raw_sync': 10, 'sync_out_of_source_range': 5}
+completed=31900/62161 total_done=31900 status_counts={'ok': 31850, 'skipped_source_too_short': 34, 'invalid_raw_sync': 11, 'sync_out_of_source_range': 5}
+completed=32000/62161 total_done=32000 status_counts={'ok': 31950, 'skipped_source_too_short': 34, 'invalid_raw_sync': 11, 'sync_out_of_source_range': 5}
+completed=32100/62161 total_done=32100 status_counts={'ok': 32050, 'skipped_source_too_short': 34, 'invalid_raw_sync': 11, 'sync_out_of_source_range': 5}
+completed=32200/62161 total_done=32200 status_counts={'ok': 32149, 'skipped_source_too_short': 35, 'invalid_raw_sync': 11, 'sync_out_of_source_range': 5}
+completed=32300/62161 total_done=32300 status_counts={'ok': 32249, 'skipped_source_too_short': 35, 'invalid_raw_sync': 11, 'sync_out_of_source_range': 5}
+completed=32400/62161 total_done=32400 status_counts={'ok': 32349, 'skipped_source_too_short': 35, 'invalid_raw_sync': 11, 'sync_out_of_source_range': 5}
+completed=32500/62161 total_done=32500 status_counts={'ok': 32448, 'skipped_source_too_short': 36, 'invalid_raw_sync': 11, 'sync_out_of_source_range': 5}
+completed=32600/62161 total_done=32600 status_counts={'ok': 32548, 'skipped_source_too_short': 36, 'invalid_raw_sync': 11, 'sync_out_of_source_range': 5}
+completed=32700/62161 total_done=32700 status_counts={'ok': 32648, 'skipped_source_too_short': 36, 'invalid_raw_sync': 11, 'sync_out_of_source_range': 5}
+completed=32800/62161 total_done=32800 status_counts={'ok': 32748, 'skipped_source_too_short': 36, 'invalid_raw_sync': 11, 'sync_out_of_source_range': 5}
+completed=32900/62161 total_done=32900 status_counts={'ok': 32848, 'skipped_source_too_short': 36, 'invalid_raw_sync': 11, 'sync_out_of_source_range': 5}
+completed=33000/62161 total_done=33000 status_counts={'ok': 32948, 'skipped_source_too_short': 36, 'invalid_raw_sync': 11, 'sync_out_of_source_range': 5}
+completed=33100/62161 total_done=33100 status_counts={'ok': 33048, 'skipped_source_too_short': 36, 'invalid_raw_sync': 11, 'sync_out_of_source_range': 5}
+completed=33200/62161 total_done=33200 status_counts={'ok': 33147, 'skipped_source_too_short': 36, 'invalid_raw_sync': 11, 'sync_out_of_source_range': 6}
+completed=33300/62161 total_done=33300 status_counts={'ok': 33246, 'skipped_source_too_short': 36, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=33400/62161 total_done=33400 status_counts={'ok': 33346, 'skipped_source_too_short': 36, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=33500/62161 total_done=33500 status_counts={'ok': 33445, 'skipped_source_too_short': 37, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=33600/62161 total_done=33600 status_counts={'ok': 33545, 'skipped_source_too_short': 37, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=33700/62161 total_done=33700 status_counts={'ok': 33645, 'skipped_source_too_short': 37, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=33800/62161 total_done=33800 status_counts={'ok': 33744, 'skipped_source_too_short': 38, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=33900/62161 total_done=33900 status_counts={'ok': 33844, 'skipped_source_too_short': 38, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=34000/62161 total_done=34000 status_counts={'ok': 33944, 'skipped_source_too_short': 38, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=34100/62161 total_done=34100 status_counts={'ok': 34044, 'skipped_source_too_short': 38, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=34200/62161 total_done=34200 status_counts={'ok': 34144, 'skipped_source_too_short': 38, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=34300/62161 total_done=34300 status_counts={'ok': 34244, 'skipped_source_too_short': 38, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=34400/62161 total_done=34400 status_counts={'ok': 34344, 'skipped_source_too_short': 38, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=34500/62161 total_done=34500 status_counts={'ok': 34444, 'skipped_source_too_short': 38, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=34600/62161 total_done=34600 status_counts={'ok': 34544, 'skipped_source_too_short': 38, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=34700/62161 total_done=34700 status_counts={'ok': 34644, 'skipped_source_too_short': 38, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=34800/62161 total_done=34800 status_counts={'ok': 34744, 'skipped_source_too_short': 38, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=34900/62161 total_done=34900 status_counts={'ok': 34843, 'skipped_source_too_short': 39, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=35000/62161 total_done=35000 status_counts={'ok': 34943, 'skipped_source_too_short': 39, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=35100/62161 total_done=35100 status_counts={'ok': 35043, 'skipped_source_too_short': 39, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=35200/62161 total_done=35200 status_counts={'ok': 35143, 'skipped_source_too_short': 39, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=35300/62161 total_done=35300 status_counts={'ok': 35243, 'skipped_source_too_short': 39, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=35400/62161 total_done=35400 status_counts={'ok': 35343, 'skipped_source_too_short': 39, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=35500/62161 total_done=35500 status_counts={'ok': 35443, 'skipped_source_too_short': 39, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=35600/62161 total_done=35600 status_counts={'ok': 35543, 'skipped_source_too_short': 39, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=35700/62161 total_done=35700 status_counts={'ok': 35643, 'skipped_source_too_short': 39, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=35800/62161 total_done=35800 status_counts={'ok': 35743, 'skipped_source_too_short': 39, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=35900/62161 total_done=35900 status_counts={'ok': 35843, 'skipped_source_too_short': 39, 'invalid_raw_sync': 12, 'sync_out_of_source_range': 6}
+completed=36000/62161 total_done=36000 status_counts={'ok': 35942, 'skipped_source_too_short': 39, 'invalid_raw_sync': 13, 'sync_out_of_source_range': 6}
+completed=36100/62161 total_done=36100 status_counts={'ok': 36041, 'skipped_source_too_short': 40, 'invalid_raw_sync': 13, 'sync_out_of_source_range': 6}
+completed=36200/62161 total_done=36200 status_counts={'ok': 36141, 'skipped_source_too_short': 40, 'invalid_raw_sync': 13, 'sync_out_of_source_range': 6}
+completed=36300/62161 total_done=36300 status_counts={'ok': 36241, 'skipped_source_too_short': 40, 'invalid_raw_sync': 13, 'sync_out_of_source_range': 6}
+completed=36400/62161 total_done=36400 status_counts={'ok': 36341, 'skipped_source_too_short': 40, 'invalid_raw_sync': 13, 'sync_out_of_source_range': 6}
+completed=36500/62161 total_done=36500 status_counts={'ok': 36441, 'skipped_source_too_short': 40, 'invalid_raw_sync': 13, 'sync_out_of_source_range': 6}
+completed=36600/62161 total_done=36600 status_counts={'ok': 36540, 'skipped_source_too_short': 41, 'invalid_raw_sync': 13, 'sync_out_of_source_range': 6}
+completed=36700/62161 total_done=36700 status_counts={'ok': 36640, 'skipped_source_too_short': 41, 'invalid_raw_sync': 13, 'sync_out_of_source_range': 6}
+completed=36800/62161 total_done=36800 status_counts={'ok': 36740, 'skipped_source_too_short': 41, 'invalid_raw_sync': 13, 'sync_out_of_source_range': 6}
+completed=36900/62161 total_done=36900 status_counts={'ok': 36839, 'skipped_source_too_short': 41, 'invalid_raw_sync': 14, 'sync_out_of_source_range': 6}
+completed=37000/62161 total_done=37000 status_counts={'ok': 36939, 'skipped_source_too_short': 41, 'invalid_raw_sync': 14, 'sync_out_of_source_range': 6}
+completed=37100/62161 total_done=37100 status_counts={'ok': 37039, 'skipped_source_too_short': 41, 'invalid_raw_sync': 14, 'sync_out_of_source_range': 6}
+completed=37200/62161 total_done=37200 status_counts={'ok': 37138, 'skipped_source_too_short': 41, 'invalid_raw_sync': 15, 'sync_out_of_source_range': 6}
+completed=37300/62161 total_done=37300 status_counts={'ok': 37238, 'skipped_source_too_short': 41, 'invalid_raw_sync': 15, 'sync_out_of_source_range': 6}
+completed=37400/62161 total_done=37400 status_counts={'ok': 37338, 'skipped_source_too_short': 41, 'invalid_raw_sync': 15, 'sync_out_of_source_range': 6}
+completed=37500/62161 total_done=37500 status_counts={'ok': 37438, 'skipped_source_too_short': 41, 'invalid_raw_sync': 15, 'sync_out_of_source_range': 6}
+completed=37600/62161 total_done=37600 status_counts={'ok': 37538, 'skipped_source_too_short': 41, 'invalid_raw_sync': 15, 'sync_out_of_source_range': 6}
+completed=37700/62161 total_done=37700 status_counts={'ok': 37637, 'skipped_source_too_short': 42, 'invalid_raw_sync': 15, 'sync_out_of_source_range': 6}
+completed=37800/62161 total_done=37800 status_counts={'ok': 37736, 'skipped_source_too_short': 42, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=37900/62161 total_done=37900 status_counts={'ok': 37836, 'skipped_source_too_short': 42, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=38000/62161 total_done=38000 status_counts={'ok': 37936, 'skipped_source_too_short': 42, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=38100/62161 total_done=38100 status_counts={'ok': 38035, 'skipped_source_too_short': 43, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=38200/62161 total_done=38200 status_counts={'ok': 38135, 'skipped_source_too_short': 43, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=38300/62161 total_done=38300 status_counts={'ok': 38235, 'skipped_source_too_short': 43, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=38400/62161 total_done=38400 status_counts={'ok': 38335, 'skipped_source_too_short': 43, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=38500/62161 total_done=38500 status_counts={'ok': 38435, 'skipped_source_too_short': 43, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=38600/62161 total_done=38600 status_counts={'ok': 38535, 'skipped_source_too_short': 43, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=38700/62161 total_done=38700 status_counts={'ok': 38635, 'skipped_source_too_short': 43, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=38800/62161 total_done=38800 status_counts={'ok': 38735, 'skipped_source_too_short': 43, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=38900/62161 total_done=38900 status_counts={'ok': 38835, 'skipped_source_too_short': 43, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=39000/62161 total_done=39000 status_counts={'ok': 38935, 'skipped_source_too_short': 43, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=39100/62161 total_done=39100 status_counts={'ok': 39035, 'skipped_source_too_short': 43, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=39200/62161 total_done=39200 status_counts={'ok': 39135, 'skipped_source_too_short': 43, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=39300/62161 total_done=39300 status_counts={'ok': 39235, 'skipped_source_too_short': 43, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=39400/62161 total_done=39400 status_counts={'ok': 39335, 'skipped_source_too_short': 43, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=39500/62161 total_done=39500 status_counts={'ok': 39435, 'skipped_source_too_short': 43, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=39600/62161 total_done=39600 status_counts={'ok': 39535, 'skipped_source_too_short': 43, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=39700/62161 total_done=39700 status_counts={'ok': 39635, 'skipped_source_too_short': 43, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=39800/62161 total_done=39800 status_counts={'ok': 39735, 'skipped_source_too_short': 43, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=39900/62161 total_done=39900 status_counts={'ok': 39835, 'skipped_source_too_short': 43, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=40000/62161 total_done=40000 status_counts={'ok': 39935, 'skipped_source_too_short': 43, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 6}
+completed=40100/62161 total_done=40100 status_counts={'ok': 40034, 'skipped_source_too_short': 43, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 7}
+completed=40200/62161 total_done=40200 status_counts={'ok': 40131, 'skipped_source_too_short': 45, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=40300/62161 total_done=40300 status_counts={'ok': 40231, 'skipped_source_too_short': 45, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=40400/62161 total_done=40400 status_counts={'ok': 40331, 'skipped_source_too_short': 45, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=40500/62161 total_done=40500 status_counts={'ok': 40431, 'skipped_source_too_short': 45, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=40600/62161 total_done=40600 status_counts={'ok': 40531, 'skipped_source_too_short': 45, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=40700/62161 total_done=40700 status_counts={'ok': 40630, 'skipped_source_too_short': 46, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=40800/62161 total_done=40800 status_counts={'ok': 40730, 'skipped_source_too_short': 46, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=40900/62161 total_done=40900 status_counts={'ok': 40829, 'skipped_source_too_short': 47, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=41000/62161 total_done=41000 status_counts={'ok': 40929, 'skipped_source_too_short': 47, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=41100/62161 total_done=41100 status_counts={'ok': 41029, 'skipped_source_too_short': 47, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=41200/62161 total_done=41200 status_counts={'ok': 41129, 'skipped_source_too_short': 47, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=41300/62161 total_done=41300 status_counts={'ok': 41229, 'skipped_source_too_short': 47, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=41400/62161 total_done=41400 status_counts={'ok': 41329, 'skipped_source_too_short': 47, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=41500/62161 total_done=41500 status_counts={'ok': 41429, 'skipped_source_too_short': 47, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=41600/62161 total_done=41600 status_counts={'ok': 41529, 'skipped_source_too_short': 47, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=41700/62161 total_done=41700 status_counts={'ok': 41628, 'skipped_source_too_short': 48, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=41800/62161 total_done=41800 status_counts={'ok': 41727, 'skipped_source_too_short': 49, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=41900/62161 total_done=41900 status_counts={'ok': 41827, 'skipped_source_too_short': 49, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=42000/62161 total_done=42000 status_counts={'ok': 41927, 'skipped_source_too_short': 49, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=42100/62161 total_done=42100 status_counts={'ok': 42026, 'skipped_source_too_short': 50, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=42200/62161 total_done=42200 status_counts={'ok': 42126, 'skipped_source_too_short': 50, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=42300/62161 total_done=42300 status_counts={'ok': 42226, 'skipped_source_too_short': 50, 'invalid_raw_sync': 16, 'sync_out_of_source_range': 8}
+completed=42400/62161 total_done=42400 status_counts={'ok': 42325, 'skipped_source_too_short': 50, 'invalid_raw_sync': 17, 'sync_out_of_source_range': 8}
+completed=42500/62161 total_done=42500 status_counts={'ok': 42425, 'skipped_source_too_short': 50, 'invalid_raw_sync': 17, 'sync_out_of_source_range': 8}
+completed=42600/62161 total_done=42600 status_counts={'ok': 42525, 'skipped_source_too_short': 50, 'invalid_raw_sync': 17, 'sync_out_of_source_range': 8}
+completed=42700/62161 total_done=42700 status_counts={'ok': 42625, 'skipped_source_too_short': 50, 'invalid_raw_sync': 17, 'sync_out_of_source_range': 8}
+completed=42800/62161 total_done=42800 status_counts={'ok': 42725, 'skipped_source_too_short': 50, 'invalid_raw_sync': 17, 'sync_out_of_source_range': 8}
+completed=42900/62161 total_done=42900 status_counts={'ok': 42825, 'skipped_source_too_short': 50, 'invalid_raw_sync': 17, 'sync_out_of_source_range': 8}
+completed=43000/62161 total_done=43000 status_counts={'ok': 42925, 'skipped_source_too_short': 50, 'invalid_raw_sync': 17, 'sync_out_of_source_range': 8}
+completed=43100/62161 total_done=43100 status_counts={'ok': 43025, 'skipped_source_too_short': 50, 'invalid_raw_sync': 17, 'sync_out_of_source_range': 8}
+completed=43200/62161 total_done=43200 status_counts={'ok': 43125, 'skipped_source_too_short': 50, 'invalid_raw_sync': 17, 'sync_out_of_source_range': 8}
+completed=43300/62161 total_done=43300 status_counts={'ok': 43225, 'skipped_source_too_short': 50, 'invalid_raw_sync': 17, 'sync_out_of_source_range': 8}
+completed=43400/62161 total_done=43400 status_counts={'ok': 43325, 'skipped_source_too_short': 50, 'invalid_raw_sync': 17, 'sync_out_of_source_range': 8}
+completed=43500/62161 total_done=43500 status_counts={'ok': 43425, 'skipped_source_too_short': 50, 'invalid_raw_sync': 17, 'sync_out_of_source_range': 8}
+completed=43600/62161 total_done=43600 status_counts={'ok': 43525, 'skipped_source_too_short': 50, 'invalid_raw_sync': 17, 'sync_out_of_source_range': 8}
+completed=43700/62161 total_done=43700 status_counts={'ok': 43625, 'skipped_source_too_short': 50, 'invalid_raw_sync': 17, 'sync_out_of_source_range': 8}
+completed=43800/62161 total_done=43800 status_counts={'ok': 43724, 'skipped_source_too_short': 51, 'invalid_raw_sync': 17, 'sync_out_of_source_range': 8}
+completed=43900/62161 total_done=43900 status_counts={'ok': 43824, 'skipped_source_too_short': 51, 'invalid_raw_sync': 17, 'sync_out_of_source_range': 8}
+completed=44000/62161 total_done=44000 status_counts={'ok': 43924, 'skipped_source_too_short': 51, 'invalid_raw_sync': 17, 'sync_out_of_source_range': 8}
+completed=44100/62161 total_done=44100 status_counts={'ok': 44023, 'skipped_source_too_short': 51, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=44200/62161 total_done=44200 status_counts={'ok': 44123, 'skipped_source_too_short': 51, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=44300/62161 total_done=44300 status_counts={'ok': 44222, 'skipped_source_too_short': 52, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=44400/62161 total_done=44400 status_counts={'ok': 44322, 'skipped_source_too_short': 52, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=44500/62161 total_done=44500 status_counts={'ok': 44422, 'skipped_source_too_short': 52, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=44600/62161 total_done=44600 status_counts={'ok': 44522, 'skipped_source_too_short': 52, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=44700/62161 total_done=44700 status_counts={'ok': 44622, 'skipped_source_too_short': 52, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=44800/62161 total_done=44800 status_counts={'ok': 44722, 'skipped_source_too_short': 52, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=44900/62161 total_done=44900 status_counts={'ok': 44822, 'skipped_source_too_short': 52, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=45000/62161 total_done=45000 status_counts={'ok': 44922, 'skipped_source_too_short': 52, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=45100/62161 total_done=45100 status_counts={'ok': 45022, 'skipped_source_too_short': 52, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=45200/62161 total_done=45200 status_counts={'ok': 45121, 'skipped_source_too_short': 53, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=45300/62161 total_done=45300 status_counts={'ok': 45221, 'skipped_source_too_short': 53, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=45400/62161 total_done=45400 status_counts={'ok': 45321, 'skipped_source_too_short': 53, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=45500/62161 total_done=45500 status_counts={'ok': 45421, 'skipped_source_too_short': 53, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=45600/62161 total_done=45600 status_counts={'ok': 45521, 'skipped_source_too_short': 53, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=45700/62161 total_done=45700 status_counts={'ok': 45621, 'skipped_source_too_short': 53, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=45800/62161 total_done=45800 status_counts={'ok': 45721, 'skipped_source_too_short': 53, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=45900/62161 total_done=45900 status_counts={'ok': 45821, 'skipped_source_too_short': 53, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=46000/62161 total_done=46000 status_counts={'ok': 45921, 'skipped_source_too_short': 53, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=46100/62161 total_done=46100 status_counts={'ok': 46020, 'skipped_source_too_short': 54, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=46200/62161 total_done=46200 status_counts={'ok': 46119, 'skipped_source_too_short': 55, 'invalid_raw_sync': 18, 'sync_out_of_source_range': 8}
+completed=46300/62161 total_done=46300 status_counts={'ok': 46218, 'skipped_source_too_short': 55, 'invalid_raw_sync': 19, 'sync_out_of_source_range': 8}
+completed=46400/62161 total_done=46400 status_counts={'ok': 46318, 'skipped_source_too_short': 55, 'invalid_raw_sync': 19, 'sync_out_of_source_range': 8}
+completed=46500/62161 total_done=46500 status_counts={'ok': 46418, 'skipped_source_too_short': 55, 'invalid_raw_sync': 19, 'sync_out_of_source_range': 8}
+completed=46600/62161 total_done=46600 status_counts={'ok': 46517, 'skipped_source_too_short': 56, 'invalid_raw_sync': 19, 'sync_out_of_source_range': 8}
+completed=46700/62161 total_done=46700 status_counts={'ok': 46616, 'skipped_source_too_short': 57, 'invalid_raw_sync': 19, 'sync_out_of_source_range': 8}
+completed=46800/62161 total_done=46800 status_counts={'ok': 46716, 'skipped_source_too_short': 57, 'invalid_raw_sync': 19, 'sync_out_of_source_range': 8}
+completed=46900/62161 total_done=46900 status_counts={'ok': 46816, 'skipped_source_too_short': 57, 'invalid_raw_sync': 19, 'sync_out_of_source_range': 8}
+completed=47000/62161 total_done=47000 status_counts={'ok': 46916, 'skipped_source_too_short': 57, 'invalid_raw_sync': 19, 'sync_out_of_source_range': 8}
+completed=47100/62161 total_done=47100 status_counts={'ok': 47015, 'skipped_source_too_short': 57, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=47200/62161 total_done=47200 status_counts={'ok': 47115, 'skipped_source_too_short': 57, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=47300/62161 total_done=47300 status_counts={'ok': 47215, 'skipped_source_too_short': 57, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=47400/62161 total_done=47400 status_counts={'ok': 47315, 'skipped_source_too_short': 57, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=47500/62161 total_done=47500 status_counts={'ok': 47415, 'skipped_source_too_short': 57, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=47600/62161 total_done=47600 status_counts={'ok': 47515, 'skipped_source_too_short': 57, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=47700/62161 total_done=47700 status_counts={'ok': 47615, 'skipped_source_too_short': 57, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=47800/62161 total_done=47800 status_counts={'ok': 47715, 'skipped_source_too_short': 57, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=47900/62161 total_done=47900 status_counts={'ok': 47815, 'skipped_source_too_short': 57, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=48000/62161 total_done=48000 status_counts={'ok': 47914, 'skipped_source_too_short': 58, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=48100/62161 total_done=48100 status_counts={'ok': 48014, 'skipped_source_too_short': 58, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=48200/62161 total_done=48200 status_counts={'ok': 48114, 'skipped_source_too_short': 58, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=48300/62161 total_done=48300 status_counts={'ok': 48214, 'skipped_source_too_short': 58, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=48400/62161 total_done=48400 status_counts={'ok': 48314, 'skipped_source_too_short': 58, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=48500/62161 total_done=48500 status_counts={'ok': 48414, 'skipped_source_too_short': 58, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=48600/62161 total_done=48600 status_counts={'ok': 48513, 'skipped_source_too_short': 59, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=48700/62161 total_done=48700 status_counts={'ok': 48613, 'skipped_source_too_short': 59, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=48800/62161 total_done=48800 status_counts={'ok': 48713, 'skipped_source_too_short': 59, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=48900/62161 total_done=48900 status_counts={'ok': 48813, 'skipped_source_too_short': 59, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=49000/62161 total_done=49000 status_counts={'ok': 48913, 'skipped_source_too_short': 59, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=49100/62161 total_done=49100 status_counts={'ok': 49013, 'skipped_source_too_short': 59, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=49200/62161 total_done=49200 status_counts={'ok': 49113, 'skipped_source_too_short': 59, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=49300/62161 total_done=49300 status_counts={'ok': 49213, 'skipped_source_too_short': 59, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=49400/62161 total_done=49400 status_counts={'ok': 49313, 'skipped_source_too_short': 59, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=49500/62161 total_done=49500 status_counts={'ok': 49413, 'skipped_source_too_short': 59, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=49600/62161 total_done=49600 status_counts={'ok': 49513, 'skipped_source_too_short': 59, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=49700/62161 total_done=49700 status_counts={'ok': 49613, 'skipped_source_too_short': 59, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=49800/62161 total_done=49800 status_counts={'ok': 49713, 'skipped_source_too_short': 59, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=49900/62161 total_done=49900 status_counts={'ok': 49813, 'skipped_source_too_short': 59, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=50000/62161 total_done=50000 status_counts={'ok': 49912, 'skipped_source_too_short': 60, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=50100/62161 total_done=50100 status_counts={'ok': 50012, 'skipped_source_too_short': 60, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=50200/62161 total_done=50200 status_counts={'ok': 50112, 'skipped_source_too_short': 60, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=50300/62161 total_done=50300 status_counts={'ok': 50212, 'skipped_source_too_short': 60, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=50400/62161 total_done=50400 status_counts={'ok': 50312, 'skipped_source_too_short': 60, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=50500/62161 total_done=50500 status_counts={'ok': 50412, 'skipped_source_too_short': 60, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=50600/62161 total_done=50600 status_counts={'ok': 50512, 'skipped_source_too_short': 60, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=50700/62161 total_done=50700 status_counts={'ok': 50612, 'skipped_source_too_short': 60, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=50800/62161 total_done=50800 status_counts={'ok': 50712, 'skipped_source_too_short': 60, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=50900/62161 total_done=50900 status_counts={'ok': 50812, 'skipped_source_too_short': 60, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=51000/62161 total_done=51000 status_counts={'ok': 50912, 'skipped_source_too_short': 60, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=51100/62161 total_done=51100 status_counts={'ok': 51012, 'skipped_source_too_short': 60, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=51200/62161 total_done=51200 status_counts={'ok': 51112, 'skipped_source_too_short': 60, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=51300/62161 total_done=51300 status_counts={'ok': 51212, 'skipped_source_too_short': 60, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=51400/62161 total_done=51400 status_counts={'ok': 51312, 'skipped_source_too_short': 60, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=51500/62161 total_done=51500 status_counts={'ok': 51412, 'skipped_source_too_short': 60, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=51600/62161 total_done=51600 status_counts={'ok': 51511, 'skipped_source_too_short': 61, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=51700/62161 total_done=51700 status_counts={'ok': 51611, 'skipped_source_too_short': 61, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=51800/62161 total_done=51800 status_counts={'ok': 51710, 'skipped_source_too_short': 62, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=51900/62161 total_done=51900 status_counts={'ok': 51810, 'skipped_source_too_short': 62, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=52000/62161 total_done=52000 status_counts={'ok': 51910, 'skipped_source_too_short': 62, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=52100/62161 total_done=52100 status_counts={'ok': 52010, 'skipped_source_too_short': 62, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=52200/62161 total_done=52200 status_counts={'ok': 52110, 'skipped_source_too_short': 62, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=52300/62161 total_done=52300 status_counts={'ok': 52210, 'skipped_source_too_short': 62, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=52400/62161 total_done=52400 status_counts={'ok': 52309, 'skipped_source_too_short': 63, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=52500/62161 total_done=52500 status_counts={'ok': 52408, 'skipped_source_too_short': 64, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=52600/62161 total_done=52600 status_counts={'ok': 52508, 'skipped_source_too_short': 64, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=52700/62161 total_done=52700 status_counts={'ok': 52608, 'skipped_source_too_short': 64, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=52800/62161 total_done=52800 status_counts={'ok': 52708, 'skipped_source_too_short': 64, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=52900/62161 total_done=52900 status_counts={'ok': 52808, 'skipped_source_too_short': 64, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=53000/62161 total_done=53000 status_counts={'ok': 52907, 'skipped_source_too_short': 65, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=53100/62161 total_done=53100 status_counts={'ok': 53006, 'skipped_source_too_short': 66, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=53200/62161 total_done=53200 status_counts={'ok': 53106, 'skipped_source_too_short': 66, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=53300/62161 total_done=53300 status_counts={'ok': 53206, 'skipped_source_too_short': 66, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=53400/62161 total_done=53400 status_counts={'ok': 53306, 'skipped_source_too_short': 66, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=53500/62161 total_done=53500 status_counts={'ok': 53406, 'skipped_source_too_short': 66, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=53600/62161 total_done=53600 status_counts={'ok': 53505, 'skipped_source_too_short': 67, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=53700/62161 total_done=53700 status_counts={'ok': 53605, 'skipped_source_too_short': 67, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=53800/62161 total_done=53800 status_counts={'ok': 53705, 'skipped_source_too_short': 67, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=53900/62161 total_done=53900 status_counts={'ok': 53805, 'skipped_source_too_short': 67, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=54000/62161 total_done=54000 status_counts={'ok': 53905, 'skipped_source_too_short': 67, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=54100/62161 total_done=54100 status_counts={'ok': 54005, 'skipped_source_too_short': 67, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=54200/62161 total_done=54200 status_counts={'ok': 54105, 'skipped_source_too_short': 67, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=54300/62161 total_done=54300 status_counts={'ok': 54205, 'skipped_source_too_short': 67, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=54400/62161 total_done=54400 status_counts={'ok': 54305, 'skipped_source_too_short': 67, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=54500/62161 total_done=54500 status_counts={'ok': 54405, 'skipped_source_too_short': 67, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=54600/62161 total_done=54600 status_counts={'ok': 54505, 'skipped_source_too_short': 67, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=54700/62161 total_done=54700 status_counts={'ok': 54605, 'skipped_source_too_short': 67, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=54800/62161 total_done=54800 status_counts={'ok': 54705, 'skipped_source_too_short': 67, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=54900/62161 total_done=54900 status_counts={'ok': 54805, 'skipped_source_too_short': 67, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=55000/62161 total_done=55000 status_counts={'ok': 54905, 'skipped_source_too_short': 67, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=55100/62161 total_done=55100 status_counts={'ok': 55005, 'skipped_source_too_short': 67, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=55200/62161 total_done=55200 status_counts={'ok': 55104, 'skipped_source_too_short': 68, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=55300/62161 total_done=55300 status_counts={'ok': 55203, 'skipped_source_too_short': 69, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=55400/62161 total_done=55400 status_counts={'ok': 55303, 'skipped_source_too_short': 69, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=55500/62161 total_done=55500 status_counts={'ok': 55403, 'skipped_source_too_short': 69, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=55600/62161 total_done=55600 status_counts={'ok': 55503, 'skipped_source_too_short': 69, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=55700/62161 total_done=55700 status_counts={'ok': 55603, 'skipped_source_too_short': 69, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=55800/62161 total_done=55800 status_counts={'ok': 55703, 'skipped_source_too_short': 69, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=55900/62161 total_done=55900 status_counts={'ok': 55802, 'skipped_source_too_short': 70, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=56000/62161 total_done=56000 status_counts={'ok': 55902, 'skipped_source_too_short': 70, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=56100/62161 total_done=56100 status_counts={'ok': 56002, 'skipped_source_too_short': 70, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=56200/62161 total_done=56200 status_counts={'ok': 56102, 'skipped_source_too_short': 70, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=56300/62161 total_done=56300 status_counts={'ok': 56202, 'skipped_source_too_short': 70, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=56400/62161 total_done=56400 status_counts={'ok': 56302, 'skipped_source_too_short': 70, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=56500/62161 total_done=56500 status_counts={'ok': 56402, 'skipped_source_too_short': 70, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=56600/62161 total_done=56600 status_counts={'ok': 56502, 'skipped_source_too_short': 70, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=56700/62161 total_done=56700 status_counts={'ok': 56602, 'skipped_source_too_short': 70, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=56800/62161 total_done=56800 status_counts={'ok': 56702, 'skipped_source_too_short': 70, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=56900/62161 total_done=56900 status_counts={'ok': 56802, 'skipped_source_too_short': 70, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=57000/62161 total_done=57000 status_counts={'ok': 56902, 'skipped_source_too_short': 70, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=57100/62161 total_done=57100 status_counts={'ok': 57002, 'skipped_source_too_short': 70, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=57200/62161 total_done=57200 status_counts={'ok': 57102, 'skipped_source_too_short': 70, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=57300/62161 total_done=57300 status_counts={'ok': 57202, 'skipped_source_too_short': 70, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=57400/62161 total_done=57400 status_counts={'ok': 57302, 'skipped_source_too_short': 70, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=57500/62161 total_done=57500 status_counts={'ok': 57402, 'skipped_source_too_short': 70, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=57600/62161 total_done=57600 status_counts={'ok': 57502, 'skipped_source_too_short': 70, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=57700/62161 total_done=57700 status_counts={'ok': 57602, 'skipped_source_too_short': 70, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=57800/62161 total_done=57800 status_counts={'ok': 57701, 'skipped_source_too_short': 71, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=57900/62161 total_done=57900 status_counts={'ok': 57801, 'skipped_source_too_short': 71, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=58000/62161 total_done=58000 status_counts={'ok': 57901, 'skipped_source_too_short': 71, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=58100/62161 total_done=58100 status_counts={'ok': 58001, 'skipped_source_too_short': 71, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=58200/62161 total_done=58200 status_counts={'ok': 58101, 'skipped_source_too_short': 71, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=58300/62161 total_done=58300 status_counts={'ok': 58201, 'skipped_source_too_short': 71, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=58400/62161 total_done=58400 status_counts={'ok': 58301, 'skipped_source_too_short': 71, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=58500/62161 total_done=58500 status_counts={'ok': 58401, 'skipped_source_too_short': 71, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=58600/62161 total_done=58600 status_counts={'ok': 58501, 'skipped_source_too_short': 71, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=58700/62161 total_done=58700 status_counts={'ok': 58601, 'skipped_source_too_short': 71, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=58800/62161 total_done=58800 status_counts={'ok': 58700, 'skipped_source_too_short': 72, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=58900/62161 total_done=58900 status_counts={'ok': 58800, 'skipped_source_too_short': 72, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=59000/62161 total_done=59000 status_counts={'ok': 58900, 'skipped_source_too_short': 72, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=59100/62161 total_done=59100 status_counts={'ok': 59000, 'skipped_source_too_short': 72, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=59200/62161 total_done=59200 status_counts={'ok': 59100, 'skipped_source_too_short': 72, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=59300/62161 total_done=59300 status_counts={'ok': 59199, 'skipped_source_too_short': 73, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 8}
+completed=59400/62161 total_done=59400 status_counts={'ok': 59298, 'skipped_source_too_short': 73, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=59500/62161 total_done=59500 status_counts={'ok': 59395, 'skipped_source_too_short': 76, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=59600/62161 total_done=59600 status_counts={'ok': 59494, 'skipped_source_too_short': 77, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=59700/62161 total_done=59700 status_counts={'ok': 59593, 'skipped_source_too_short': 78, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=59800/62161 total_done=59800 status_counts={'ok': 59693, 'skipped_source_too_short': 78, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=59900/62161 total_done=59900 status_counts={'ok': 59793, 'skipped_source_too_short': 78, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=60000/62161 total_done=60000 status_counts={'ok': 59893, 'skipped_source_too_short': 78, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=60100/62161 total_done=60100 status_counts={'ok': 59993, 'skipped_source_too_short': 78, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=60200/62161 total_done=60200 status_counts={'ok': 60093, 'skipped_source_too_short': 78, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=60300/62161 total_done=60300 status_counts={'ok': 60193, 'skipped_source_too_short': 78, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=60400/62161 total_done=60400 status_counts={'ok': 60293, 'skipped_source_too_short': 78, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=60500/62161 total_done=60500 status_counts={'ok': 60393, 'skipped_source_too_short': 78, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=60600/62161 total_done=60600 status_counts={'ok': 60493, 'skipped_source_too_short': 78, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=60700/62161 total_done=60700 status_counts={'ok': 60593, 'skipped_source_too_short': 78, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=60800/62161 total_done=60800 status_counts={'ok': 60693, 'skipped_source_too_short': 78, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=60900/62161 total_done=60900 status_counts={'ok': 60793, 'skipped_source_too_short': 78, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=61000/62161 total_done=61000 status_counts={'ok': 60893, 'skipped_source_too_short': 78, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=61100/62161 total_done=61100 status_counts={'ok': 60993, 'skipped_source_too_short': 78, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=61200/62161 total_done=61200 status_counts={'ok': 61093, 'skipped_source_too_short': 78, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=61300/62161 total_done=61300 status_counts={'ok': 61193, 'skipped_source_too_short': 78, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=61400/62161 total_done=61400 status_counts={'ok': 61293, 'skipped_source_too_short': 78, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=61500/62161 total_done=61500 status_counts={'ok': 61393, 'skipped_source_too_short': 78, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=61600/62161 total_done=61600 status_counts={'ok': 61493, 'skipped_source_too_short': 78, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=61700/62161 total_done=61700 status_counts={'ok': 61592, 'skipped_source_too_short': 79, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=61800/62161 total_done=61800 status_counts={'ok': 61692, 'skipped_source_too_short': 79, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=61900/62161 total_done=61900 status_counts={'ok': 61792, 'skipped_source_too_short': 79, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=62000/62161 total_done=62000 status_counts={'ok': 61888, 'skipped_source_too_short': 83, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=62100/62161 total_done=62100 status_counts={'ok': 61988, 'skipped_source_too_short': 83, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+completed=62161/62161 total_done=62161 status_counts={'ok': 62049, 'skipped_source_too_short': 83, 'invalid_raw_sync': 20, 'sync_out_of_source_range': 9}
+{"elapsed_seconds": 15290.169488191605, "existing_done": 0, "processed_this_run": 62161, "status_counts": {"invalid_raw_sync": 20, "ok": 62049, "skipped_source_too_short": 83, "sync_out_of_source_range": 9}, "total_tasks": 62161}

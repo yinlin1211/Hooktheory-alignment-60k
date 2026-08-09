@@ -1,0 +1,16 @@
+{
+  "audio_dir": "/mnt/ssd/eoin/audio_full",
+  "audio_file_count": 62161,
+  "deduplication": "first source row drives values; all matching source refs are recorded",
+  "metadata_audio_match_count": 262434,
+  "metadata_conflict_count": 0,
+  "metadata_conflict_ids": [],
+  "metadata_line_count": 330116,
+  "metadata_path": "/home/eoin/scraper/hooktheory-scraper/data/unprocessed_hooktheory.jsonl",
+  "metadata_sha256": "538765f6f5fd8eaa0858215dff42b6d446c86c6c84fb54be59086d4fe988f352",
+  "missing_metadata_count": 0,
+  "missing_metadata_ids": [],
+  "source_sync_rule": "if isRealTimes is absent or false, raw sync values are fractions of full-audio duration; otherwise they are seconds",
+  "unique_task_count": 62161,
+  "valid_raw_sync_count": 62141
+}

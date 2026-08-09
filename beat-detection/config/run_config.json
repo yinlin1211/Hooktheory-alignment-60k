@@ -1,0 +1,27 @@
+{
+  "run_id": "canonical_full_20260806",
+  "metadata": "/home/eoin/scraper/hooktheory-scraper/data/unprocessed_hooktheory.jsonl",
+  "metadata_sha256": "538765f6f5fd8eaa0858215dff42b6d446c86c6c84fb54be59086d4fe988f352",
+  "audio_dir": "/mnt/ssd/eoin/audio_full",
+  "output_dir": "/mnt/ssd/lian/Hooktheory-all/裁剪输出/runs/canonical_full_20260806",
+  "dhooge_sheetsage_dir": "/mnt/ssd/lian/Hooktheory-all/dhooge/sheetsage",
+  "docker_image": "chrisdonahue/sheetsage:latest",
+  "docker_image_id": "sha256:4fd8f03a4b8b41f1e548dfab6e71e0ec588768527d0ced77562c089183be77fc",
+  "code_bundle_sha256": "18dd1e148b63ec20423129608504c3e58c886576cad0cfa28ab3d568fef6fb1c",
+  "workers": 80,
+  "gpu": false,
+  "cpu_thread_env": {
+    "SHEETSAGE_MADMOM_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMBA_NUM_THREADS": "1"
+  },
+  "padding_seconds": 2.0,
+  "output_sample_rate": 44100,
+  "output_channels": 1,
+  "output_codec": "pcm_s16le",
+  "final_boundary_rule": "syncStart/syncEnd converted to 44100 Hz integer samples",
+  "final_beat_rule": "filter context beats by [crop_start_sample, crop_end_sample), then subtract crop_start_sample",
+  "write_rule": "append one JSONL record and flush after every completed task"
+}
