@@ -7,7 +7,9 @@
 ```
 Hooktheory-alignment-60k/
 ├── README.md                  ← 本文件:流水线总览 + 复现步骤
-└── beat-detection/            ← 节拍检测:音频读取 → 裁剪 → 检测 → 输出
+├── beat-detection/            ← 节拍检测:音频读取 → 裁剪 → 检测 → 输出
+├── raw2json/                  ← 旋律转换:raw JSONL → 旋律标注
+└── wrap-around/               ← 回绕歌特别处理(4,129 首,待单独处理)
     ├── scripts/               ← 核心代码 (prepare_tasks.py / process_tasks.py / run_full.sh)
     ├── config/                ← 运行配置 (run_config.json / input_audit.json,含 sha256)
     ├── logs/                  ← 全量运行日志 (full.log)

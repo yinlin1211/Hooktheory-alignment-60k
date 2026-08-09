@@ -61,7 +61,6 @@ print(json.dumps(convert_record(d), ensure_ascii=False))
 
 ## 已知限制(待办)
 
-- **4,129 首回绕歌被跳过**,未进入 melodies_62k.jsonl(验证过的回绕逻辑
-  在验证集 98 首上达到 95.03% 时间一致率,尚未应用于 62k 全量)
-- 残余边界案例:JNgqlRAnmrz 类末音符 duration 越过乐句网格(0.5 拍误差)、
-  3/4 拍缺拍乐句、弱起段
+- **4,129 首回绕歌被跳过**,未进入 melodies_62k.jsonl。回绕歌的单独处理
+  见仓库根目录 `../wrap-around/`(README + convert_wrap_62k.py),
+  以后单独处理时直接使用

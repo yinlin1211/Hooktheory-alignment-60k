@@ -5,7 +5,8 @@
 说明: 与 convert_melody_62k.py 的区别 = 不跳过回绕歌,并输出边界案例诊断
 """
 import json, sys, os, math
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+# 核心转换器在 ../raw2json/convert_raw_to_sheetsage.py
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'raw2json'))
 from convert_raw_to_sheetsage import convert_record
 
 RAW = '/home/eoin/scraper/hooktheory-scraper/data/unprocessed_hooktheory.jsonl'
