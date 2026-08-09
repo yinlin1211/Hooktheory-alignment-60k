@@ -11,7 +11,8 @@ Hooktheory-alignment-60k/
 ├── B-raw2json/                ← ② 旋律转换:raw JSONL → 旋律标注
 ├── B-wrap-around/             ← ②' 回绕歌特别处理(旋律转换阶段的分支,4,129 首待处理)
 ├── C-vocal-separation/        ← ③ Demucs 人声分离(62,049 首,已完成)
-└── D-melody-extraction/       ← ④ 旋律提取:chroma 起拍 + RMVPE 音高
+├── D-melody-extraction/       ← ④ 旋律提取:chroma 起拍 + RMVPE 音高
+└── 存档_chroma对齐/           ← chroma 对齐归档(62k 全量代码 + 6924 验证 + 实验日志)
     ├── scripts/               ← 核心代码 (prepare_tasks.py / process_tasks.py / run_full.sh)
     ├── config/                ← 运行配置 (run_config.json / input_audit.json,含 sha256)
     ├── logs/                  ← 全量运行日志 (full.log)
