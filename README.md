@@ -43,11 +43,11 @@ raw JSONL (62,161 首) + 源音频 (audio_full/)
    → 产物:octave_rmvpe.jsonl(rmvpe_shift/conf,SOLEA 批 19k 已出)
         │
         ▼
-⑦ 两段式混合对齐 ── [计划,待办]  ❌ 未做
+⑦ 精对齐 ── (未确定)
    → ① vocal vs 伴奏 chroma 打分比较(判旋律在哪条轨)
    → ② 人声旋律歌 → RMVPE 精对齐(±1 错误 97/102 RMVPE 胜)
    → ③④ voiced 比例判据 + 6924 真值标定阈值
-   → 详细计划见 E旋律粗对齐/README.md「两段式对齐计划」
+   → 方案见 E旋律粗对齐/README.md「对齐计划」
 ```
 
 ### 状态速查表
@@ -61,7 +61,7 @@ raw JSONL (62,161 首) + 源音频 (audio_full/)
 | ④ RMVPE | `D-melody-extraction/` | ⏳ 待跑 | 7/7 批 19,451;62k 全量未跑 |
 | ⑤ chroma 粗对齐 | `E旋律粗对齐/` | ✅ 已完成 | start_beats(55,111)→ aligned(54,873),96.22% |
 | ⑥ 八度修正 | `F八度修正/` | ⏳ 部分 | SOLEA 批 octave_rmvpe.jsonl 已出;62k 待做 |
-| ⑦ 两段式混合 | `E旋律粗对齐/` 待办 | ❌ 未做 | 计划已落盘,待③④完成后执行 |
+| ⑦ 精对齐 | `E旋律粗对齐/` | (未确定) | 待③④完成后确定方案 |
 
 ---
 
@@ -80,10 +80,10 @@ Hooktheory-alignment-60k/
 ├── D-melody-extraction/       ← ④ 旋律提取:chroma 起拍 + RMVPE 音高
 │   ├── chroma/                ← chroma 起拍提取代码
 │   └── rmvpe/                 ← RMVPE 提取脚本(f0 输出版 + 批量版)
-├── E旋律粗对齐/               ← ⑤ 旋律粗对齐 + ⑥ 两段式计划(待办)
+├── E旋律粗对齐/               ← ⑤ 旋律粗对齐 + ⑦ 精对齐方案
 │   ├── 62k全量/               ← chroma 起拍核心代码 + 报告
 │   ├── 6924验证/              ← 评估脚本(原始 + mix)
-│   └── README.md              ← 含两段式对齐计划待办清单
+│   └── README.md              ← 含精对齐方案待办清单
 └── 存档_rmvpe_octave_detection/ ← 4/28 RMVPE 代码存档(17k 首那套)
 ```
 
@@ -165,7 +165,7 @@ raw 元数据 (330,116 行 / 62,161 唯一任务)
 
 1. ⏳ **③ Demucs 双输出完成**(8/9 夜后台跑,预计次日晨)
 2. ⏳ **④ RMVPE 62k 全量**(vocals + 伴奏 f0,分离完成后 ~20 分钟)
-3. ⏳ **⑥ 两段式混合对齐验证**:
+3. ⏳ **⑦ 精对齐(未确定)**:
    - vocal vs 伴奏 chroma 打分比较(6924 子集 5,251 首可先行)
    - 人声旋律歌 RMVPE 精对齐
    - voiced 判据 + 6924 标定阈值(计划见 E旋律粗对齐/README.md)
