@@ -1,0 +1,14 @@
+[shard 2/4] files: 4863
+/mnt/ssd/lian/ds/STARS-main/modules/pe/rmvpe/inference.py:24: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(model_path, map_location=self.device)
+[shard 2] 0/4863 done=1 skip=0 err=0 (2.4/s)
+[shard 2] 500/4863 done=501 skip=0 err=0 (7.2/s)
+[shard 2] 1000/4863 done=1001 skip=0 err=0 (7.4/s)
+[shard 2] 1500/4863 done=1501 skip=0 err=0 (7.4/s)
+[shard 2] 2000/4863 done=2001 skip=0 err=0 (7.4/s)
+[shard 2] 2500/4863 done=2501 skip=0 err=0 (7.4/s)
+[shard 2] 3000/4863 done=3001 skip=0 err=0 (7.5/s)
+[shard 2] 3500/4863 done=3501 skip=0 err=0 (7.5/s)
+[shard 2] 4000/4863 done=4001 skip=0 err=0 (7.6/s)
+[shard 2] 4500/4863 done=4501 skip=0 err=0 (7.7/s)
+[shard 2] FINISHED done=4863 skip=0 err=0 in 632s

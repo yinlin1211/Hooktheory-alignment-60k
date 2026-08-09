@@ -10,6 +10,7 @@ Hooktheory-alignment-60k/
 ├── audio-crop-and-beat/       ← 音频裁剪和节拍检测:音频读取 → 裁剪 → 检测 → 输出
 ├── raw2json/                  ← 旋律转换:raw JSONL → 旋律标注
 ├── vocal-separation/          ← Demucs 人声分离(62,049 首,已完成)
+├── melody-extraction/         ← 旋律提取:chroma 起拍 + RMVPE 音高
 └── wrap-around/               ← 回绕歌特别处理(4,129 首,待单独处理)
     ├── scripts/               ← 核心代码 (prepare_tasks.py / process_tasks.py / run_full.sh)
     ├── config/                ← 运行配置 (run_config.json / input_audit.json,含 sha256)
