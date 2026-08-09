@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canonical Beat Inspection | 10 Clips</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <div>
+        <p class="eyebrow">Hooktheory / canonical_full_20260806</p>
+        <h1>Inspect the crop.<br><em>Hear the context.</em></h1>
+      </div>
+      <p class="intro">
+        Ten canonical examples. Switch between the final sync crop and the
+        madmom detection context, including the available audio before and
+        after the sync interval.
+      </p>
+    </header>
+
+    <section class="layout">
+      <aside class="panel library">
+        <div class="library-head">
+          <div class="library-title">
+            <strong>Inspection set</strong>
+            <span id="count" class="count">0 / 10</span>
+          </div>
+          <input id="search" class="search" type="search"
+                 placeholder="Filter title or task ID">
+        </div>
+        <div id="clip-list" class="clip-list"></div>
+      </aside>
+
+      <section class="panel viewer">
+        <div class="viewer-top">
+          <div>
+            <p class="eyebrow">Selected clip</p>
+            <h2 id="title">Loading data...</h2>
+            <code id="task-id" class="task-id">-</code>
+          </div>
+          <span id="status" class="status">LOADING</span>
+        </div>
+
+        <div class="mode-row" role="group" aria-label="Audio view">
+          <button class="mode-button active" data-mode="final">Final crop</button>
+          <button class="mode-button" data-mode="context">2s context</button>
+          <span id="context-note" class="context-note"></span>
+        </div>
+
+        <div class="meta-grid">
+          <div class="meta-card">
+            <span class="meta-label">Duration</span>
+            <span id="duration" class="meta-value">-</span>
+          </div>
+          <div class="meta-card">
+            <span class="meta-label">Detected beats</span>
+            <span id="beat-count" class="meta-value">-</span>
+          </div>
+          <div class="meta-card">
+            <span class="meta-label">BPM hint</span>
+            <span id="bpm" class="meta-value">-</span>
+          </div>
+          <div class="meta-card">
+            <span class="meta-label">Meter hint</span>
+            <span id="meter" class="meta-value">-</span>
+          </div>
+          <div class="meta-card">
+            <span class="meta-label">Source stream</span>
+            <span id="source" class="meta-value">-</span>
+          </div>
+        </div>
+
+        <audio id="audio" controls preload="metadata"></audio>
+
+        <div class="tools">
+          <label>
+            <input id="metronome" type="checkbox">
+            <span>Metronome clicks</span>
+          </label>
+          <label>
+            <span>Click volume</span>
+            <input id="click-volume" type="range" min="0" max="1"
+                   step="0.01" value="0.55">
+          </label>
+          <a id="svl-download" class="download" href="#" download>Download matching .svl</a>
+        </div>
+
+        <div class="visual-wrap">
+          <div class="visual-caption">
+            <span>Spectrogram and canonical beat positions</span>
+            <span id="visual-readout">0:00.00 / -</span>
+          </div>
+          <canvas id="spectrogram" aria-label="Audio spectrogram with beat positions"></canvas>
+          <div class="legend">
+            <span><i class="legend-mark beat"></i>beat</span>
+            <span><i class="legend-mark downbeat"></i>downbeat</span>
+            <span><i class="legend-mark window"></i>final sync window</span>
+            <span><i class="legend-mark playhead"></i>playhead</span>
+          </div>
+        </div>
+
+        <div class="timeline-wrap">
+          <div class="visual-caption">
+            <span>Beat timeline</span>
+            <span id="nearest-beat">Nearest beat: -</span>
+          </div>
+          <canvas id="timeline" aria-label="Beat timeline"></canvas>
+        </div>
+
+        <p class="note">
+          Context mode shows every beat detected in the available extended
+          window. The brighter center region is the final sync-defined crop;
+          shaded audio is context only. If the source begins or ends too close
+          to the sync interval, that side is clamped to the maximum available
+          source audio.
+        </p>
+      </section>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

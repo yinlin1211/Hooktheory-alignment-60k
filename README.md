@@ -12,6 +12,7 @@ Hooktheory-alignment-60k/
     ├── config/                ← 运行配置 (run_config.json / input_audit.json,含 sha256)
     ├── logs/                  ← 全量运行日志 (full.log)
     ├── docs/                  ← 报告 (README / report.md / 实验报告)
+    ├── visualization/         ← 裁剪一致性可视化 (build_viz.py + 前端 + data/svl)
     └── detector-src/          ← SheetSage (Donahue 2022) 检测器源码 + Docker 配置
                                 (tasks.jsonl 任务清单运行时会自动生成,未备份)
 ```
@@ -91,6 +92,8 @@ ffmpeg、Python 3(concurrent.futures, 80 workers)。检测器源码在 `detector
 | 检测结果 | `/mnt/ssd/lian/Hooktheory-all/裁剪输出/runs/canonical_full_20260806/results.jsonl` | 1.7GB |
 | 裁剪音频 | `/mnt/ssd/lian/Hooktheory-all/裁剪输出/runs/canonical_full_20260806/audio/` | 62,049 个 wav |
 | vocal stems | `/mnt/ssd/lian/Hooktheory-all/裁剪输出/runs/canonical_full_20260806/stems/vocals/` | 62,049 个 mp3 (32GB) |
+| 可视化频谱图 | `/mnt/ssd/lian/Hooktheory-all/裁剪输出/visualization_10/spectrogram/` | 21MB |
+| 可视化产物 | `/mnt/ssd/lian/Hooktheory-all/裁剪输出/visualization_10/viz.html` 等 | 38MB / 54MB zip |
 
 ## 已知限制
 

@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE sonic-visualiser>
+<sv>
+  <data>
+    <model id="1" name="Beats" sampleRate="44100" start="0" end="1799162" type="sparse" dimensions="1" resolution="1" notifyOnAdd="true" dataset="0" />
+    <dataset id="0" dimensions="1">
+      <point frame="34398" label="2 (beat)" />
+      <point frame="58212" label="3 (beat)" />
+      <point frame="83349" label="4 (beat)" />
+      <point frame="133182" label="2 (beat)" />
+      <point frame="156996" label="3 (beat)" />
+      <point frame="181692" label="4 (beat)" />
+      <point frame="232407" label="2 (beat)" />
+      <point frame="256662" label="3 (beat)" />
+      <point frame="282240" label="4 (beat)" />
+      <point frame="332955" label="2 (beat)" />
+      <point frame="358092" label="3 (beat)" />
+      <point frame="382347" label="4 (beat)" />
+      <point frame="432621" label="2 (beat)" />
+      <point frame="457317" label="3 (beat)" />
+      <point frame="483336" label="4 (beat)" />
+      <point frame="532728" label="2 (beat)" />
+      <point frame="558306" label="3 (beat)" />
+      <point frame="582561" label="4 (beat)" />
+      <point frame="633717" label="2 (beat)" />
+      <point frame="657972" label="3 (beat)" />
+      <point frame="683109" label="4 (beat)" />
+      <point frame="732942" label="2 (beat)" />
+      <point frame="757638" label="3 (beat)" />
+      <point frame="782334" label="4 (beat)" />
+      <point frame="832167" label="2 (beat)" />
+      <point frame="856422" label="3 (beat)" />
+      <point frame="882441" label="4 (beat)" />
+      <point frame="932715" label="2 (beat)" />
+      <point frame="957411" label="3 (beat)" />
+      <point frame="982548" label="4 (beat)" />
+      <point frame="1031940" label="2 (beat)" />
+      <point frame="1056636" label="3 (beat)" />
+      <point frame="1082655" label="4 (beat)" />
+      <point frame="1132488" label="2 (beat)" />
+      <point frame="1156743" label="3 (beat)" />
+      <point frame="1182321" label="4 (beat)" />
+      <point frame="1231713" label="2 (beat)" />
+      <point frame="1257291" label="3 (beat)" />
+      <point frame="1282428" label="4 (beat)" />
+      <point frame="1332261" label="2 (beat)" />
+      <point frame="1356957" label="3 (beat)" />
+      <point frame="1381653" label="4 (beat)" />
+      <point frame="1431486" label="2 (beat)" />
+      <point frame="1456623" label="3 (beat)" />
+      <point frame="1482201" label="4 (beat)" />
+      <point frame="1531593" label="2 (beat)" />
+      <point frame="1556730" label="3 (beat)" />
+      <point frame="1581867" label="4 (beat)" />
+      <point frame="1631259" label="2 (beat)" />
+      <point frame="1655955" label="3 (beat)" />
+      <point frame="1681533" label="4 (beat)" />
+      <point frame="1731807" label="2 (beat)" />
+      <point frame="1756944" label="3 (beat)" />
+      <point frame="1782081" label="4 (beat)" />
+    </dataset>
+    <model id="3" name="Downbeats" sampleRate="44100" start="0" end="1799162" type="sparse" dimensions="1" resolution="1" notifyOnAdd="true" dataset="2" />
+    <dataset id="2" dimensions="1">
+      <point frame="10143" label="1 (downbeat)" />
+      <point frame="108045" label="1 (downbeat)" />
+      <point frame="207270" label="1 (downbeat)" />
+      <point frame="307377" label="1 (downbeat)" />
+      <point frame="407043" label="1 (downbeat)" />
+      <point frame="507150" label="1 (downbeat)" />
+      <point frame="608139" label="1 (downbeat)" />
+      <point frame="707805" label="1 (downbeat)" />
+      <point frame="807030" label="1 (downbeat)" />
+      <point frame="907137" label="1 (downbeat)" />
+      <point frame="1007244" label="1 (downbeat)" />
+      <point frame="1106910" label="1 (downbeat)" />
+      <point frame="1207017" label="1 (downbeat)" />
+      <point frame="1306683" label="1 (downbeat)" />
+      <point frame="1406790" label="1 (downbeat)" />
+      <point frame="1506456" label="1 (downbeat)" />
+      <point frame="1606563" label="1 (downbeat)" />
+      <point frame="1706229" label="1 (downbeat)" />
+    </dataset>
+  </data>
+  <display>
+    <layer id="4" type="timeinstants" name="(Gimme Some of That) Ol&#x27; Atonal Music - Beats" model="1" plotStyle="0" colourName="Cyan" colour="#42d6c5" darkBackground="true" />
+    <layer id="5" type="timeinstants" name="(Gimme Some of That) Ol&#x27; Atonal Music - Downbeats" model="3" plotStyle="0" colourName="Orange" colour="#ffad66" darkBackground="true" />
+  </display>
+</sv>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE sonic-visualiser>
+<sv>
+  <data>
+    <model id="1" name="Beats" sampleRate="44100" start="0" end="531455" type="sparse" dimensions="1" resolution="1" notifyOnAdd="true" dataset="0" />
+    <dataset id="0" dimensions="1">
+      <point frame="0" label="3 (beat)" />
+      <point frame="22050" label="4 (beat)" />
+      <point frame="66591" label="2 (beat)" />
+      <point frame="90405" label="3 (beat)" />
+      <point frame="112896" label="4 (beat)" />
+      <point frame="157878" label="2 (beat)" />
+      <point frame="179928" label="3 (beat)" />
+      <point frame="202419" label="4 (beat)" />
+      <point frame="247401" label="2 (beat)" />
+      <point frame="269451" label="3 (beat)" />
+      <point frame="291942" label="4 (beat)" />
+      <point frame="336483" label="2 (beat)" />
+      <point frame="358974" label="3 (beat)" />
+      <point frame="381024" label="4 (beat)" />
+      <point frame="426006" label="2 (beat)" />
+      <point frame="448056" label="3 (beat)" />
+      <point frame="470547" label="4 (beat)" />
+      <point frame="515529" label="2 (beat)" />
+    </dataset>
+    <model id="3" name="Downbeats" sampleRate="44100" start="0" end="531455" type="sparse" dimensions="1" resolution="1" notifyOnAdd="true" dataset="2" />
+    <dataset id="2" dimensions="1">
+      <point frame="44100" label="1 (downbeat)" />
+      <point frame="135387" label="1 (downbeat)" />
+      <point frame="224910" label="1 (downbeat)" />
+      <point frame="314433" label="1 (downbeat)" />
+      <point frame="403515" label="1 (downbeat)" />
+      <point frame="493038" label="1 (downbeat)" />
+    </dataset>
+  </data>
+  <display>
+    <layer id="4" type="timeinstants" name="(Keep Feeling) Fascination - Beats" model="1" plotStyle="0" colourName="Cyan" colour="#42d6c5" darkBackground="true" />
+    <layer id="5" type="timeinstants" name="(Keep Feeling) Fascination - Downbeats" model="3" plotStyle="0" colourName="Orange" colour="#ffad66" darkBackground="true" />
+  </display>
+</sv>

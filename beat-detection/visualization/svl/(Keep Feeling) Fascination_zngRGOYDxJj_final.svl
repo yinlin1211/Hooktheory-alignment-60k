@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE sonic-visualiser>
+<sv>
+  <data>
+    <model id="1" name="Beats" sampleRate="44100" start="0" end="355055" type="sparse" dimensions="1" resolution="1" notifyOnAdd="true" dataset="0" />
+    <dataset id="0" dimensions="1">
+      <point frame="2205" label="3 (beat)" />
+      <point frame="24696" label="4 (beat)" />
+      <point frame="69678" label="2 (beat)" />
+      <point frame="91728" label="3 (beat)" />
+      <point frame="114219" label="4 (beat)" />
+      <point frame="159201" label="2 (beat)" />
+      <point frame="181251" label="3 (beat)" />
+      <point frame="203742" label="4 (beat)" />
+      <point frame="248283" label="2 (beat)" />
+      <point frame="270774" label="3 (beat)" />
+      <point frame="292824" label="4 (beat)" />
+      <point frame="337806" label="2 (beat)" />
+    </dataset>
+    <model id="3" name="Downbeats" sampleRate="44100" start="0" end="355055" type="sparse" dimensions="1" resolution="1" notifyOnAdd="true" dataset="2" />
+    <dataset id="2" dimensions="1">
+      <point frame="47187" label="1 (downbeat)" />
+      <point frame="136710" label="1 (downbeat)" />
+      <point frame="226233" label="1 (downbeat)" />
+      <point frame="315315" label="1 (downbeat)" />
+    </dataset>
+  </data>
+  <display>
+    <layer id="4" type="timeinstants" name="(Keep Feeling) Fascination - Beats" model="1" plotStyle="0" colourName="Cyan" colour="#42d6c5" darkBackground="true" />
+    <layer id="5" type="timeinstants" name="(Keep Feeling) Fascination - Downbeats" model="3" plotStyle="0" colourName="Orange" colour="#ffad66" darkBackground="true" />
+  </display>
+</sv>

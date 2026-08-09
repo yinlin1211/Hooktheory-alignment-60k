@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE sonic-visualiser>
+<sv>
+  <data>
+    <model id="1" name="Beats" sampleRate="44100" start="0" end="1217989" type="sparse" dimensions="1" resolution="1" notifyOnAdd="true" dataset="0" />
+    <dataset id="0" dimensions="1">
+      <point frame="20286" label="3 (beat)" />
+      <point frame="66591" label="2 (beat)" />
+      <point frame="89523" label="3 (beat)" />
+      <point frame="135828" label="2 (beat)" />
+      <point frame="157878" label="3 (beat)" />
+      <point frame="202860" label="2 (beat)" />
+      <point frame="226674" label="3 (beat)" />
+      <point frame="271656" label="2 (beat)" />
+      <point frame="293706" label="3 (beat)" />
+      <point frame="339129" label="2 (beat)" />
+      <point frame="361620" label="3 (beat)" />
+      <point frame="407043" label="2 (beat)" />
+      <point frame="430416" label="3 (beat)" />
+      <point frame="474516" label="2 (beat)" />
+      <point frame="497448" label="3 (beat)" />
+      <point frame="544194" label="2 (beat)" />
+      <point frame="566685" label="3 (beat)" />
+      <point frame="610785" label="2 (beat)" />
+      <point frame="635040" label="3 (beat)" />
+      <point frame="680904" label="2 (beat)" />
+      <point frame="703395" label="3 (beat)" />
+      <point frame="747936" label="2 (beat)" />
+      <point frame="771309" label="3 (beat)" />
+      <point frame="816732" label="2 (beat)" />
+      <point frame="839223" label="3 (beat)" />
+      <point frame="885087" label="2 (beat)" />
+      <point frame="907578" label="3 (beat)" />
+      <point frame="953001" label="2 (beat)" />
+      <point frame="974610" label="3 (beat)" />
+      <point frame="1021797" label="2 (beat)" />
+      <point frame="1044288" label="3 (beat)" />
+      <point frame="1089711" label="2 (beat)" />
+      <point frame="1113084" label="3 (beat)" />
+      <point frame="1159830" label="2 (beat)" />
+      <point frame="1180557" label="3 (beat)" />
+    </dataset>
+    <model id="3" name="Downbeats" sampleRate="44100" start="0" end="1217989" type="sparse" dimensions="1" resolution="1" notifyOnAdd="true" dataset="2" />
+    <dataset id="2" dimensions="1">
+      <point frame="44100" label="1 (downbeat)" />
+      <point frame="112014" label="1 (downbeat)" />
+      <point frame="179928" label="1 (downbeat)" />
+      <point frame="249165" label="1 (downbeat)" />
+      <point frame="316197" label="1 (downbeat)" />
+      <point frame="384552" label="1 (downbeat)" />
+      <point frame="452025" label="1 (downbeat)" />
+      <point frame="521262" label="1 (downbeat)" />
+      <point frame="588735" label="1 (downbeat)" />
+      <point frame="657090" label="1 (downbeat)" />
+      <point frame="725886" label="1 (downbeat)" />
+      <point frame="793800" label="1 (downbeat)" />
+      <point frame="863478" label="1 (downbeat)" />
+      <point frame="930069" label="1 (downbeat)" />
+      <point frame="998424" label="1 (downbeat)" />
+      <point frame="1066779" label="1 (downbeat)" />
+      <point frame="1137780" label="1 (downbeat)" />
+      <point frame="1202607" label="1 (downbeat)" />
+    </dataset>
+  </data>
+  <display>
+    <layer id="4" type="timeinstants" name="&#x27;81 - Beats" model="1" plotStyle="0" colourName="Cyan" colour="#42d6c5" darkBackground="true" />
+    <layer id="5" type="timeinstants" name="&#x27;81 - Downbeats" model="3" plotStyle="0" colourName="Orange" colour="#ffad66" darkBackground="true" />
+  </display>
+</sv>

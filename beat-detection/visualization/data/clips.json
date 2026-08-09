@@ -1,0 +1,4632 @@
+{
+  "generated_from": "/mnt/ssd/lian/Hooktheory-all/裁剪输出/runs/canonical_full_20260806/results.jsonl",
+  "run": "canonical_full_20260806",
+  "sample_rate": 44100,
+  "clips": [
+    {
+      "index": 1,
+      "task_id": "'39_AQodlrjYoDl",
+      "song": "'39",
+      "hooktheory_id": 1648267,
+      "bpm": 102,
+      "meter": 4,
+      "sample_rate": 44100,
+      "padding_seconds": 2.0,
+      "source": {
+        "codec": "aac",
+        "sample_rate": 44100,
+        "channels": 2
+      },
+      "context_clamped": {
+        "start": false,
+        "end": false
+      },
+      "final_window_in_context": {
+        "start_sample": 88200,
+        "end_sample": 917573
+      },
+      "modes": {
+        "final": {
+          "label": "Final crop",
+          "audio": "../runs/canonical_full_20260806/audio/'39_AQodlrjYoDl.wav",
+          "svl": "svl/'39_AQodlrjYoDl_final.svl",
+          "spectrum": "spectrogram/'39_AQodlrjYoDl_final.png",
+          "samples": 829373,
+          "beats": [
+            {
+              "sample": 3969,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 29988,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 56448,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 82026,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 108045,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 134064,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 158760,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 185220,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 210798,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 237258,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 263277,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 289737,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 314874,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 340893,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 366912,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 392931,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 418509,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 444969,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 469665,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 495684,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 520821,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 546840,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 573300,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 599319,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 624897,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 650916,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 676494,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 702072,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 728532,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 755433,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 781011,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 807030,
+              "position": 2,
+              "downbeat": false
+            }
+          ]
+        },
+        "context": {
+          "label": "Detection context",
+          "audio": "../runs/canonical_full_20260806/context/'39_AQodlrjYoDl.wav",
+          "svl": "svl/'39_AQodlrjYoDl_context.svl",
+          "spectrum": "spectrogram/'39_AQodlrjYoDl_context.png",
+          "samples": 1005773,
+          "beats": [
+            {
+              "sample": 13230,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 39249,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 65709,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 92169,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 118188,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 144648,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 170226,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 196245,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 222264,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 246960,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 273420,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 298998,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 325458,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 351477,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 377937,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 403074,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 429093,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 455112,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 481131,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 506709,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 533169,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 557865,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 583884,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 609021,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 635040,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 661500,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 687519,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 713097,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 739116,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 764694,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 790272,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 816732,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 843633,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 869211,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 895230,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 921249,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 948591,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 974610,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 999747,
+              "position": 2,
+              "downbeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 2,
+      "task_id": " Dicke Titten Kartoffelsalat_nZgWOyKrgry",
+      "song": "Dicke Titten Kartoffelsalat",
+      "hooktheory_id": 171266,
+      "bpm": 128,
+      "meter": 4,
+      "sample_rate": 44100,
+      "padding_seconds": 2.0,
+      "source": {
+        "codec": "opus",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "context_clamped": {
+        "start": true,
+        "end": false
+      },
+      "final_window_in_context": {
+        "start_sample": 73206,
+        "end_sample": 1240974
+      },
+      "modes": {
+        "final": {
+          "label": "Final crop",
+          "audio": "../runs/canonical_full_20260806/audio/ Dicke Titten Kartoffelsalat_nZgWOyKrgry.wav",
+          "svl": "svl/ Dicke Titten Kartoffelsalat_nZgWOyKrgry_final.svl",
+          "spectrum": "spectrogram/ Dicke Titten Kartoffelsalat_nZgWOyKrgry_final.png",
+          "samples": 1167768,
+          "beats": [
+            {
+              "sample": 9261,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 27783,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 46746,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 64386,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 82908,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 100548,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 119070,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 137151,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 155232,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 173754,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 190953,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 209475,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 228438,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 246519,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 265041,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 282681,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 301203,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 319725,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 337365,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 355887,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 374409,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 392490,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 411012,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 429093,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 447174,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 465696,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 483777,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 501858,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 519939,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 537138,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 555219,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 573741,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 592704,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 610785,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 629748,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 648270,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 666351,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 684432,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 702954,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 721035,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 739557,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 757638,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 775719,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 793800,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 812322,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 830403,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 848925,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 866565,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 885087,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 903609,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 921690,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 940212,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 958293,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 976374,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 994896,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1012977,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1031499,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1049580,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1067661,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1085742,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1103823,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1121904,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1139103,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1157184,
+              "position": 3,
+              "downbeat": false
+            }
+          ]
+        },
+        "context": {
+          "label": "Detection context",
+          "audio": "../runs/canonical_full_20260806/context/ Dicke Titten Kartoffelsalat_nZgWOyKrgry.wav",
+          "svl": "svl/ Dicke Titten Kartoffelsalat_nZgWOyKrgry_context.svl",
+          "spectrum": "spectrogram/ Dicke Titten Kartoffelsalat_nZgWOyKrgry_context.png",
+          "samples": 1329174,
+          "beats": [
+            {
+              "sample": 11907,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 28665,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 47187,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 63945,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 82467,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 100989,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 119952,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 137592,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 156114,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 173754,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 192276,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 210357,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 228438,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 246960,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 264159,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 282681,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 301644,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 319725,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 338247,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 355887,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 374409,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 392931,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 410571,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 429093,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 447615,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 465696,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 484218,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 502299,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 520380,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 538902,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 556983,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 575064,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 593145,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 610344,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 628425,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 646947,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 665910,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 683991,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 702954,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 721476,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 739557,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 757638,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 776160,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 794241,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 812763,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 830844,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 848925,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 867006,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 885528,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 903609,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 922131,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 939771,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 958293,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 976815,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 994896,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1013418,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1031499,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1049580,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1068102,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1086183,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1104705,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1122786,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1140867,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1158948,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1177029,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1195110,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1212309,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1230390,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1248912,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1268316,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1286838,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1305360,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1323441,
+              "position": 4,
+              "downbeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 3,
+      "task_id": "'70 They're Killing Children Over There_yvmrrLyJmOW",
+      "song": "'70 They're Killing Children Over There",
+      "hooktheory_id": 1380702,
+      "bpm": 125,
+      "meter": 4,
+      "sample_rate": 44100,
+      "padding_seconds": 2.0,
+      "source": {
+        "codec": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "context_clamped": {
+        "start": false,
+        "end": false
+      },
+      "final_window_in_context": {
+        "start_sample": 88200,
+        "end_sample": 592752
+      },
+      "modes": {
+        "final": {
+          "label": "Final crop",
+          "audio": "../runs/canonical_full_20260806/audio/'70 They're Killing Children Over There_yvmrrLyJmOW.wav",
+          "svl": "svl/'70 They're Killing Children Over There_yvmrrLyJmOW_final.svl",
+          "spectrum": "spectrogram/'70 They're Killing Children Over There_yvmrrLyJmOW_final.png",
+          "samples": 504552,
+          "beats": [
+            {
+              "sample": 2205,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 23373,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 44541,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 65709,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 86436,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 107604,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 129654,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 149940,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 171549,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 193158,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 214326,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 234612,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 256221,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 276948,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 298116,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 319284,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 341334,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 362502,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 383670,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 404397,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 425565,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 446733,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 467901,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 489069,
+              "position": 4,
+              "downbeat": false
+            }
+          ]
+        },
+        "context": {
+          "label": "Detection context",
+          "audio": "../runs/canonical_full_20260806/context/'70 They're Killing Children Over There_yvmrrLyJmOW.wav",
+          "svl": "svl/'70 They're Killing Children Over There_yvmrrLyJmOW_context.svl",
+          "spectrum": "spectrogram/'70 They're Killing Children Over There_yvmrrLyJmOW_context.png",
+          "samples": 680952,
+          "beats": [
+            {
+              "sample": 4410,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 25578,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 46305,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 68796,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 90405,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 111573,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 132741,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 153909,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 174636,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 195804,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 217854,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 238140,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 259749,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 281358,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 302526,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 322812,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 344421,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 365148,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 386316,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 407484,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 429534,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 450702,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 471870,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 492597,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 513765,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 534933,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 556101,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 577269,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 597996,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 620046,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 640773,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 661941,
+              "position": 4,
+              "downbeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 4,
+      "task_id": "'74-'75__Ngb_OMYxQA",
+      "song": "'74-'75",
+      "hooktheory_id": 243471,
+      "bpm": 144,
+      "meter": 4,
+      "sample_rate": 44100,
+      "padding_seconds": 2.0,
+      "source": {
+        "codec": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "context_clamped": {
+        "start": true,
+        "end": false
+      },
+      "final_window_in_context": {
+        "start_sample": 0,
+        "end_sample": 544194
+      },
+      "modes": {
+        "final": {
+          "label": "Final crop",
+          "audio": "../runs/canonical_full_20260806/audio/'74-'75__Ngb_OMYxQA.wav",
+          "svl": "svl/'74-'75__Ngb_OMYxQA_final.svl",
+          "spectrum": "spectrogram/'74-'75__Ngb_OMYxQA_final.png",
+          "samples": 544194,
+          "beats": [
+            {
+              "sample": 13671,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 31311,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 49392,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 67914,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 86436,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 104076,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 122598,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 142002,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 159642,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 179046,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 196686,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 215208,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 232848,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 250047,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 268128,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 285768,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 304290,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 321489,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 340011,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 357651,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 376173,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 393813,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 412335,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 431298,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 449820,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 467460,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 485541,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 504063,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 521703,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 538461,
+              "position": 3,
+              "downbeat": false
+            }
+          ]
+        },
+        "context": {
+          "label": "Detection context",
+          "audio": "../runs/canonical_full_20260806/context/'74-'75__Ngb_OMYxQA.wav",
+          "svl": "svl/'74-'75__Ngb_OMYxQA_context.svl",
+          "spectrum": "spectrogram/'74-'75__Ngb_OMYxQA_context.png",
+          "samples": 632394,
+          "beats": [
+            {
+              "sample": 13671,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 31311,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 49392,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 67914,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 86436,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 104076,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 122598,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 142002,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 159642,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 179046,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 196686,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 215208,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 232848,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 250047,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 268128,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 285768,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 304290,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 321489,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 340011,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 357651,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 376173,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 393813,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 412335,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 431298,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 449820,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 467460,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 485541,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 504063,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 521703,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 538461,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 556542,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 574623,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 593586,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 612549,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 631071,
+              "position": 4,
+              "downbeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 5,
+      "task_id": "'81_eWxLLArMxaK",
+      "song": "'81",
+      "hooktheory_id": 1544670,
+      "bpm": 120,
+      "meter": 3,
+      "sample_rate": 44100,
+      "padding_seconds": 2.0,
+      "source": {
+        "codec": "opus",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "context_clamped": {
+        "start": true,
+        "end": false
+      },
+      "final_window_in_context": {
+        "start_sample": 0,
+        "end_sample": 1129789
+      },
+      "modes": {
+        "final": {
+          "label": "Final crop",
+          "audio": "../runs/canonical_full_20260806/audio/'81_eWxLLArMxaK.wav",
+          "svl": "svl/'81_eWxLLArMxaK_final.svl",
+          "spectrum": "spectrogram/'81_eWxLLArMxaK_final.png",
+          "samples": 1129789,
+          "beats": [
+            {
+              "sample": 20286,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 44100,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 66591,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 89523,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 112014,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 135828,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 157878,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 179928,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 202860,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 226674,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 249165,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 271656,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 293706,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 316197,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 339129,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 361620,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 384552,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 407043,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 430416,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 452025,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 474516,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 497448,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 521262,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 544194,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 566685,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 588735,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 610785,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 635040,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 657090,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 680904,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 703395,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 725886,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 747936,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 771309,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 793800,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 816732,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 839223,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 863478,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 885087,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 907578,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 930069,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 953001,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 974610,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 998424,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1021797,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1044288,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1066779,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1089711,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1113084,
+              "position": 3,
+              "downbeat": false
+            }
+          ]
+        },
+        "context": {
+          "label": "Detection context",
+          "audio": "../runs/canonical_full_20260806/context/'81_eWxLLArMxaK.wav",
+          "svl": "svl/'81_eWxLLArMxaK_context.svl",
+          "spectrum": "spectrogram/'81_eWxLLArMxaK_context.png",
+          "samples": 1217989,
+          "beats": [
+            {
+              "sample": 20286,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 44100,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 66591,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 89523,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 112014,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 135828,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 157878,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 179928,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 202860,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 226674,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 249165,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 271656,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 293706,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 316197,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 339129,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 361620,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 384552,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 407043,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 430416,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 452025,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 474516,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 497448,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 521262,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 544194,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 566685,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 588735,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 610785,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 635040,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 657090,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 680904,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 703395,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 725886,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 747936,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 771309,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 793800,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 816732,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 839223,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 863478,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 885087,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 907578,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 930069,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 953001,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 974610,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 998424,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1021797,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1044288,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1066779,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1089711,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1113084,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1137780,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1159830,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1180557,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1202607,
+              "position": 1,
+              "downbeat": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 6,
+      "task_id": "10von10_AQodeyyqmDl",
+      "song": "10von10",
+      "hooktheory_id": 1126431,
+      "bpm": 70,
+      "meter": 4,
+      "sample_rate": 44100,
+      "padding_seconds": 2.0,
+      "source": {
+        "codec": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "context_clamped": {
+        "start": false,
+        "end": true
+      },
+      "final_window_in_context": {
+        "start_sample": 88200,
+        "end_sample": 1292210
+      },
+      "modes": {
+        "final": {
+          "label": "Final crop",
+          "audio": "../runs/canonical_full_20260806/audio/10von10_AQodeyyqmDl.wav",
+          "svl": "svl/10von10_AQodeyyqmDl_final.svl",
+          "spectrum": "spectrogram/10von10_AQodeyyqmDl_final.png",
+          "samples": 1204010,
+          "beats": [
+            {
+              "sample": 441,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 37485,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 74970,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 114219,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 151263,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 188748,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 227997,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 264600,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 302526,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 340011,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 378378,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 416304,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 453789,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 491274,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 528318,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 567126,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 605052,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 644301,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 680463,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 719271,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 755874,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 793800,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 832608,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 869652,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 907137,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 944622,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 982989,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1020474,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1058400,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1096326,
+              "position": 2,
+              "downbeat": false
+            }
+          ]
+        },
+        "context": {
+          "label": "Detection context",
+          "audio": "../runs/canonical_full_20260806/context/10von10_AQodeyyqmDl.wav",
+          "svl": "svl/10von10_AQodeyyqmDl_context.svl",
+          "spectrum": "spectrogram/10von10_AQodeyyqmDl_context.png",
+          "samples": 1292211,
+          "beats": [
+            {
+              "sample": 13671,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 50274,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 88641,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 125685,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 163170,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 202419,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 239463,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 276948,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 316197,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 352800,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 390726,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 428211,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 466578,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 504504,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 541989,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 579474,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 616518,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 655326,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 693252,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 732501,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 768663,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 807471,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 844074,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 882000,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 920808,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 957852,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 995337,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1032822,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1071189,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1108674,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1146600,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1184526,
+              "position": 2,
+              "downbeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 7,
+      "task_id": "1901_nZgWrAXwmry",
+      "song": "1901",
+      "hooktheory_id": 672966,
+      "bpm": 144,
+      "meter": 4,
+      "sample_rate": 44100,
+      "padding_seconds": 2.0,
+      "source": {
+        "codec": "opus",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "context_clamped": {
+        "start": true,
+        "end": false
+      },
+      "final_window_in_context": {
+        "start_sample": 0,
+        "end_sample": 1168650
+      },
+      "modes": {
+        "final": {
+          "label": "Final crop",
+          "audio": "../runs/canonical_full_20260806/audio/1901_nZgWrAXwmry.wav",
+          "svl": "svl/1901_nZgWrAXwmry_final.svl",
+          "spectrum": "spectrogram/1901_nZgWrAXwmry_final.png",
+          "samples": 1168650,
+          "beats": [
+            {
+              "sample": 1323,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 19845,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 38367,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 56448,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 74970,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 93051,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 111573,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 130095,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 148617,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 166698,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 185220,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 203742,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 222264,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 240345,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 258867,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 276948,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 295470,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 313992,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 332073,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 350154,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 368676,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 387198,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 405720,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 424242,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 442323,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 460845,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 478926,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 497448,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 515970,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 534051,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 552573,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 571095,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 588735,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 606816,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 625338,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 643860,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 662382,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 680463,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 698544,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 717507,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 735588,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 753669,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 772632,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 790713,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 809235,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 827316,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 845838,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 864360,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 882441,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 900963,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 919485,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 937566,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 956088,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 974169,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 992691,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1011213,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1029735,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1047816,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1066338,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1084860,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1102941,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1121022,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1139544,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1158066,
+              "position": 2,
+              "downbeat": false
+            }
+          ]
+        },
+        "context": {
+          "label": "Detection context",
+          "audio": "../runs/canonical_full_20260806/context/1901_nZgWrAXwmry.wav",
+          "svl": "svl/1901_nZgWrAXwmry_context.svl",
+          "spectrum": "spectrogram/1901_nZgWrAXwmry_context.png",
+          "samples": 1256850,
+          "beats": [
+            {
+              "sample": 1323,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 19845,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 38367,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 56448,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 74970,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 93051,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 111573,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 130095,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 148617,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 166698,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 185220,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 203742,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 222264,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 240345,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 258867,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 276948,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 295470,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 313992,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 332073,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 350154,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 368676,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 387198,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 405720,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 424242,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 442323,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 460845,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 478926,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 497448,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 515970,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 534051,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 552573,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 571095,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 588735,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 606816,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 625338,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 643860,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 662382,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 680463,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 698544,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 717507,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 735588,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 753669,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 772632,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 790713,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 809235,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 827316,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 845838,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 864360,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 882441,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 900963,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 919485,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 937566,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 956088,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 974169,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 992691,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1011213,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1029735,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1047816,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1066338,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1084860,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1102941,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1121022,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1139544,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1158066,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1176588,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1194669,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1212750,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1231713,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1250235,
+              "position": 3,
+              "downbeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 8,
+      "task_id": "(Keep Feeling) Fascination_zngRGOYDxJj",
+      "song": "(Keep Feeling) Fascination",
+      "hooktheory_id": 1395239,
+      "bpm": 118,
+      "meter": 4,
+      "sample_rate": 44100,
+      "padding_seconds": 2.0,
+      "source": {
+        "codec": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "context_clamped": {
+        "start": false,
+        "end": false
+      },
+      "final_window_in_context": {
+        "start_sample": 88200,
+        "end_sample": 443255
+      },
+      "modes": {
+        "final": {
+          "label": "Final crop",
+          "audio": "../runs/canonical_full_20260806/audio/(Keep Feeling) Fascination_zngRGOYDxJj.wav",
+          "svl": "svl/(Keep Feeling) Fascination_zngRGOYDxJj_final.svl",
+          "spectrum": "spectrogram/(Keep Feeling) Fascination_zngRGOYDxJj_final.png",
+          "samples": 355055,
+          "beats": [
+            {
+              "sample": 2205,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 24696,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 47187,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 69678,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 91728,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 114219,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 136710,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 159201,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 181251,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 203742,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 226233,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 248283,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 270774,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 292824,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 315315,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 337806,
+              "position": 2,
+              "downbeat": false
+            }
+          ]
+        },
+        "context": {
+          "label": "Detection context",
+          "audio": "../runs/canonical_full_20260806/context/(Keep Feeling) Fascination_zngRGOYDxJj.wav",
+          "svl": "svl/(Keep Feeling) Fascination_zngRGOYDxJj_context.svl",
+          "spectrum": "spectrogram/(Keep Feeling) Fascination_zngRGOYDxJj_context.png",
+          "samples": 531455,
+          "beats": [
+            {
+              "sample": 0,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 22050,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 44100,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 66591,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 90405,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 112896,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 135387,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 157878,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 179928,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 202419,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 224910,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 247401,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 269451,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 291942,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 314433,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 336483,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 358974,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 381024,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 403515,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 426006,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 448056,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 470547,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 493038,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 515529,
+              "position": 2,
+              "downbeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 9,
+      "task_id": "(Gimme Some of That) Ol' Atonal Music_ROmNeQp_oNw",
+      "song": "(Gimme Some of That) Ol' Atonal Music",
+      "hooktheory_id": 713618,
+      "bpm": 106,
+      "meter": 4,
+      "sample_rate": 44100,
+      "padding_seconds": 2.0,
+      "source": {
+        "codec": "aac",
+        "sample_rate": 44100,
+        "channels": 2
+      },
+      "context_clamped": {
+        "start": false,
+        "end": false
+      },
+      "final_window_in_context": {
+        "start_sample": 88200,
+        "end_sample": 1887362
+      },
+      "modes": {
+        "final": {
+          "label": "Final crop",
+          "audio": "../runs/canonical_full_20260806/audio/(Gimme Some of That) Ol' Atonal Music_ROmNeQp_oNw.wav",
+          "svl": "svl/(Gimme Some of That) Ol' Atonal Music_ROmNeQp_oNw_final.svl",
+          "spectrum": "spectrogram/(Gimme Some of That) Ol' Atonal Music_ROmNeQp_oNw_final.png",
+          "samples": 1799162,
+          "beats": [
+            {
+              "sample": 10143,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 34398,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 58212,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 83349,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 108045,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 133182,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 156996,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 181692,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 207270,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 232407,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 256662,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 282240,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 307377,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 332955,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 358092,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 382347,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 407043,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 432621,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 457317,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 483336,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 507150,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 532728,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 558306,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 582561,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 608139,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 633717,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 657972,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 683109,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 707805,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 732942,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 757638,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 782334,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 807030,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 832167,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 856422,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 882441,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 907137,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 932715,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 957411,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 982548,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1007244,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1031940,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1056636,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1082655,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1106910,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1132488,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1156743,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1182321,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1207017,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1231713,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1257291,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1282428,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1306683,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1332261,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1356957,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1381653,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1406790,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1431486,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1456623,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1482201,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1506456,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1531593,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1556730,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1581867,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1606563,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1631259,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1655955,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1681533,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1706229,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1731807,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1756944,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1782081,
+              "position": 4,
+              "downbeat": false
+            }
+          ]
+        },
+        "context": {
+          "label": "Detection context",
+          "audio": "../runs/canonical_full_20260806/context/(Gimme Some of That) Ol' Atonal Music_ROmNeQp_oNw.wav",
+          "svl": "svl/(Gimme Some of That) Ol' Atonal Music_ROmNeQp_oNw_context.svl",
+          "spectrum": "spectrogram/(Gimme Some of That) Ol' Atonal Music_ROmNeQp_oNw_context.png",
+          "samples": 1975562,
+          "beats": [
+            {
+              "sample": 48069,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 73647,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 98343,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 122598,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 146412,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 171549,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 196245,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 221382,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 245196,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 269892,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 295470,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 320607,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 344862,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 370440,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 395577,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 421155,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 446292,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 470547,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 495243,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 520821,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 545517,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 571536,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 595350,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 620928,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 646506,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 670761,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 696339,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 721917,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 746172,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 771309,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 796005,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 821142,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 845838,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 870534,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 895230,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 920367,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 944622,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 970641,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 995337,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1020915,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1045611,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1070748,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1095444,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1120140,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1144836,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1170855,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1195110,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1220688,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1244943,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1270521,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1295217,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1319913,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1345491,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1370628,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1394883,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1420461,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1445157,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1469853,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1494990,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1519686,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1544823,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1570401,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1594656,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1619793,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1644930,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1670067,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1694763,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1719459,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1744155,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1769733,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1794429,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1820007,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1845144,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1870281,
+              "position": 4,
+              "downbeat": false
+            },
+            {
+              "sample": 1894536,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 1920555,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 1945692,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 1969947,
+              "position": 4,
+              "downbeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 10,
+      "task_id": "12 Days of Christmas_NlamkDKegDM",
+      "song": "12 Days of Christmas",
+      "hooktheory_id": 25809,
+      "bpm": 128,
+      "meter": 3,
+      "sample_rate": 44100,
+      "padding_seconds": 2.0,
+      "source": {
+        "codec": "opus",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "context_clamped": {
+        "start": true,
+        "end": false
+      },
+      "final_window_in_context": {
+        "start_sample": 71883,
+        "end_sample": 286650
+      },
+      "modes": {
+        "final": {
+          "label": "Final crop",
+          "audio": "../runs/canonical_full_20260806/audio/12 Days of Christmas_NlamkDKegDM.wav",
+          "svl": "svl/12 Days of Christmas_NlamkDKegDM_final.svl",
+          "spectrum": "spectrogram/12 Days of Christmas_NlamkDKegDM_final.png",
+          "samples": 214767,
+          "beats": [
+            {
+              "sample": 37926,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 57330,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 78498,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 98784,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 119070,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 138915,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 158319,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 177723,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 197568,
+              "position": 1,
+              "downbeat": true
+            }
+          ]
+        },
+        "context": {
+          "label": "Detection context",
+          "audio": "../runs/canonical_full_20260806/context/12 Days of Christmas_NlamkDKegDM.wav",
+          "svl": "svl/12 Days of Christmas_NlamkDKegDM_context.svl",
+          "spectrum": "spectrogram/12 Days of Christmas_NlamkDKegDM_context.png",
+          "samples": 374850,
+          "beats": [
+            {
+              "sample": 109809,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 129213,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 150381,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 170667,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 190953,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 210798,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 230202,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 249606,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 269451,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 290178,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 310464,
+              "position": 3,
+              "downbeat": false
+            },
+            {
+              "sample": 331191,
+              "position": 1,
+              "downbeat": true
+            },
+            {
+              "sample": 351477,
+              "position": 2,
+              "downbeat": false
+            },
+            {
+              "sample": 371763,
+              "position": 3,
+              "downbeat": false
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

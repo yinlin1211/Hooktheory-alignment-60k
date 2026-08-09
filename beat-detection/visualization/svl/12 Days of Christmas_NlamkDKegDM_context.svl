@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE sonic-visualiser>
+<sv>
+  <data>
+    <model id="1" name="Beats" sampleRate="44100" start="0" end="374850" type="sparse" dimensions="1" resolution="1" notifyOnAdd="true" dataset="0" />
+    <dataset id="0" dimensions="1">
+      <point frame="109809" label="2 (beat)" />
+      <point frame="129213" label="3 (beat)" />
+      <point frame="170667" label="2 (beat)" />
+      <point frame="190953" label="3 (beat)" />
+      <point frame="230202" label="2 (beat)" />
+      <point frame="249606" label="3 (beat)" />
+      <point frame="290178" label="2 (beat)" />
+      <point frame="310464" label="3 (beat)" />
+      <point frame="351477" label="2 (beat)" />
+      <point frame="371763" label="3 (beat)" />
+    </dataset>
+    <model id="3" name="Downbeats" sampleRate="44100" start="0" end="374850" type="sparse" dimensions="1" resolution="1" notifyOnAdd="true" dataset="2" />
+    <dataset id="2" dimensions="1">
+      <point frame="150381" label="1 (downbeat)" />
+      <point frame="210798" label="1 (downbeat)" />
+      <point frame="269451" label="1 (downbeat)" />
+      <point frame="331191" label="1 (downbeat)" />
+    </dataset>
+  </data>
+  <display>
+    <layer id="4" type="timeinstants" name="12 Days of Christmas - Beats" model="1" plotStyle="0" colourName="Cyan" colour="#42d6c5" darkBackground="true" />
+    <layer id="5" type="timeinstants" name="12 Days of Christmas - Downbeats" model="3" plotStyle="0" colourName="Orange" colour="#ffad66" darkBackground="true" />
+  </display>
+</sv>
