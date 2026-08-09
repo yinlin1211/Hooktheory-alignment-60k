@@ -1,4 +1,4 @@
-# 存档:chroma 对齐(起拍选取)
+# E旋律粗对齐:chroma 起拍选取(chroma 对齐)
 
 **来源**:`/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/`(62k 全量,8/8)
 + `/mnt/ssd/lian/ds/chroma对齐实验/`(6924 验证实验)
