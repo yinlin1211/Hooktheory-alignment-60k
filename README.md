@@ -39,7 +39,8 @@ raw JSONL (62,161 首) + 源音频 (audio_full/)
         │
         ▼
 ⑥ 八度修正 ── F八度修正/  ⏳ 部分(SOLEA 批已跑,62k 待做)
-   → 谐波独有位置阶梯下推法 + RMVPE f0 辅助选全局八度偏移(12 的倍数)
+   → 主方案:模板法(HCQT 谐波模板打分,MIR-ST500 500 首 98.2%)
+   → 参考:阶梯下推法(旋律主导信号,分离人声 8/8 全对)
    → 产物:octave_rmvpe.jsonl(rmvpe_shift/conf,SOLEA 批 19k 已出)
         │
         ▼
