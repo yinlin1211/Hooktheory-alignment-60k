@@ -81,6 +81,17 @@ ffmpeg、Python 3(concurrent.futures, 80 workers)。检测器源码在 `detector
 }
 ```
 
+## 大文件本地路径(不备份本体,运行时按需读取)
+
+| 文件 | 本地路径 | 大小 |
+|---|---|---|
+| raw 元数据 | `/home/eoin/scraper/hooktheory-scraper/data/unprocessed_hooktheory.jsonl` | 330,116 行 |
+| 源音频 | `/mnt/ssd/eoin/audio_full/` | 62,161 个 wav |
+| 任务清单 | `/mnt/ssd/lian/Hooktheory-all/裁剪输出/runs/canonical_full_20260806/tasks.jsonl` | 87MB |
+| 检测结果 | `/mnt/ssd/lian/Hooktheory-all/裁剪输出/runs/canonical_full_20260806/results.jsonl` | 1.7GB |
+| 裁剪音频 | `/mnt/ssd/lian/Hooktheory-all/裁剪输出/runs/canonical_full_20260806/audio/` | 62,049 个 wav |
+| vocal stems | `/mnt/ssd/lian/Hooktheory-all/裁剪输出/runs/canonical_full_20260806/stems/vocals/` | 62,049 个 mp3 (32GB) |
+
 ## 已知限制
 
 - 4,129 首回绕歌(beat 在段边界重置)在全量运行前被 `convert_melody_62k.py` 跳过,
