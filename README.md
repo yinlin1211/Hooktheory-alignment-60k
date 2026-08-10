@@ -32,6 +32,8 @@ raw JSONL (62,161 首) + 源音频 (audio_full/)
 ④ 旋律提取 ── D-melody-extraction/  ✅ 完成(2026-08-10)
    → chroma 起拍:55,111 首起拍 → aligned_62k.jsonl 54,873 首(禁止越界规则 96.22%)
    → RMVPE 音高 f0:62,048 首全覆盖(ds/rmvpe_demucs_f0/,100Hz,0=无音)
+   → 逐音符秒级标注:melody_notes_aligned_62k.jsonl(54,873 首 / 273.8 万音符,
+     每音符 onset_seconds/offset_seconds,格式见下文「⑤ 对齐结果怎么用」)
         │
         ▼
 ⑤ 旋律粗对齐 ── E旋律粗对齐/  ✅ 已完成(第一阶段)
@@ -61,7 +63,7 @@ raw JSONL (62,161 首) + 源音频 (audio_full/)
 | ②' 回绕歌 | `B1-wrap-around/` | ❌ 待处理 | 4,129 首未转换 |
 | ③ Demucs 分离 | `C-vocal-separation/` | ✅ 完成 | 62,048 vocals MP3(2026-08-10) |
 | ④ RMVPE | `D-melody-extraction/` | ✅ 完成 | 62,048 f0 全覆盖(2026-08-10) |
-| ⑤ chroma 粗对齐 | `E旋律粗对齐/` | ✅ 已完成 | start_beats(55,111)→ aligned(54,873),96.22% |
+| ⑤ chroma 粗对齐 | `E旋律粗对齐/` | ✅ 已完成 | aligned(54,873) + 逐音符秒级标注 melody_notes_aligned_62k.jsonl |
 | ⑥ 八度修正 | `F八度修正/` | ⏳ 部分 | SOLEA 批 octave_rmvpe.jsonl 已出;62k 待做 |
 | ⑦ 精对齐 | `E旋律粗对齐/` | ⏳ 待启动 | ③④ 已完成,方案见 E旋律粗对齐/README.md |
 
@@ -111,6 +113,8 @@ CUDA_VISIBLE_DEVICES=1 python run_rmvpe_demucs_batch.py --shard 0 --num-shards 6
 
 # ⑤ chroma 粗对齐(详见 E旋律粗对齐/62k全量/)
 python3 extract_start_beat_62k.py ... && python3 build_alignment_62k.py ...
+# ⑤' 合并逐音符秒级标注(melodies_62k.jsonl × aligned_62k.jsonl)
+python3 E旋律粗对齐/62k全量/scripts/merge_notes_seconds_62k.py
 ```
 
 ## 大文件本地路径(不备份本体,运行时按需读取)
@@ -126,6 +130,7 @@ python3 extract_start_beat_62k.py ... && python3 build_alignment_62k.py ...
 | 旋律标注 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/melodies_62k.jsonl` | 57,920 首 |
 | 起拍结果 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/start_beats_62k.jsonl` | 55,111 首 |
 | 对齐结果 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/aligned_62k.jsonl` | 54,873 首 |
+| 逐音符秒级标注 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/melody_notes_aligned_62k.jsonl` | 54,873 首 / 273.8 万音符(312MB) |
 | RMVPE f0(7/7 批) | `/mnt/ssd/lian/ds/rmvpe_hooktheory_f0/` | 19,451 个 npy |
 | RMVPE f0(62k 批) | `/mnt/ssd/lian/ds/rmvpe_demucs_f0/` | 62,048 个 npy(~600MB) |
 | 可视化频谱图 | `/mnt/ssd/lian/Hooktheory-all/裁剪输出/visualization_10/spectrogram/` | 21MB |
@@ -187,6 +192,51 @@ ok   = [r for r in rows if r['status'] == 'ok']      # 62,049 首
 ```
 
 现成参考实现：`Sample-check/render_check_video.py`（chroma + MIDI + 节拍网格检查视频，直接消费 `final_beats`）。
+
+## ⑤ 对齐结果怎么用（aligned_62k.jsonl → 逐音符秒级标注）
+
+两文件配合使用：
+
+| 文件 | 内容 | 行数 |
+|---|---|---|
+| `aligned_62k.jsonl` | 每首的乐谱拍→音频秒映射（拍级） | 54,873 |
+| `melody_notes_aligned_62k.jsonl` | 每首的逐音符标注（含对齐后秒） | 54,873 |
+
+### aligned_62k.jsonl（拍级映射）
+
+```json
+{"song_id": "My Shit_yvmrrN_VmOW",
+ "alignment": {"beats": [0,1,2,...], "times": [0.15,0.92,1.69,...]},
+ "beat_offset": 0, "start_sec": 0.15, "margin": 0.0749, "used_ratio": 1.0,
+ "n_notes": 71, "score": 0.4368}
+```
+
+- `alignment`：乐谱拍 → 音频秒。`times[k]` = 乐谱拍 `beats[k]` 的秒
+  （**cropped_seconds 坐标系**，对齐裁剪视频；原曲秒 = 加裁剪偏移）。
+- 覆盖范围 = 检测到的节拍区间；区间外按边缘拍速外推（`build_alignment_62k.py` 内做）。
+- `beat_offset`：乐谱拍 0 对应检测节拍索引（负值=旋律起点在首个检测拍之前）。
+
+### melody_notes_aligned_62k.jsonl（逐音符秒级标注，⑤ 的最终产物）
+
+```json
+{"song_id": "My Shit_yvmrrN_VmOW", "num_beats": 88, "keys": [...], "meters": [...],
+ "notes": [
+   {"onset": 3.5, "offset": 3.75, "onset_seconds": 2.84, "offset_seconds": 3.035,
+    "octave": 0, "pitch_class": 7},
+   ...
+ ]}
+```
+
+- `onset` / `offset` = 乐谱拍（与 `melodies_62k.jsonl` 一致，0 起）。
+- `onset_seconds` / `offset_seconds` = 最终 chroma 对齐后的音频秒
+  （cropped_seconds；拍范围内相邻对齐拍线性插值，范围外按边缘拍速外推）。
+- 每首含 `num_beats` / `keys` / `meters`（同 melodies_62k.jsonl）。
+- **外推音符**：onset 早于覆盖起点（多为 beat_offset<0 的歌）或 offset 晚于覆盖终点
+  的音符带 `"extrapolated": true`（54,873 首中 36,208 首含外推音符，占 6.4% 音符；
+  严格用可先过滤）。
+- 生成：`E旋律粗对齐/62k全量/scripts/merge_notes_seconds_62k.py`。
+- 注意：melody 的 `octave` 为 raw 相对八度（几乎全 0），真实音高需 F八度修正的
+  anchor 偏移（见下）。
 
 ## 待办总览(按依赖顺序)
 
