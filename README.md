@@ -72,7 +72,7 @@ raw JSONL (62,161 首) + 源音频 (audio_full/)
 ```
 Hooktheory-alignment-60k/
 ├── README.md                  ← 本文件:流程总览 + 状态 + 复现
-├── A-audio-crop-and-beat/     ← ① 音频裁剪和节拍检测(完成,实测可复现)
+├── A-audio-crop-and-beat/     ← ① 音频裁剪和节拍检测(完成,实测可复现) 📖 数据使用说明见其 README.md
 ├── B-raw2json/                ← ② 旋律转换:raw JSONL → 旋律标注
 ├── B1-wrap-around/            ← ②' 回绕歌特别处理(4,129 首,待处理)
 ├── C-vocal-separation/        ← ③ Demucs 分离(完成,62,048 vocals)
@@ -148,21 +148,45 @@ raw 元数据 (330,116 行 / 62,161 唯一任务)
 
 关键配置:44100Hz 单声道 pcm_s16le、padding 2s、80 workers、sha256 锁定代码。
 
-## 输出格式(results.jsonl 每行)
+## ① 节拍检测结果怎么用（results.jsonl 数据说明）
 
-```json
-{
-  "task_id": "歌曲名_id", "status": "ok",
-  "bpm_hint": 118, "meter_hint": 4,
-  "final_beat_count": 56,
-  "final_beats": [{"cropped_seconds": 0.11, "is_downbeat": true, "position_in_bar": 1, ...}],
-  "context_beats": [68 个检测器原始节拍],
-  "source_duration_seconds": 166.3,
-  "crop_start_sample_44100": ..., "crop_end_sample_44100": ...,
-  "sync_mode": "youtube-sync-mode-test",
-  "detector_command": [...], "canonical_decode_command": [...]
-}
+> 完整说明（含三个时间坐标系图解、字段表、可视化代码、数据质量）：**见 [`A-audio-crop-and-beat/README.md`](A-audio-crop-and-beat/README.md)**
+
+**预测节拍在哪：每行的 `final_beats[]`。** 取 `cropped_seconds` 就是它在裁剪 WAV（`audio/xxx.wav`）里的秒数，直接对齐视频时间轴。
+
+```python
+import json
+r = json.loads(open('results.jsonl').readline())   # 一行 = 一首歌
+wav   = 'audio/' + r['audio_file']                 # 该歌裁剪音频
+beats = r['final_beats']                           # ← 预测节拍（最终产物）
+for b in beats:
+    t  = b['cropped_seconds']    # 画竖线位置（秒，相对裁剪 wav）
+    d  = b['is_downbeat']        # 强拍(每小节第1拍)画粗线/换色
+    p  = b['position_in_bar']    # 小节内位置 1-4，可标注
+    s  = b['source_seconds']     # 对齐原曲视频时用它
 ```
+
+每行关键字段：
+
+| 字段 | 含义 |
+|---|---|
+| `audio_file` / `output_audio_path` | 对应 `audio/` 下的 wav（文件名 = `task_id` + `.wav`） |
+| `final_beats[]` | **最终节拍**（只含裁剪区间内）：`cropped_seconds`(裁剪 wav 内时间) / `source_seconds`(原曲时间) / `is_downbeat` / `position_in_bar` |
+| `context_beats[]` | 检测器原始输出（含前后 2s padding 的全部拍子，排查用，**无** `cropped_*` 字段） |
+| `final_beat_count` | 最终拍数（显示用它，别用 `context_beat_count`） |
+| `crop_start/end_sample_44100` | 裁剪区间（= syncStart/syncEnd） |
+| `bpm_hint` / `meter_hint` | 元数据 BPM / 拍号提示 |
+| `hooktheory_id` / `song` | 回连 Hooktheory 元数据 |
+
+**数据质量**：62,161 行中 `status=ok` 62,049 首（有 `final_beats`）；其余 112 首无节拍
+（`skipped_source_too_short` 83 / `invalid_raw_sync` 20 / `sync_out_of_source_range` 9），**用前先过滤**：
+
+```python
+rows = [json.loads(l) for l in open('results.jsonl')]
+ok   = [r for r in rows if r['status'] == 'ok']      # 62,049 首
+```
+
+现成参考实现：`Sample-check/render_check_video.py`（chroma + MIDI + 节拍网格检查视频，直接消费 `final_beats`）。
 
 ## 待办总览(按依赖顺序)
 

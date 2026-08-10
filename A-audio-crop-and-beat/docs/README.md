@@ -1,5 +1,8 @@
 # Reproducible sync-bounded audio crop
 
+> **数据使用说明（中文，推荐先读）：见 [../README.md](../README.md)** ——
+> 预测节拍在哪（`final_beats`）、三个时间坐标系、可视化代码示例、数据质量统计。
+
 This directory contains the new independent crop run. Original audio and
 metadata are read-only inputs and are not overwritten.
 
