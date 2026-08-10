@@ -44,6 +44,7 @@
   scripts/run_start_beat_62k.py   62k 多进程入口
   scripts/build_alignment_62k.py  组装 aligned_62k.jsonl(乐谱拍→音频秒)
   scripts/merge_notes_seconds_62k.py  合并逐音符秒级标注(melodies × aligned)
+  scripts/build_full_record_62k.py    合并完整自包含记录(+final_beats/路径/打分)
   scripts/render_err8_v2.py       误差渲染可视化
   report.md                       完整实验报告
 6924验证/                 ← 验证实验
@@ -59,7 +60,8 @@
 | 起拍结果 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/start_beats_62k.jsonl`(55,111 首) |
 | 对齐结果 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/aligned_62k.jsonl`(54,873 首) |
 | 旋律标注 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/melodies_62k.jsonl`(57,920 首) |
-| 最终数据集(官方格式) | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/hooktheory_aligned_62k.jsonl`(54,873 首 / 273.8 万音符,`scripts/merge_notes_seconds_62k.py` 生成) |
+| 完整自包含记录 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/hooktheory_full_62k.jsonl`(54,873 首,音符+对齐+打分+final_beats+路径+音频,`scripts/build_full_record_62k.py` 生成) |
+| 官方格式(音符+对齐) | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/hooktheory_aligned_62k.jsonl`(54,873 首 / 273.8 万音符,`scripts/merge_notes_seconds_62k.py` 生成) |
 | 逐音符扁平版(旧) | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/melody_notes_aligned_62k.jsonl`(同上) |
 
 ## 两段式对齐计划(待办,2026-08-09 设计)

@@ -32,9 +32,9 @@ raw JSONL (62,161 首) + 源音频 (audio_full/)
 ④ 旋律提取 ── D-melody-extraction/  ✅ 完成(2026-08-10)
    → chroma 起拍:55,111 首起拍 → aligned_62k.jsonl 54,873 首(禁止越界规则 96.22%)
    → RMVPE 音高 f0:62,048 首全覆盖(ds/rmvpe_demucs_f0/,100Hz,0=无音)
-   → 最终数据集(官方 hooktheory.json 格式标准):hooktheory_aligned_62k.jsonl
-     (54,873 首 / 273.8 万音符,alignment.refined + annotations.melody,
-      含每音符对齐后秒,格式见下文「⑤ 对齐结果怎么用」)
+   → 最终数据集(官方 hooktheory.json 格式标准):hooktheory_full_62k.jsonl
+     (54,873 首 / 273.8 万音符,自包含:音符+对齐+打分+final_beats 检测拍+路径+音频,
+      精简版 hooktheory_aligned_62k.jsonl,格式见下文「⑤ 对齐结果怎么用」)
         │
         ▼
 ⑤ 旋律粗对齐 ── E旋律粗对齐/  ✅ 已完成(第一阶段)
@@ -131,7 +131,8 @@ python3 E旋律粗对齐/62k全量/scripts/merge_notes_seconds_62k.py
 | 旋律标注 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/melodies_62k.jsonl` | 57,920 首 |
 | 起拍结果 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/start_beats_62k.jsonl` | 55,111 首 |
 | 对齐结果 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/aligned_62k.jsonl` | 54,873 首 |
-| 最终数据集(官方格式) | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/hooktheory_aligned_62k.jsonl` | 54,873 首 / 273.8 万音符(341MB) |
+| 完整自包含记录 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/hooktheory_full_62k.jsonl` | 54,873 首(668MB,音符+对齐+打分+final_beats+路径+音频) |
+| 官方格式(音符+对齐) | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/hooktheory_aligned_62k.jsonl` | 54,873 首 / 273.8 万音符(341MB) |
 | 逐音符扁平版(旧) | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/melody_notes_aligned_62k.jsonl` | 54,873 首 / 273.8 万音符(312MB) |
 | RMVPE f0(7/7 批) | `/mnt/ssd/lian/ds/rmvpe_hooktheory_f0/` | 19,451 个 npy |
 | RMVPE f0(62k 批) | `/mnt/ssd/lian/ds/rmvpe_demucs_f0/` | 62,048 个 npy(~600MB) |
@@ -197,9 +198,35 @@ ok   = [r for r in rows if r['status'] == 'ok']      # 62,049 首
 
 ## ⑤ 对齐结果怎么用（最终数据集,官方 hooktheory.json 格式标准）
 
-最终产物 `hooktheory_aligned_62k.jsonl`：每首一行的记录，结构与官方
-`hooktheory.json`（服务器 `Hooktheory-all/hooktheory.json`，26,175 首那套）一致——
-秒放在 `alignment`（每拍一个），音符放在 `annotations`（用乐谱拍）。
+**完整自包含记录** `hooktheory_full_62k.jsonl`：每首一行 = 元数据/路径/音频信息 +
+打分 + 裁剪节拍检测（final_beats）+ 对齐 + 音符，所有信息一个文件拿齐：
+
+```json
+{"song_id": "My Shit_yvmrrN_VmOW", "hooktheory_id": 1398502, "song": "My Shit",
+ "audio_file": "...", "source_audio_path": "...", "output_audio_path": "...",
+ "bpm_hint": 78, "source_duration_seconds": 182.4,
+ "sync_start_seconds": 9.12, "sync_end_seconds": 33.76,      // 裁剪区间(原曲坐标)
+ "final_beats": [{"cropped_seconds": 0.15, "source_seconds": 9.272,
+                  "detector_relative_seconds": 2.15, "is_downbeat": true,
+                  "position_in_bar": 1}, ...],                 // madmom 裁剪检测拍
+ "alignment": {"refined": {"beats": [...], "times": [...]}},
+ "beat_offset": 0, "start_sec": 0.15, "margin": 0.0749,
+ "used_ratio": 1.0, "n_notes": 71, "score": 0.4368,           // 打分信息
+ "annotations": {"num_beats": 32, "meters": [...], "keys": [...],
+                 "melody": [...], "harmony": []}}
+```
+
+- `final_beats`：madmom 在**裁剪音频**上的检测拍，每拍同时带三个坐标系
+  （`cropped_seconds` 视频轴 / `source_seconds` 原曲轴 / `detector_relative_seconds`
+  检测器轴）+ `is_downbeat` / `position_in_bar`；对齐映射就是它的子集
+  （`alignment.times[k] = final_beats[beat_offset + beats[k]]`，逐拍核对 0 不一致）。
+- 精简版 `hooktheory_aligned_62k.jsonl`（音符+对齐，无 final_beats/路径/打分）与
+  `melody_notes_aligned_62k.jsonl`（扁平 notes 形式）同源，二选一或搭配用。
+- 生成：`E旋律粗对齐/62k全量/scripts/build_full_record_62k.py`（完整版）、
+  `merge_notes_seconds_62k.py`（精简版）。
+
+结构与官方 `hooktheory.json`（服务器 `Hooktheory-all/hooktheory.json`，26,175 首那套）
+一致——秒放在 `alignment`（每拍一个），音符放在 `annotations`（用乐谱拍）：
 
 ```json
 {"song_id": "My Shit_yvmrrN_VmOW",
