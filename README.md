@@ -90,6 +90,13 @@ Hooktheory-alignment-60k/
 │   ├── 6924验证/              ← 评估脚本(原始 + mix)
 │   ├── Sample-check/          ← 渲染检查(chroma+MIDI+节拍视频/图,render_check*.py)
 │   └── README.md              ← 含精对齐方案待办清单
+├── G和弦对齐/                 ← ⑤ 最终数据集打包(完整/精简/扁平 3 版 + 和弦验证报告,
+│   │                            jsonl 超 GitHub 100MB 上限已 gitignore, 本地完整保留)
+│   ├── hooktheory_full_62k.jsonl      完整自包含记录(790MB)
+│   ├── hooktheory_aligned_62k.jsonl   官方格式(音符+和弦+对齐,462MB)
+│   ├── melody_notes_aligned_62k.jsonl 扁平 notes 版(434MB)
+│   ├── 和弦验证报告.md                闭环 99.92%/音符级 100% + 全量统计
+│   └── scripts/                       生成脚本(同 E旋律粗对齐/62k全量/scripts/)
 └── 存档_rmvpe_octave_detection/ ← 4/28 RMVPE 代码存档(17k 首那套)
 ```
 
@@ -131,9 +138,9 @@ python3 E旋律粗对齐/62k全量/scripts/merge_notes_seconds_62k.py
 | 旋律标注 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/melodies_62k.jsonl` | 57,920 首 |
 | 起拍结果 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/start_beats_62k.jsonl` | 55,111 首 |
 | 对齐结果 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/aligned_62k.jsonl` | 54,873 首 |
-| 完整自包含记录 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/hooktheory_full_62k.jsonl` | 54,873 首(789MB,音符+和弦+对齐+打分+final_beats+路径+音频) |
-| 官方格式(音符+和弦+对齐) | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/hooktheory_aligned_62k.jsonl` | 54,873 首 / 273.8 万音符 + 81.8 万和弦(462MB) |
-| 逐音符扁平版(旧) | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/melody_notes_aligned_62k.jsonl` | 54,873 首 / 273.8 万音符(312MB) |
+| 完整自包含记录 | `G和弦对齐/hooktheory_full_62k.jsonl`（打包版）\| `chroma对齐报告/hooktheory_full_62k.jsonl`（流水线版） | 54,873 首(790MB,音符+和弦+对齐+打分+final_beats+路径+音频) |
+| 官方格式(音符+和弦+对齐) | `G和弦对齐/hooktheory_aligned_62k.jsonl`（打包版）\| `chroma对齐报告/...`（流水线版） | 54,873 首 / 273.8 万音符 + 81.8 万和弦(462MB) |
+| 逐音符扁平版(旧) | `G和弦对齐/melody_notes_aligned_62k.jsonl`（打包版）\| `chroma对齐报告/...`（流水线版） | 54,873 首 / 273.8 万音符 + 81.8 万和弦(434MB) |
 | RMVPE f0(7/7 批) | `/mnt/ssd/lian/ds/rmvpe_hooktheory_f0/` | 19,451 个 npy |
 | RMVPE f0(62k 批) | `/mnt/ssd/lian/ds/rmvpe_demucs_f0/` | 62,048 个 npy(~600MB) |
 | 可视化频谱图 | `/mnt/ssd/lian/Hooktheory-all/裁剪输出/visualization_10/spectrogram/` | 21MB |
