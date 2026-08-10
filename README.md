@@ -131,8 +131,8 @@ python3 E旋律粗对齐/62k全量/scripts/merge_notes_seconds_62k.py
 | 旋律标注 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/melodies_62k.jsonl` | 57,920 首 |
 | 起拍结果 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/start_beats_62k.jsonl` | 55,111 首 |
 | 对齐结果 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/aligned_62k.jsonl` | 54,873 首 |
-| 完整自包含记录 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/hooktheory_full_62k.jsonl` | 54,873 首(668MB,音符+对齐+打分+final_beats+路径+音频) |
-| 官方格式(音符+对齐) | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/hooktheory_aligned_62k.jsonl` | 54,873 首 / 273.8 万音符(341MB) |
+| 完整自包含记录 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/hooktheory_full_62k.jsonl` | 54,873 首(789MB,音符+和弦+对齐+打分+final_beats+路径+音频) |
+| 官方格式(音符+和弦+对齐) | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/hooktheory_aligned_62k.jsonl` | 54,873 首 / 273.8 万音符 + 81.8 万和弦(462MB) |
 | 逐音符扁平版(旧) | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/melody_notes_aligned_62k.jsonl` | 54,873 首 / 273.8 万音符(312MB) |
 | RMVPE f0(7/7 批) | `/mnt/ssd/lian/ds/rmvpe_hooktheory_f0/` | 19,451 个 npy |
 | RMVPE f0(62k 批) | `/mnt/ssd/lian/ds/rmvpe_demucs_f0/` | 62,048 个 npy(~600MB) |
@@ -213,7 +213,10 @@ ok   = [r for r in rows if r['status'] == 'ok']      # 62,049 首
  "beat_offset": 0, "start_sec": 0.15, "margin": 0.0749,
  "used_ratio": 1.0, "n_notes": 71, "score": 0.4368,           // 打分信息
  "annotations": {"num_beats": 32, "meters": [...], "keys": [...],
-                 "melody": [...], "harmony": []}}
+                 "melody": [...],
+                 "harmony": [{"onset": 0, "offset": 1.5, "root_pitch_class": 10,
+                              "root_position_intervals": [4, 3], "inversion": 0,
+                              "onset_seconds": 0.15, "offset_seconds": 1.305}, ...]}}
 ```
 
 - `final_beats`：madmom 在**裁剪音频**上的检测拍，每拍同时带三个坐标系
@@ -245,7 +248,7 @@ ok   = [r for r in rows if r['status'] == 'ok']      # 62,049 首
 | `annotations.melody[].onset/offset` | 同左 | 乐谱拍，0 起，与官方一致 |
 | `annotations.melody[].octave/pitch_class` | 同左 | octave 为 raw 相对八度（几乎全 0），真实音高需 F八度修正的 anchor 偏移（见下） |
 | `annotations.num_beats/meters/keys` | 同左 | 同 melodies_62k.jsonl |
-| `annotations.harmony` | `[]` | 62k raw 的 chords 未转换，暂缺 |
+| `annotations.harmony` | ✅ 同左 | 官方格式和弦，源自 processed_hooktheory.jsonl（54,452 首有和弦，81.8 万个），加秒字段 |
 | 音符秒字段 | **扩展**：`onset_seconds`/`offset_seconds` | 官方没有逐音符秒（官方靠 alignment 换算）；应你要求直接给出，等价于对 `alignment.refined` 插值 |
 
 **秒的换算规则**（与官方格式一致）：`times[k]` = 乐谱拍 `beats[k]` 的音频秒

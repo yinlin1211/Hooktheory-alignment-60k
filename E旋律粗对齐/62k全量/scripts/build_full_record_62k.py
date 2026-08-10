@@ -2,6 +2,7 @@
                     + 对齐(官方格式 alignment.refined) + 音符(annotations)
 输入:
   - melodies_62k.jsonl          (音符: onset/offset/octave/pitch_class, keys/meters/num_beats)
+  - processed_hooktheory.jsonl  (和弦: 官方 harmony 格式)
   - aligned_62k.jsonl           (对齐映射 + 打分: beat_offset/start_sec/margin/used_ratio/n_notes/score)
   - results.jsonl (1.7GB)       (final_beats 裁剪检测拍 + 路径 + 音频信息)
 输出 (jsonl, 每首一行):
@@ -22,7 +23,7 @@
 """
 import json, sys
 import numpy as np
-from merge_notes_seconds_62k import beat_to_seconds
+from merge_notes_seconds_62k import beat_to_seconds, load_harmony
 
 ALIGNED = '/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/aligned_62k.jsonl'
 MELODIES = '/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/melodies_62k.jsonl'
@@ -38,13 +39,15 @@ def main():
             align[d['song_id']] = d
     print(f"对齐表: {len(align)} 首", flush=True)
 
-    # 2) 音符表
+    # 2) 音符表 + 和弦表
     mel = {}
     with open(MELODIES) as f:
         for l in f:
             d = json.loads(l)
             mel[d['id']] = d
     print(f"音符表: {len(mel)} 首", flush=True)
+    harm = load_harmony(set(align))
+    print(f"和弦表: {len(harm)} 首", flush=True)
 
     # 3) 检测结果表(仅保留需要的字段, 压缩内存)
     res = {}
@@ -111,6 +114,23 @@ def main():
                 if bool(ex_o[k] or ex_f[k]):
                     rec['extrapolated'] = True
                 melody.append(rec)
+            # 和弦(官方格式 + 扩展秒字段)
+            harmony = []
+            for h in harm.get(song_id) or []:
+                h_ons_s, ex_ho = beat_to_seconds([h['onset']], b, t)
+                h_off_s, ex_hf = beat_to_seconds([h['offset']], b, t)
+                crec = {
+                    'onset': h['onset'],
+                    'offset': h['offset'],
+                    'root_pitch_class': h['root_pitch_class'],
+                    'root_position_intervals': h.get('root_position_intervals'),
+                    'inversion': h.get('inversion'),
+                    'onset_seconds': round(float(h_ons_s[0]), 4),
+                    'offset_seconds': round(float(h_off_s[0]), 4),
+                }
+                if bool(ex_ho[0] or ex_hf[0]):
+                    crec['extrapolated'] = True
+                harmony.append(crec)
             rec = {
                 'song_id': song_id,
                 'hooktheory_id': r['hooktheory_id'],
@@ -123,7 +143,7 @@ def main():
                 'sync_start_seconds': r['sync_start_seconds'],
                 'sync_end_seconds': r['sync_end_seconds'],
                 'final_beats': r['final_beats'],
-                'alignment': a['alignment'],
+                'alignment': {'refined': a['alignment']},
                 'beat_offset': a['beat_offset'],
                 'start_sec': a['start_sec'],
                 'margin': a['margin'],
@@ -135,7 +155,7 @@ def main():
                     'meters': m.get('meters'),
                     'keys': m.get('keys'),
                     'melody': melody,
-                    'harmony': [],
+                    'harmony': harmony,
                 },
             }
             out.write(json.dumps(rec, ensure_ascii=False) + '\n')
