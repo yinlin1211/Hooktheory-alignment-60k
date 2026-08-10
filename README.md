@@ -18,6 +18,7 @@ raw JSONL (62,161 首) + 源音频 (audio_full/)
         ▼
 ② 旋律转换 ── B-raw2json/  ✅ 已完成(部分)
    → melodies_62k.jsonl:57,920 首转换成功(pitch_class/octave/onset/offset)
+   → 旋律分布:有旋律 55,111(95.2%) / 只有和弦 2,809(4.8%)
    → 与官方 12,783 首重合歌逐音符验证一致
    ╰→ ②' 回绕歌 4,129 首被跳过 ── B1-wrap-around/  ❌ 待处理
         (段边界 beat 重置,转换脚本已备,95.03% 验证方案已写)
