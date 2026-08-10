@@ -1,3 +1,4 @@
 wrap_melodies_62k.jsonl
 out/
 logs/
+*.log

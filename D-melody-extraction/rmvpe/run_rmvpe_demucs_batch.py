@@ -12,7 +12,7 @@ from external.RMVPE_fork.src import RMVPE
 MODEL = "/home/zyhuang/hooktheory-scraper/external/RMVPE_fork/model.pt"
 ENERGY_THRESHOLD = 0.0005
 FMIN, FMAX = 50.0, 1100.0
-DEFAULT_IN = "/mnt/ssd/lian/Hooktheory-all/裁剪输出/runs/canonical_full_20260806/stems/vocals"
+DEFAULT_IN = "/mnt/ssd/lian/Hooktheory-all/Hooktheory-alignment-60k/C-vocal-separation/out/vocals"
 DEFAULT_OUT = "/mnt/ssd/lian/ds/rmvpe_demucs_f0"
 def main():
     ap = argparse.ArgumentParser()

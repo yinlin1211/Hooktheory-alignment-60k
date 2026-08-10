@@ -23,9 +23,9 @@ raw JSONL (62,161 首) + 源音频 (audio_full/)
         (段边界 beat 重置,转换脚本已备,95.03% 验证方案已写)
         │
         ▼
-③ Demucs 人声分离 ── C-vocal-separation/  ⏳ 进行中(2026-08-09 夜启动)
-   → v2 双输出:vocals + 伴奏 mp3(htdemucs_ft,批量推理,2 卡)
-   → 首次(8/8,v1)已跑通 vocals 62,049 首,为配合新实验已删除重跑
+③ Demucs 人声分离 ── C-vocal-separation/  ✅ 完成(2026-08-10)
+   → 62,048 首 vocals MP3(放弃 1 首 2.4h 异常音频)
+   → 输出: out/vocals/(3 卡并行,断点续跑)
         │
         ▼
 ④ 旋律提取 ── D-melody-extraction/  ⏳ 待跑(依赖③)
@@ -58,8 +58,8 @@ raw JSONL (62,161 首) + 源音频 (audio_full/)
 | ① 裁剪+节拍 | `A-audio-crop-and-beat/` | ✅ 已完成 | 62,049 wav + results.jsonl |
 | ② 旋律转换 | `B-raw2json/` | ✅ 已完成(部分) | melodies_62k.jsonl(57,920 首) |
 | ②' 回绕歌 | `B1-wrap-around/` | ❌ 待处理 | 4,129 首未转换 |
-| ③ Demucs 分离 | `C-vocal-separation/` | ⏳ 进行中 | vocals+伴奏双输出(生成中) |
-| ④ RMVPE | `D-melody-extraction/` | ⏳ 待跑 | 7/7 批 19,451;62k 全量未跑 |
+| ③ Demucs 分离 | `C-vocal-separation/` | ✅ 完成 | 62,048 vocals MP3(2026-08-10) |
+| ④ RMVPE | `D-melody-extraction/` | ✅ 完成 | 62,048 f0 全覆盖(2026-08-10) |
 | ⑤ chroma 粗对齐 | `E旋律粗对齐/` | ✅ 已完成 | start_beats(55,111)→ aligned(54,873),96.22% |
 | ⑥ 八度修正 | `F八度修正/` | ⏳ 部分 | SOLEA 批 octave_rmvpe.jsonl 已出;62k 待做 |
 | ⑦ 精对齐 | `E旋律粗对齐/` | (未确定) | 待③④完成后确定方案 |
@@ -74,11 +74,11 @@ Hooktheory-alignment-60k/
 ├── A-audio-crop-and-beat/     ← ① 音频裁剪和节拍检测(完成,实测可复现)
 ├── B-raw2json/                ← ② 旋律转换:raw JSONL → 旋律标注
 ├── B1-wrap-around/            ← ②' 回绕歌特别处理(4,129 首,待处理)
-├── C-vocal-separation/        ← ③ Demucs 分离(v2 双输出,进行中)
+├── C-vocal-separation/        ← ③ Demucs 分离(完成,62,048 vocals)
 │   ├── scripts/               ← 分离脚本(v1 逐首 / v2 批量+双输出)
 │   ├── logs/                  ← 运行日志(断点续跑记录)
 │   └── out/                   ← 输出:vocals/ + novocals/(mp3,gitignore)
-├── D-melody-extraction/       ← ④ 旋律提取:chroma 起拍 + RMVPE 音高
+├── D-melody-extraction/       ← ④ 旋律提取:chroma 起拍(✅) + RMVPE 音高(✅ 62,048 f0)
 │   ├── chroma/                ← chroma 起拍提取代码
 │   └── rmvpe/                 ← RMVPE 提取脚本(f0 输出版 + 批量版)
 ├── E旋律粗对齐/               ← ⑤ 旋律粗对齐 + ⑦ 精对齐方案
@@ -164,8 +164,8 @@ raw 元数据 (330,116 行 / 62,161 唯一任务)
 
 ## 待办总览(按依赖顺序)
 
-1. ⏳ **③ Demucs 双输出完成**(8/9 夜后台跑,预计次日晨)
-2. ⏳ **④ RMVPE 62k 全量**(vocals + 伴奏 f0,分离完成后 ~20 分钟)
+1. ✅ **③ Demucs 分离完成**(8/10,62,048 vocals,放弃 1 首 2.4h 异常)
+2. ✅ **④ RMVPE 62k 全量完成**(8/10,62,048 f0,ds/rmvpe_demucs_f0/)
 3. ⏳ **⑦ 精对齐(未确定)**:
    - vocal vs 伴奏 chroma 打分比较(6924 子集 5,251 首可先行)
    - 人声旋律歌 RMVPE 精对齐
