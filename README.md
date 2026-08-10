@@ -28,9 +28,9 @@ raw JSONL (62,161 首) + 源音频 (audio_full/)
    → 输出: out/vocals/(3 卡并行,断点续跑)
         │
         ▼
-④ 旋律提取 ── D-melody-extraction/  ⏳ 待跑(依赖③)
-   → chroma 起拍提取(8/8 已跑):55,111 首起拍 → aligned_62k.jsonl 54,873 首
-   → RMVPE 音高 f0:7/7 批 19,451 首已存在;62k 全量(vocals+伴奏)待③完成后跑
+④ 旋律提取 ── D-melody-extraction/  ✅ 完成(2026-08-10)
+   → chroma 起拍:55,111 首起拍 → aligned_62k.jsonl 54,873 首(禁止越界规则 96.22%)
+   → RMVPE 音高 f0:62,048 首全覆盖(ds/rmvpe_demucs_f0/,100Hz,0=无音)
         │
         ▼
 ⑤ 旋律粗对齐 ── E旋律粗对齐/  ✅ 已完成(第一阶段)
@@ -44,7 +44,7 @@ raw JSONL (62,161 首) + 源音频 (audio_full/)
    → 产物:octave_rmvpe.jsonl(rmvpe_shift/conf,SOLEA 批 19k 已出)
         │
         ▼
-⑦ 精对齐 ── (未确定)
+⑦ 精对齐 ── ⏳ 待启动(③④ 已完成,可开跑)
    → ① vocal vs 伴奏 chroma 打分比较(判旋律在哪条轨)
    → ② 人声旋律歌 → RMVPE 精对齐(±1 错误 97/102 RMVPE 胜)
    → ③④ voiced 比例判据 + 6924 真值标定阈值
@@ -62,7 +62,7 @@ raw JSONL (62,161 首) + 源音频 (audio_full/)
 | ④ RMVPE | `D-melody-extraction/` | ✅ 完成 | 62,048 f0 全覆盖(2026-08-10) |
 | ⑤ chroma 粗对齐 | `E旋律粗对齐/` | ✅ 已完成 | start_beats(55,111)→ aligned(54,873),96.22% |
 | ⑥ 八度修正 | `F八度修正/` | ⏳ 部分 | SOLEA 批 octave_rmvpe.jsonl 已出;62k 待做 |
-| ⑦ 精对齐 | `E旋律粗对齐/` | (未确定) | 待③④完成后确定方案 |
+| ⑦ 精对齐 | `E旋律粗对齐/` | ⏳ 待启动 | ③④ 已完成,方案见 E旋律粗对齐/README.md |
 
 ---
 
@@ -104,8 +104,8 @@ cd B1-wrap-around && python3 convert_wrap_62k.py
 # ③ 分离(详见 C-vocal-separation/scripts/separate_stems_v2.py)
 CUDA_VISIBLE_DEVICES=1 python separate_stems_v2.py --shard 0 --num-shards 2 ...
 
-# ④ RMVPE(详见 D-melody-extraction/rmvpe/run_rmvpe_demucs.py)
-CUDA_VISIBLE_DEVICES=1 python run_rmvpe_demucs.py --shard 0 --num-shards 3 ...
+# ④ RMVPE(详见 D-melody-extraction/rmvpe/run_rmvpe_demucs_batch.py)
+CUDA_VISIBLE_DEVICES=1 python run_rmvpe_demucs_batch.py --shard 0 --num-shards 6 --batch-size 8 ...
 
 # ⑤ chroma 粗对齐(详见 E旋律粗对齐/62k全量/)
 python3 extract_start_beat_62k.py ... && python3 build_alignment_62k.py ...
@@ -125,7 +125,7 @@ python3 extract_start_beat_62k.py ... && python3 build_alignment_62k.py ...
 | 起拍结果 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/start_beats_62k.jsonl` | 55,111 首 |
 | 对齐结果 | `/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/aligned_62k.jsonl` | 54,873 首 |
 | RMVPE f0(7/7 批) | `/mnt/ssd/lian/ds/rmvpe_hooktheory_f0/` | 19,451 个 npy |
-| RMVPE f0(62k 批) | `D-melody-extraction/rmvpe/out/`(待跑) | — |
+| RMVPE f0(62k 批) | `/mnt/ssd/lian/ds/rmvpe_demucs_f0/` | 62,048 个 npy(~600MB) |
 | 可视化频谱图 | `/mnt/ssd/lian/Hooktheory-all/裁剪输出/visualization_10/spectrogram/` | 21MB |
 
 ## 节拍检测流水线(从音频到 final_beats,细节)
@@ -166,7 +166,7 @@ raw 元数据 (330,116 行 / 62,161 唯一任务)
 
 1. ✅ **③ Demucs 分离完成**(8/10,62,048 vocals,放弃 1 首 2.4h 异常)
 2. ✅ **④ RMVPE 62k 全量完成**(8/10,62,048 f0,ds/rmvpe_demucs_f0/)
-3. ⏳ **⑦ 精对齐(未确定)**:
+3. ⏳ **⑦ 精对齐(待启动,③④ 已完成)**:
    - vocal vs 伴奏 chroma 打分比较(6924 子集 5,251 首可先行)
    - 人声旋律歌 RMVPE 精对齐
    - voiced 判据 + 6924 标定阈值(计划见 E旋律粗对齐/README.md)
