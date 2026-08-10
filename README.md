@@ -85,6 +85,7 @@ Hooktheory-alignment-60k/
 ├── E旋律粗对齐/               ← ⑤ 旋律粗对齐 + ⑦ 精对齐方案
 │   ├── 62k全量/               ← chroma 起拍核心代码 + 报告
 │   ├── 6924验证/              ← 评估脚本(原始 + mix)
+│   ├── Sample-check/          ← 渲染检查(chroma+MIDI+节拍视频/图,render_check*.py)
 │   └── README.md              ← 含精对齐方案待办清单
 └── 存档_rmvpe_octave_detection/ ← 4/28 RMVPE 代码存档(17k 首那套)
 ```
@@ -172,3 +173,7 @@ raw 元数据 (330,116 行 / 62,161 唯一任务)
    - 人声旋律歌 RMVPE 精对齐
    - voiced 判据 + 6924 标定阈值(计划见 E旋律粗对齐/README.md)
 4. ❌ **B1 回绕歌转换**(4,129 首,脚本已备)
+- **Sample-check 渲染的 MIDI 范围窄**(如 My Shit 仅 7 半音):raw 相对八度标注
+  octave 几乎全 0,非渲染压缩。需 F八度修正(octave_rmvpe.jsonl 的 shift)
+  定每首 anchor 后,MIDI 才落在真实音高区。
+- aligned_62k.jsonl 已补 score 字段(源自 start_beats_62k.jsonl)。
