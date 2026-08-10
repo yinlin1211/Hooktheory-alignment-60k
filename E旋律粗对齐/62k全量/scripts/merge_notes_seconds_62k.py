@@ -1,24 +1,33 @@
-"""合并旋律标注 + 最终 chroma 对齐 → 逐音符秒级标注
+"""合并旋律标注 + 最终 chroma 对齐 → 官方 hooktheory.json 格式标准的最终数据集
 输入:
   - melodies_62k.jsonl (乐谱拍音符: onset/offset/octave/pitch_class, 57,920 首)
   - aligned_62k.jsonl  (最终对齐: 乐谱拍→音频秒映射 alignment.beats/times, 54,873 首)
-输出 (jsonl, 每首一行):
-  {"song_id", "num_beats", "keys", "meters",
-   "notes": [{"onset", "offset", "onset_seconds", "offset_seconds", "octave", "pitch_class", "extrapolated"?}]}
+输出 (jsonl, 每首一行, 结构对齐官方 hooktheory.json 的 schema):
+  hooktheory_aligned_62k.jsonl:
+    {"song_id", "alignment": {"refined": {"beats":[...], "times":[...]}},
+     "annotations": {"num_beats", "meters", "keys", "melody": [...], "harmony": []}}
+  melody_notes_aligned_62k.jsonl (同数据, 扁平 notes 形式, 旧格式保留):
+    {"song_id", "num_beats", "keys", "meters", "notes": [...]}
 
-时间语义:
-  - onset/offset      = 乐谱拍 (与 melodies_62k.jsonl 一致, 0 起)
-  - onset/offset_seconds = 最终 chroma 对齐后的音频秒 (cropped_seconds 坐标系,
-    与 aligned_62k.jsonl alignment.times 同坐标系, 对齐视频; 原曲秒=加裁剪偏移)
-  - 拍范围内用相邻对齐拍线性插值; 范围外按边缘拍速外推,
-    并打 extrapolated 标记(建议过滤或谨慎使用)
+与官方格式的对应:
+  - 官方 alignment.refined.times[k] = 乐谱拍 beats[k] 的音频秒 → 我们同样
+    (官方有 user/refined 两级, 我们只有最终 chroma 对齐一级, 归入 refined)
+  - 官方 melody 音符 {onset, offset, octave, pitch_class} 用乐谱拍(0 起) → 我们一致
+  - 扩展字段(官方没有, 见 README):
+      melody[i].onset_seconds / offset_seconds = 对齐后音频秒
+        (拍范围内相邻对齐拍线性插值; 范围外按边缘拍速外推)
+      melody[i].extrapolated = true 表示该音符起/止有外推(建议过滤或谨慎使用)
+  - harmony 暂无(62k raw 的 chords 未转换, 留空)
+
+时间坐标系: cropped_seconds(对齐裁剪视频; 原曲秒 = 加裁剪偏移)
 """
 import json, sys
 import numpy as np
 
 ALIGNED = '/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/aligned_62k.jsonl'
 MELODIES = '/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/melodies_62k.jsonl'
-OUT = '/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/melody_notes_aligned_62k.jsonl'
+OUT_OFFICIAL = '/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/hooktheory_aligned_62k.jsonl'
+OUT_NOTES = '/mnt/ssd/lian/Hooktheory-all/chroma对齐报告/melody_notes_aligned_62k.jsonl'
 
 def beat_to_seconds(note_beats, align_beats, align_times):
     """乐谱拍 → 音频秒: 拍范围内线性插值, 范围外边缘拍速外推.
@@ -47,8 +56,8 @@ def main():
             align[d['song_id']] = d
     print(f"对齐表: {len(align)} 首", flush=True)
 
-    n_song = 0; n_skip_no_align = 0; n_notes = 0; n_extra_notes = 0; n_extra_songs = 0
-    with open(MELODIES) as f, open(OUT, 'w') as out:
+    n_song = 0; n_skip_no_align = 0; n_notes = 0; n_extra_songs = 0
+    with open(MELODIES) as f, open(OUT_OFFICIAL, 'w') as out_o, open(OUT_NOTES, 'w') as out_n:
         for l in f:
             d = json.loads(l)
             a = align.get(d['id'])
@@ -71,30 +80,45 @@ def main():
                 rec = {
                     'onset': m['onset'],
                     'offset': m['offset'],
-                    'onset_seconds': round(float(ons_s[k]), 4),
-                    'offset_seconds': round(float(off_s[k]), 4),
                     'octave': m['octave'],
                     'pitch_class': m['pitch_class'],
+                    # 扩展字段(官方 schema 没有): 对齐后音频秒
+                    'onset_seconds': round(float(ons_s[k]), 4),
+                    'offset_seconds': round(float(off_s[k]), 4),
                 }
                 if ex:
                     rec['extrapolated'] = True
                 notes_out.append(rec)
-            rec = {
+            # 官方 schema 形式
+            rec_o = {
+                'song_id': d['id'],
+                'alignment': {'refined': a['alignment']},
+                'annotations': {
+                    'num_beats': d.get('num_beats'),
+                    'meters': d.get('meters'),
+                    'keys': d.get('keys'),
+                    'melody': notes_out,
+                    'harmony': [],
+                },
+            }
+            # 扁平 notes 形式(旧)
+            rec_n = {
                 'song_id': d['id'],
                 'num_beats': d.get('num_beats'),
                 'keys': d.get('keys'),
                 'meters': d.get('meters'),
                 'notes': notes_out,
             }
-            out.write(json.dumps(rec, ensure_ascii=False) + '\n')
-            n_song += 1; n_notes += len(notes_out); n_extra_notes += int(song_extra)
+            out_o.write(json.dumps(rec_o, ensure_ascii=False) + '\n')
+            out_n.write(json.dumps(rec_n, ensure_ascii=False) + '\n')
+            n_song += 1; n_notes += len(notes_out)
             if song_extra:
                 n_extra_songs += 1
             if n_song % 10000 == 0:
                 print(f"  已处理 {n_song}", flush=True)
     print(f"完成: 输出 {n_song} 首 | 音符 {n_notes} 个 | 含外推音符的歌 {n_extra_songs} 首"
           f"({n_extra_songs/max(n_song,1)*100:.2f}%) | 无对齐跳过 {n_skip_no_align} 首"
-          f" | → {OUT}", flush=True)
+          f" | → {OUT_OFFICIAL} + {OUT_NOTES}", flush=True)
 
 if __name__ == '__main__':
     sys.exit(main())
